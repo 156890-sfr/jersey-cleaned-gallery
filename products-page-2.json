@@ -892,28 +892,12 @@
     "alt": "190366390, Tottenham Hotspur white home short-sleeve football jersey, back view"
    },
    {
-    "view": "front-side-detail",
-    "view_name": "正面侧面特写",
-    "file": "190366390_2.jpg",
-    "webp": "2025-26-tottenham-hotspur-home-white-short-sleeve-jersey-front-side-detail.webp",
-    "webp480": "2025-26-tottenham-hotspur-home-white-short-sleeve-jersey-front-side-detail-480w.webp",
-    "alt": "190366390, Tottenham Hotspur white home short-sleeve football jersey, front side detail view"
-   },
-   {
     "view": "front",
     "view_name": "第二张正面",
     "file": "190366390_3.jpg",
     "webp": "2025-26-tottenham-hotspur-home-white-short-sleeve-jersey-front-2.webp",
     "webp480": "2025-26-tottenham-hotspur-home-white-short-sleeve-jersey-front-2-480w.webp",
     "alt": "190366390, Tottenham Hotspur white home short-sleeve football jersey, front view"
-   },
-   {
-    "view": "front-detail",
-    "view_name": "正面特写",
-    "file": "190366390_5.jpg",
-    "webp": "2025-26-tottenham-hotspur-home-white-short-sleeve-jersey-front-detail.webp",
-    "webp480": "2025-26-tottenham-hotspur-home-white-short-sleeve-jersey-front-detail-480w.webp",
-    "alt": "190366390, Tottenham Hotspur white home short-sleeve football jersey, front detail view"
    }
   ],
   "alt_base": "190366390, Tottenham Hotspur white home short-sleeve football jersey",
@@ -1034,38 +1018,6 @@
     "webp": "2025-26-tottenham-hotspur-standard-black-short-sleeve-jersey-back-2.webp",
     "webp480": "2025-26-tottenham-hotspur-standard-black-short-sleeve-jersey-back-2-480w.webp",
     "alt": "194902002, Tottenham Hotspur black standard short-sleeve football jersey, back view"
-   },
-   {
-    "view": "front-chest-detail",
-    "view_name": "胸前特写",
-    "file": "194902002_4.jpg",
-    "webp": "2025-26-tottenham-hotspur-standard-black-short-sleeve-jersey-front-chest-detail.webp",
-    "webp480": "2025-26-tottenham-hotspur-standard-black-short-sleeve-jersey-front-chest-detail-480w.webp",
-    "alt": "194902002, Tottenham Hotspur black standard short-sleeve football jersey, front chest detail view"
-   },
-   {
-    "view": "front-detail",
-    "view_name": "正面特写",
-    "file": "194902002_5.jpg",
-    "webp": "2025-26-tottenham-hotspur-standard-black-short-sleeve-jersey-front-detail.webp",
-    "webp480": "2025-26-tottenham-hotspur-standard-black-short-sleeve-jersey-front-detail-480w.webp",
-    "alt": "194902002, Tottenham Hotspur black standard short-sleeve football jersey, front detail view"
-   },
-   {
-    "view": "front-side-detail",
-    "view_name": "正面侧面特写",
-    "file": "194902002_6.jpg",
-    "webp": "2025-26-tottenham-hotspur-standard-black-short-sleeve-jersey-front-side-detail.webp",
-    "webp480": "2025-26-tottenham-hotspur-standard-black-short-sleeve-jersey-front-side-detail-480w.webp",
-    "alt": "194902002, Tottenham Hotspur black standard short-sleeve football jersey, front side detail view"
-   },
-   {
-    "view": "crest-detail",
-    "view_name": "队徽特写",
-    "file": "194902002_7.jpg",
-    "webp": "2025-26-tottenham-hotspur-standard-black-short-sleeve-jersey-crest-detail.webp",
-    "webp480": "2025-26-tottenham-hotspur-standard-black-short-sleeve-jersey-crest-detail-480w.webp",
-    "alt": "194902002, Tottenham Hotspur black standard short-sleeve football jersey, crest detail view"
    }
   ],
   "alt_base": "194902002, Tottenham Hotspur black standard short-sleeve football jersey",
@@ -3140,14 +3092,6 @@
     "alt": "205780529, Manchester City black away short-sleeve football jersey, back view"
    },
    {
-    "view": "front-hem-detail",
-    "view_name": "下摆特写",
-    "file": "205780529_2.jpg",
-    "webp": "2025-26-manchester-city-away-black-short-sleeve-jersey-front-hem-detail.webp",
-    "webp480": "2025-26-manchester-city-away-black-short-sleeve-jersey-front-hem-detail-480w.webp",
-    "alt": "205780529, Manchester City black away short-sleeve football jersey, front hem detail view"
-   },
-   {
     "view": "front",
     "view_name": "第二张正面",
     "file": "205780529_3.jpg",
@@ -3218,38 +3162,6 @@
     "webp": "2025-26-manchester-united-home-red-long-sleeve-jersey-back.webp",
     "webp480": "2025-26-manchester-united-home-red-long-sleeve-jersey-back-480w.webp",
     "alt": "205780651, Manchester United red home long-sleeve football jersey, back view"
-   },
-   {
-    "view": "crest-detail",
-    "view_name": "队徽特写",
-    "file": "205780651_1.jpg",
-    "webp": "2025-26-manchester-united-home-red-long-sleeve-jersey-crest-detail.webp",
-    "webp480": "2025-26-manchester-united-home-red-long-sleeve-jersey-crest-detail-480w.webp",
-    "alt": "205780651, Manchester United red home long-sleeve football jersey, crest detail view"
-   },
-   {
-    "view": "back-collar-detail",
-    "view_name": "后领特写",
-    "file": "205780651_2.jpg",
-    "webp": "2025-26-manchester-united-home-red-long-sleeve-jersey-back-collar-detail.webp",
-    "webp480": "2025-26-manchester-united-home-red-long-sleeve-jersey-back-collar-detail-480w.webp",
-    "alt": "205780651, Manchester United red home long-sleeve football jersey, back collar detail view"
-   },
-   {
-    "view": "cuff-detail",
-    "view_name": "袖口特写",
-    "file": "205780651_3.jpg",
-    "webp": "2025-26-manchester-united-home-red-long-sleeve-jersey-cuff-detail.webp",
-    "webp480": "2025-26-manchester-united-home-red-long-sleeve-jersey-cuff-detail-480w.webp",
-    "alt": "205780651, Manchester United red home long-sleeve football jersey, cuff detail view"
-   },
-   {
-    "view": "front-detail",
-    "view_name": "正面特写",
-    "file": "205780651_4.jpg",
-    "webp": "2025-26-manchester-united-home-red-long-sleeve-jersey-front-detail.webp",
-    "webp480": "2025-26-manchester-united-home-red-long-sleeve-jersey-front-detail-480w.webp",
-    "alt": "205780651, Manchester United red home long-sleeve football jersey, front detail view"
    }
   ],
   "alt_base": "205780651, Manchester United red home long-sleeve football jersey",
@@ -3306,22 +3218,6 @@
     "webp": "2025-26-manchester-city-standard-white-short-sleeve-jersey-back.webp",
     "webp480": "2025-26-manchester-city-standard-white-short-sleeve-jersey-back-480w.webp",
     "alt": "205780682, Manchester City white standard short-sleeve football jersey, back view"
-   },
-   {
-    "view": "front-tag-detail",
-    "view_name": "吊牌特写",
-    "file": "205780682_1.jpg",
-    "webp": "2025-26-manchester-city-standard-white-short-sleeve-jersey-front-tag-detail.webp",
-    "webp480": "2025-26-manchester-city-standard-white-short-sleeve-jersey-front-tag-detail-480w.webp",
-    "alt": "205780682, Manchester City white standard short-sleeve football jersey, front tag detail view"
-   },
-   {
-    "view": "front-side-detail",
-    "view_name": "正面侧面特写",
-    "file": "205780682_2.jpg",
-    "webp": "2025-26-manchester-city-standard-white-short-sleeve-jersey-front-side-detail.webp",
-    "webp480": "2025-26-manchester-city-standard-white-short-sleeve-jersey-front-side-detail-480w.webp",
-    "alt": "205780682, Manchester City white standard short-sleeve football jersey, front side detail view"
    },
    {
     "view": "front",
