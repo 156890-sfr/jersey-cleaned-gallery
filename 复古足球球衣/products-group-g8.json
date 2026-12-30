@@ -1,0 +1,1959 @@
+{
+ "group": "g8",
+ "group_name": "俱乐部·葡荷苏超与美洲",
+ "category": "俱乐部",
+ "products_total": 30,
+ "images_total": 210,
+ "products": [
+  {
+   "seq": 23,
+   "album_id": "204436185",
+   "title": "2000/01赛季博卡主场复古5 A",
+   "year": "2000-2001",
+   "team_league": "博卡-阿甲",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2000-01-boca-juniors-home-retro-front.webp",
+     "alt": "2000-01 Boca Juniors home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2000-01-boca-juniors-home-retro-back.webp",
+     "alt": "2000-01 Boca Juniors home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2000-01-boca-juniors-home-retro-crest.webp",
+     "alt": "Close-up of the Boca Juniors crest on the 2000-01 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2000-01-boca-juniors-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2000-01 Boca Juniors home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2000-01-boca-juniors-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2000-01 Boca Juniors home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2000-01-boca-juniors-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2000-01 Boca Juniors home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2000-01-boca-juniors-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2000-01 Boca Juniors home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 55,
+   "album_id": "257224727",
+   "title": "2001/02赛季博卡主场复古 8A",
+   "year": "2001-2002",
+   "team_league": "博卡-阿甲",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2001-02-boca-juniors-home-retro-front.webp",
+     "alt": "2001-02 Boca Juniors home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2001-02-boca-juniors-home-retro-back.webp",
+     "alt": "2001-02 Boca Juniors home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2001-02-boca-juniors-home-retro-crest.webp",
+     "alt": "Close-up of the Boca Juniors crest on the 2001-02 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2001-02-boca-juniors-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2001-02 Boca Juniors home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2001-02-boca-juniors-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2001-02 Boca Juniors home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2001-02-boca-juniors-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2001-02 Boca Juniors home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2001-02-boca-juniors-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2001-02 Boca Juniors home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 56,
+   "album_id": "259541254",
+   "title": "2007/08赛季本菲卡客场复古8A",
+   "year": "2007-2008",
+   "team_league": "本菲卡-葡超",
+   "color": "粉色",
+   "material": "100% 聚酯纤维（FORMOTION）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2007-08-benfica-away-retro-front.webp",
+     "alt": "2007-08 Benfica away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2007-08-benfica-away-retro-back.webp",
+     "alt": "2007-08 Benfica away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2007-08-benfica-away-retro-crest.webp",
+     "alt": "Close-up of the Benfica crest on the 2007-08 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2007-08-benfica-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2007-08 Benfica away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2007-08-benfica-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2007-08 Benfica away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2007-08-benfica-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2007-08 Benfica away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2007-08-benfica-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2007-08 Benfica away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 62,
+   "album_id": "131863611",
+   "title": "2000赛季圣保罗主场圆领复古8A",
+   "year": "2000",
+   "team_league": "圣保罗-巴甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2000-sao-paulo-home-retro-front.webp",
+     "alt": "2000 Sao Paulo home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2000-sao-paulo-home-retro-back.webp",
+     "alt": "2000 Sao Paulo home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2000-sao-paulo-home-retro-crest.webp",
+     "alt": "Close-up of the Sao Paulo crest on the 2000 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2000-sao-paulo-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2000 Sao Paulo home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2000-sao-paulo-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2000 Sao Paulo home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2000-sao-paulo-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2000 Sao Paulo home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2000-sao-paulo-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2000 Sao Paulo home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 69,
+   "album_id": "196522953",
+   "title": "1995赛季美洲主场复古 黄色5A",
+   "year": "1995",
+   "team_league": "美洲-墨超",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1995-club-america-home-retro-front.webp",
+     "alt": "1995 Club America home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1995-club-america-home-retro-back.webp",
+     "alt": "1995 Club America home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1995-club-america-home-retro-crest.webp",
+     "alt": "Close-up of the Club America crest on the 1995 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1995-club-america-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1995 Club America home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1995-club-america-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1995 Club America home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1995-club-america-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1995 Club America home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1995-club-america-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1995 Club America home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 80,
+   "album_id": "188974841",
+   "title": "1994/95赛季本菲卡主场复古8A",
+   "year": "1994-1995",
+   "team_league": "本菲卡-葡超",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1994-95-benfica-home-retro-front.webp",
+     "alt": "1994-95 Benfica home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1994-95-benfica-home-retro-back.webp",
+     "alt": "1994-95 Benfica home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1994-95-benfica-home-retro-crest.webp",
+     "alt": "Close-up of the Benfica crest on the 1994-95 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1994-95-benfica-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1994-95 Benfica home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1994-95-benfica-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1994-95 Benfica home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1994-95-benfica-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1994-95 Benfica home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1994-95-benfica-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1994-95 Benfica home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 91,
+   "album_id": "131970058",
+   "title": "1995赛季弗拉门戈主场复古8A",
+   "year": "1995",
+   "team_league": "弗拉门戈-巴甲",
+   "color": "红黑",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1995-flamengo-home-retro-front.webp",
+     "alt": "1995 Flamengo home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1995-flamengo-home-retro-back.webp",
+     "alt": "1995 Flamengo home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1995-flamengo-home-retro-crest.webp",
+     "alt": "Close-up of the Flamengo crest on the 1995 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1995-flamengo-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1995 Flamengo home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1995-flamengo-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1995 Flamengo home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1995-flamengo-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1995 Flamengo home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1995-flamengo-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1995 Flamengo home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 125,
+   "album_id": "206526365",
+   "title": "1999赛季博卡客场白色复古5A",
+   "year": "1999",
+   "team_league": "博卡-阿甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1999-boca-juniors-away-retro-front.webp",
+     "alt": "1999 Boca Juniors away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1999-boca-juniors-away-retro-back.webp",
+     "alt": "1999 Boca Juniors away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1999-boca-juniors-away-retro-crest.webp",
+     "alt": "Close-up of the Boca Juniors crest on the 1999 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1999-boca-juniors-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1999 Boca Juniors away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1999-boca-juniors-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1999 Boca Juniors away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1999-boca-juniors-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1999 Boca Juniors away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1999-boca-juniors-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1999 Boca Juniors away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 202,
+   "album_id": "131888517",
+   "title": "1988/89赛季科克城主场复古8A",
+   "year": "1988-1989",
+   "team_league": "科克城-爱超",
+   "color": "白色",
+   "material": "待确认",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1988-89-cork-city-home-retro-front.webp",
+     "alt": "1988-89 Cork City home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1988-89-cork-city-home-retro-back.webp",
+     "alt": "1988-89 Cork City home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1988-89-cork-city-home-retro-crest.webp",
+     "alt": "Close-up of the Cork City crest on the 1988-89 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1988-89-cork-city-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1988-89 Cork City home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1988-89-cork-city-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1988-89 Cork City home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1988-89-cork-city-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1988-89 Cork City home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1988-89-cork-city-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1988-89 Cork City home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 226,
+   "album_id": "131863269",
+   "title": "2000赛季圣保罗客场复古8A",
+   "year": "2000",
+   "team_league": "圣保罗-巴甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2000-sao-paulo-away-retro-front.webp",
+     "alt": "2000 Sao Paulo away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2000-sao-paulo-away-retro-back.webp",
+     "alt": "2000 Sao Paulo away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2000-sao-paulo-away-retro-crest.webp",
+     "alt": "Close-up of the Sao Paulo crest on the 2000 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2000-sao-paulo-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2000 Sao Paulo away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2000-sao-paulo-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2000 Sao Paulo away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2000-sao-paulo-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2000 Sao Paulo away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2000-sao-paulo-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2000 Sao Paulo away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 233,
+   "album_id": "197449201",
+   "title": "1996/97赛季博卡主场复古5A",
+   "year": "1996-1997",
+   "team_league": "博卡-阿甲",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1996-97-boca-juniors-home-retro-front.webp",
+     "alt": "1996-97 Boca Juniors home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1996-97-boca-juniors-home-retro-back.webp",
+     "alt": "1996-97 Boca Juniors home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1996-97-boca-juniors-home-retro-crest.webp",
+     "alt": "Close-up of the Boca Juniors crest on the 1996-97 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1996-97-boca-juniors-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1996-97 Boca Juniors home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1996-97-boca-juniors-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1996-97 Boca Juniors home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1996-97-boca-juniors-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1996-97 Boca Juniors home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1996-97-boca-juniors-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1996-97 Boca Juniors home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 238,
+   "album_id": "191751810",
+   "title": "2003/04赛季博卡主场复古5A",
+   "year": "2003-2004",
+   "team_league": "博卡-阿甲",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2003-04-boca-juniors-home-retro-front.webp",
+     "alt": "2003-04 Boca Juniors home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2003-04-boca-juniors-home-retro-back.webp",
+     "alt": "2003-04 Boca Juniors home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2003-04-boca-juniors-home-retro-crest.webp",
+     "alt": "Close-up of the Boca Juniors crest on the 2003-04 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2003-04-boca-juniors-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2003-04 Boca Juniors home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2003-04-boca-juniors-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2003-04 Boca Juniors home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2003-04-boca-juniors-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2003-04 Boca Juniors home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2003-04-boca-juniors-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2003-04 Boca Juniors home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 250,
+   "album_id": "196523319",
+   "title": "1995赛季美洲客场复古 蓝色5A",
+   "year": "1995",
+   "team_league": "美洲-墨超",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1995-club-america-away-retro-front.webp",
+     "alt": "1995 Club America away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1995-club-america-away-retro-back.webp",
+     "alt": "1995 Club America away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1995-club-america-away-retro-crest.webp",
+     "alt": "Close-up of the Club America crest on the 1995 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1995-club-america-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1995 Club America away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1995-club-america-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1995 Club America away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1995-club-america-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1995 Club America away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1995-club-america-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1995 Club America away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 267,
+   "album_id": "157029056",
+   "title": "2012赛季洛杉矶银河主场复古5A",
+   "year": "2012",
+   "team_league": "洛杉矶银河-美职联",
+   "color": "白色",
+   "material": "100% 聚酯纤维（网眼透气，Climacool）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2012-la-galaxy-home-retro-front.webp",
+     "alt": "2012 LA Galaxy home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2012-la-galaxy-home-retro-back.webp",
+     "alt": "2012 LA Galaxy home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2012-la-galaxy-home-retro-crest.webp",
+     "alt": "Close-up of the LA Galaxy crest on the 2012 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2012-la-galaxy-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2012 LA Galaxy home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2012-la-galaxy-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2012 LA Galaxy home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2012-la-galaxy-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2012 LA Galaxy home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2012-la-galaxy-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2012 LA Galaxy home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 293,
+   "album_id": "257224885",
+   "title": "2001/02赛季博卡客场复古 8A",
+   "year": "2001-2002",
+   "team_league": "博卡-阿甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2001-02-boca-juniors-away-retro-front.webp",
+     "alt": "2001-02 Boca Juniors away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2001-02-boca-juniors-away-retro-back.webp",
+     "alt": "2001-02 Boca Juniors away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2001-02-boca-juniors-away-retro-crest.webp",
+     "alt": "Close-up of the Boca Juniors crest on the 2001-02 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2001-02-boca-juniors-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2001-02 Boca Juniors away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2001-02-boca-juniors-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2001-02 Boca Juniors away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2001-02-boca-juniors-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2001-02 Boca Juniors away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2001-02-boca-juniors-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2001-02 Boca Juniors away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 311,
+   "album_id": "214129719",
+   "title": "1999/00赛季里斯本主场复古5A",
+   "year": "1999-2000",
+   "team_league": "里斯本-葡超",
+   "color": "绿白",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1999-00-sporting-lisbon-home-retro-front.webp",
+     "alt": "1999-00 Sporting Lisbon home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1999-00-sporting-lisbon-home-retro-back.webp",
+     "alt": "1999-00 Sporting Lisbon home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1999-00-sporting-lisbon-home-retro-crest.webp",
+     "alt": "Close-up of the Sporting Lisbon crest on the 1999-00 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1999-00-sporting-lisbon-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1999-00 Sporting Lisbon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1999-00-sporting-lisbon-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1999-00 Sporting Lisbon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1999-00-sporting-lisbon-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1999-00 Sporting Lisbon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1999-00-sporting-lisbon-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1999-00 Sporting Lisbon home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 312,
+   "album_id": "197920517",
+   "title": "1995/96赛季蒙特雷主场复古8A",
+   "year": "1995-1996",
+   "team_league": "蒙特雷-墨超",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "热压",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1995-96-monterrey-home-retro-front.webp",
+     "alt": "1995-96 Monterrey home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1995-96-monterrey-home-retro-back.webp",
+     "alt": "1995-96 Monterrey home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1995-96-monterrey-home-retro-crest.webp",
+     "alt": "Close-up of the Monterrey crest on the 1995-96 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1995-96-monterrey-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1995-96 Monterrey home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1995-96-monterrey-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1995-96 Monterrey home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1995-96-monterrey-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1995-96 Monterrey home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1995-96-monterrey-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1995-96 Monterrey home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 313,
+   "album_id": "191853684",
+   "title": "长袖：2001/03赛季里斯本主场复古3B",
+   "year": "2001-2003",
+   "team_league": "里斯本-葡超",
+   "color": "绿白",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2001-03-sporting-lisbon-home-long-sleeve-retro-front.webp",
+     "alt": "2001-03 Sporting Lisbon home long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2001-03-sporting-lisbon-home-long-sleeve-retro-back.webp",
+     "alt": "2001-03 Sporting Lisbon home long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2001-03-sporting-lisbon-home-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Sporting Lisbon crest on the 2001-03 home long-sleeve retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2001-03-sporting-lisbon-home-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2001-03 Sporting Lisbon home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2001-03-sporting-lisbon-home-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2001-03 Sporting Lisbon home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2001-03-sporting-lisbon-home-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2001-03 Sporting Lisbon home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2001-03-sporting-lisbon-home-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2001-03 Sporting Lisbon home long-sleeve retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 315,
+   "album_id": "188982068",
+   "title": "2001/03赛季里斯本主场复古5A",
+   "year": "2001-2003",
+   "team_league": "里斯本-葡超",
+   "color": "绿白",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2001-03-sporting-lisbon-home-retro-front.webp",
+     "alt": "2001-03 Sporting Lisbon home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2001-03-sporting-lisbon-home-retro-back.webp",
+     "alt": "2001-03 Sporting Lisbon home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2001-03-sporting-lisbon-home-retro-crest.webp",
+     "alt": "Close-up of the Sporting Lisbon crest on the 2001-03 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2001-03-sporting-lisbon-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2001-03 Sporting Lisbon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2001-03-sporting-lisbon-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2001-03 Sporting Lisbon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2001-03-sporting-lisbon-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2001-03 Sporting Lisbon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2001-03-sporting-lisbon-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2001-03 Sporting Lisbon home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 317,
+   "album_id": "222726353",
+   "title": "美洲队纪念版主场复古 黄色5A",
+   "year": "未注明",
+   "team_league": "美洲-墨超",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "club-america-home-retro-front.webp",
+     "alt": "Club America home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "club-america-home-retro-back.webp",
+     "alt": "Club America home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "club-america-home-retro-crest.webp",
+     "alt": "Close-up of the Club America crest on the home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "club-america-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the Club America home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "club-america-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the Club America home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "club-america-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the Club America home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "club-america-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the Club America home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 318,
+   "album_id": "131899131",
+   "title": "1996/97赛季流浪者客场复古8A",
+   "year": "1996-1997",
+   "team_league": "流浪者-苏超",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1996-97-rangers-away-retro-front.webp",
+     "alt": "1996-97 Rangers away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1996-97-rangers-away-retro-back.webp",
+     "alt": "1996-97 Rangers away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1996-97-rangers-away-retro-crest.webp",
+     "alt": "Close-up of the Rangers crest on the 1996-97 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1996-97-rangers-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1996-97 Rangers away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1996-97-rangers-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1996-97 Rangers away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1996-97-rangers-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1996-97 Rangers away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1996-97-rangers-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1996-97 Rangers away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 334,
+   "album_id": "196523657",
+   "title": "2003/04赛季里斯本主场复古5A",
+   "year": "2003-2004",
+   "team_league": "里斯本-葡超",
+   "color": "绿白",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2003-04-sporting-lisbon-home-retro-front.webp",
+     "alt": "2003-04 Sporting Lisbon home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2003-04-sporting-lisbon-home-retro-back.webp",
+     "alt": "2003-04 Sporting Lisbon home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2003-04-sporting-lisbon-home-retro-crest.webp",
+     "alt": "Close-up of the Sporting Lisbon crest on the 2003-04 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2003-04-sporting-lisbon-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2003-04 Sporting Lisbon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2003-04-sporting-lisbon-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2003-04 Sporting Lisbon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2003-04-sporting-lisbon-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2003-04 Sporting Lisbon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2003-04-sporting-lisbon-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2003-04 Sporting Lisbon home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 342,
+   "album_id": "131858539",
+   "title": "1992赛季帕尔梅拉斯主场复古5A",
+   "year": "1992",
+   "team_league": "帕尔梅拉斯-巴甲",
+   "color": "绿白",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1992-palmeiras-home-retro-front.webp",
+     "alt": "1992 Palmeiras home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1992-palmeiras-home-retro-back.webp",
+     "alt": "1992 Palmeiras home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1992-palmeiras-home-retro-crest.webp",
+     "alt": "Close-up of the Palmeiras crest on the 1992 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1992-palmeiras-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1992 Palmeiras home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1992-palmeiras-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1992 Palmeiras home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1992-palmeiras-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1992 Palmeiras home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1992-palmeiras-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1992 Palmeiras home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 344,
+   "album_id": "131870801",
+   "title": "2012赛季弗洛米嫩塞二客复古8A",
+   "year": "2012",
+   "team_league": "弗洛米嫩塞-巴甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2012-fluminense-second-away-retro-front.webp",
+     "alt": "2012 Fluminense second-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2012-fluminense-second-away-retro-back.webp",
+     "alt": "2012 Fluminense second-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2012-fluminense-second-away-retro-crest.webp",
+     "alt": "Close-up of the Fluminense crest on the 2012 second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2012-fluminense-second-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2012 Fluminense second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2012-fluminense-second-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2012 Fluminense second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2012-fluminense-second-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2012 Fluminense second-away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2012-fluminense-second-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2012 Fluminense second-away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 366,
+   "album_id": "135263510",
+   "title": "1999赛季帕尔梅拉斯解放者杯冠军款复古0B",
+   "year": "1999",
+   "team_league": "帕尔梅拉斯-巴甲",
+   "color": "绿色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1999-palmeiras-retro-front.webp",
+     "alt": "1999 Palmeiras retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1999-palmeiras-retro-back.webp",
+     "alt": "1999 Palmeiras retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1999-palmeiras-retro-crest.webp",
+     "alt": "Close-up of the Palmeiras crest on the 1999 retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1999-palmeiras-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1999 Palmeiras retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1999-palmeiras-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1999 Palmeiras retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1999-palmeiras-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1999 Palmeiras retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1999-palmeiras-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1999 Palmeiras retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 374,
+   "album_id": "197920397",
+   "title": "1994赛季读卖贝尔迪主场复古8A",
+   "year": "1994",
+   "team_league": "读卖贝尔迪-日职联",
+   "color": "绿色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1994-kawasaki-frontale-home-retro-front.webp",
+     "alt": "1994 Verdy Kawasaki home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1994-kawasaki-frontale-home-retro-back.webp",
+     "alt": "1994 Verdy Kawasaki home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1994-kawasaki-frontale-home-retro-crest.webp",
+     "alt": "Close-up of the Verdy Kawasaki crest on the 1994 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1994-kawasaki-frontale-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1994 Verdy Kawasaki home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1994-kawasaki-frontale-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1994 Verdy Kawasaki home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1994-kawasaki-frontale-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1994 Verdy Kawasaki home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1994-kawasaki-frontale-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1994 Verdy Kawasaki home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 383,
+   "album_id": "197920301",
+   "title": "1998/99赛季科尔多瓦复古0B",
+   "year": "1998-1999",
+   "team_league": "科尔多瓦-西乙B",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-99-kewaduoer-retro-front.webp",
+     "alt": "1998-99 Cordoba CF retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-99-kewaduoer-retro-back.webp",
+     "alt": "1998-99 Cordoba CF retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-99-kewaduoer-retro-crest.webp",
+     "alt": "Close-up of the Cordoba CF crest on the 1998-99 retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-99-kewaduoer-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 Cordoba CF retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-99-kewaduoer-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 Cordoba CF retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-99-kewaduoer-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 Cordoba CF retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-99-kewaduoer-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 Cordoba CF retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 396,
+   "album_id": "196738506",
+   "title": "1993/94赛季蒙特雷主场复古8A",
+   "year": "1993-1994",
+   "team_league": "蒙特雷-墨超",
+   "color": "白蓝",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1993-94-monterrey-home-retro-front.webp",
+     "alt": "1993-94 Monterrey home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1993-94-monterrey-home-retro-back.webp",
+     "alt": "1993-94 Monterrey home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1993-94-monterrey-home-retro-crest.webp",
+     "alt": "Close-up of the Monterrey crest on the 1993-94 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1993-94-monterrey-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1993-94 Monterrey home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1993-94-monterrey-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1993-94 Monterrey home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1993-94-monterrey-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1993-94 Monterrey home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1993-94-monterrey-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1993-94 Monterrey home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 407,
+   "album_id": "215591966",
+   "title": "2013/14赛季波尔图主场复古8A",
+   "year": "2013-2014",
+   "team_league": "波尔图-葡超",
+   "color": "蓝白",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2013-14-porto-home-retro-front.webp",
+     "alt": "2013-14 Porto home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2013-14-porto-home-retro-back.webp",
+     "alt": "2013-14 Porto home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2013-14-porto-home-retro-crest.webp",
+     "alt": "Close-up of the Porto crest on the 2013-14 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2013-14-porto-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2013-14 Porto home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2013-14-porto-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2013-14 Porto home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2013-14-porto-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2013-14 Porto home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2013-14-porto-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2013-14 Porto home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 421,
+   "album_id": "131969536",
+   "title": "2010赛季科林蒂安100周年纪念款复古8A",
+   "year": "2010",
+   "team_league": "科林蒂安-巴甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（DRI-FIT）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g8",
+   "group_name": "俱乐部·葡荷苏超与美洲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2010-corinthians-retro-front.webp",
+     "alt": "2010 Corinthians retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2010-corinthians-retro-back.webp",
+     "alt": "2010 Corinthians retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2010-corinthians-retro-crest.webp",
+     "alt": "Close-up of the Corinthians crest on the 2010 retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2010-corinthians-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2010 Corinthians retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2010-corinthians-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2010 Corinthians retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2010-corinthians-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2010 Corinthians retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2010-corinthians-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2010 Corinthians retro football jersey",
+     "inferred": false
+    }
+   ]
+  }
+ ]
+}
