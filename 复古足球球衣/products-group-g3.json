@@ -1,0 +1,3779 @@
+{
+ "group": "g3",
+ "group_name": "国家队·美洲亚非",
+ "category": "国家队",
+ "products_total": 58,
+ "images_total": 406,
+ "products": [
+  {
+   "seq": 2,
+   "album_id": "211404902",
+   "title": "2000赛季巴西主场复古8 A",
+   "year": "2000",
+   "team_league": "巴西-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2000-brazil-home-retro-front.webp",
+     "alt": "2000 Brazil home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2000-brazil-home-retro-back.webp",
+     "alt": "2000 Brazil home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2000-brazil-home-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 2000 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2000-brazil-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2000 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2000-brazil-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2000 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2000-brazil-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2000 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2000-brazil-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2000 Brazil home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 5,
+   "album_id": "203721893",
+   "title": "2006赛季巴西客场复古 8 A",
+   "year": "2006",
+   "team_league": "巴西-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2006-brazil-away-retro-front.webp",
+     "alt": "2006 Brazil away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2006-brazil-away-retro-back.webp",
+     "alt": "2006 Brazil away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2006-brazil-away-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 2006 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2006-brazil-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2006 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2006-brazil-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2006 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2006-brazil-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2006 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2006-brazil-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2006 Brazil away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 6,
+   "album_id": "211404447",
+   "title": "2013赛季巴西主场复古8 A",
+   "year": "2013",
+   "team_league": "巴西-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2013-brazil-home-retro-front.webp",
+     "alt": "2013 Brazil home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2013-brazil-home-retro-back.webp",
+     "alt": "2013 Brazil home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2013-brazil-home-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 2013 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2013-brazil-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2013 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2013-brazil-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2013 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2013-brazil-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2013 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2013-brazil-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2013 Brazil home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 9,
+   "album_id": "161429734",
+   "title": "2002赛季巴西客场复古上衣5A",
+   "year": "2002",
+   "team_league": "巴西-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2002-brazil-away-retro-front.webp",
+     "alt": "2002 Brazil away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2002-brazil-away-retro-back.webp",
+     "alt": "2002 Brazil away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2002-brazil-away-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 2002 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2002-brazil-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2002 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2002-brazil-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2002 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2002-brazil-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2002 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2002-brazil-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2002 Brazil away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 14,
+   "album_id": "131898586",
+   "title": "1998赛季牙买加主场复古8A",
+   "year": "1998",
+   "team_league": "牙买加-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1998-jamaica-home-retro-front.webp",
+     "alt": "1998 Jamaica home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1998-jamaica-home-retro-back.webp",
+     "alt": "1998 Jamaica home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1998-jamaica-home-retro-crest.webp",
+     "alt": "Close-up of the Jamaica crest on the 1998 Jamaica home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1998-jamaica-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998 Jamaica home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1998-jamaica-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998 Jamaica home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1998-jamaica-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998 Jamaica home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1998-jamaica-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998 Jamaica home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 15,
+   "album_id": "131898564",
+   "title": "1998赛季牙买加客场复古8A",
+   "year": "1998",
+   "team_league": "牙买加-国家队",
+   "color": "绿色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1998-jamaica-away-retro-front.webp",
+     "alt": "1998 Jamaica away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1998-jamaica-away-retro-back.webp",
+     "alt": "1998 Jamaica away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1998-jamaica-away-retro-crest.webp",
+     "alt": "Close-up of the Jamaica crest on the 1998 Jamaica away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1998-jamaica-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998 Jamaica away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1998-jamaica-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998 Jamaica away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1998-jamaica-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998 Jamaica away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1998-jamaica-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998 Jamaica away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 17,
+   "album_id": "131864579",
+   "title": "2002赛季阿根廷客场复古8A",
+   "year": "2002",
+   "team_league": "阿根廷-国家队",
+   "color": "深蓝",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2002-argentina-away-retro-front.webp",
+     "alt": "2002 Argentina away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2002-argentina-away-retro-back.webp",
+     "alt": "2002 Argentina away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2002-argentina-away-retro-crest.webp",
+     "alt": "Close-up of the Argentina crest on the 2002 Argentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2002-argentina-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2002 Argentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2002-argentina-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2002 Argentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2002-argentina-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2002 Argentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2002-argentina-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2002 Argentina away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 19,
+   "album_id": "213990471",
+   "title": "1990赛季哥伦比亚主场复古5A",
+   "year": "1990",
+   "team_league": "哥伦比亚-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1990-colombia-home-retro-front.webp",
+     "alt": "1990 Colombia home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1990-colombia-home-retro-back.webp",
+     "alt": "1990 Colombia home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1990-colombia-home-retro-crest.webp",
+     "alt": "Close-up of the Colombia crest on the 1990 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1990-colombia-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1990 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1990-colombia-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1990 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1990-colombia-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1990 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1990-colombia-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1990 Colombia home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 21,
+   "album_id": "214354456",
+   "title": "1995赛季墨西哥客场复古5A",
+   "year": "1995",
+   "team_league": "墨西哥-国家队",
+   "color": "白色",
+   "material": "待确认",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1995-mexico-away-retro-front.webp",
+     "alt": "1995 Mexico away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1995-mexico-away-retro-back.webp",
+     "alt": "1995 Mexico away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1995-mexico-away-retro-crest.webp",
+     "alt": "Close-up of the Mexico crest on the 1995 Mexico away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1995-mexico-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1995 Mexico away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1995-mexico-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1995 Mexico away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1995-mexico-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1995 Mexico away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1995-mexico-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1995 Mexico away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 22,
+   "album_id": "203722076",
+   "title": "2014赛季墨西哥客场复古红色5 A",
+   "year": "2014",
+   "team_league": "墨西哥-国家队",
+   "color": "红色",
+   "material": "100% 聚酯纤维（Climacool）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2014-mexico-away-retro-front.webp",
+     "alt": "2014 Mexico away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2014-mexico-away-retro-back.webp",
+     "alt": "2014 Mexico away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2014-mexico-away-retro-crest.webp",
+     "alt": "Close-up of the Mexico crest on the 2014 Mexico away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2014-mexico-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2014 Mexico away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2014-mexico-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2014 Mexico away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2014-mexico-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2014 Mexico away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2014-mexico-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2014 Mexico away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 33,
+   "album_id": "195697427",
+   "title": "1970赛季巴西主场复古5A",
+   "year": "1970",
+   "team_league": "巴西-国家队",
+   "color": "黄色",
+   "material": "棉质",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1970-brazil-home-retro-front.webp",
+     "alt": "1970 Brazil home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1970-brazil-home-retro-back.webp",
+     "alt": "1970 Brazil home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1970-brazil-home-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 1970 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1970-brazil-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1970 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1970-brazil-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1970 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1970-brazil-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1970 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1970-brazil-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1970 Brazil home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 34,
+   "album_id": "193780180",
+   "title": "1998赛季摩洛哥主场复古0B",
+   "year": "1998",
+   "team_league": "摩洛哥-国家队",
+   "color": "绿色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1998-morocco-home-retro-front.webp",
+     "alt": "1998 Morocco home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1998-morocco-home-retro-back.webp",
+     "alt": "1998 Morocco home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1998-morocco-home-retro-crest.webp",
+     "alt": "Close-up of the Morocco crest on the 1998 Morocco home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1998-morocco-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998 Morocco home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1998-morocco-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998 Morocco home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1998-morocco-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998 Morocco home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1998-morocco-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998 Morocco home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 43,
+   "album_id": "188972944",
+   "title": "2014赛季墨西哥主场复古5A",
+   "year": "2014",
+   "team_league": "墨西哥-国家队",
+   "color": "绿色",
+   "material": "100% 聚酯纤维（Climacool）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2014-mexico-home-retro-front.webp",
+     "alt": "2014 Mexico home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2014-mexico-home-retro-back.webp",
+     "alt": "2014 Mexico home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2014-mexico-home-retro-crest.webp",
+     "alt": "Close-up of the Mexico crest on the 2014 Mexico home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2014-mexico-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2014 Mexico home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2014-mexico-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2014 Mexico home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2014-mexico-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2014 Mexico home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2014-mexico-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2014 Mexico home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 44,
+   "album_id": "188972692",
+   "title": "1970赛季墨西哥主场复古5A",
+   "year": "1970",
+   "team_league": "墨西哥-国家队",
+   "color": "绿色",
+   "material": "棉质",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1970-mexico-home-retro-front.webp",
+     "alt": "1970 Mexico home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1970-mexico-home-retro-back.webp",
+     "alt": "1970 Mexico home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1970-mexico-home-retro-crest.webp",
+     "alt": "Close-up of the Mexico crest on the 1970 Mexico home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1970-mexico-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1970 Mexico home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1970-mexico-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1970 Mexico home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1970-mexico-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1970 Mexico home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1970-mexico-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1970 Mexico home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 64,
+   "album_id": "184338771",
+   "title": "2016/17赛季日本客场复古5A",
+   "year": "2016-2017",
+   "team_league": "日本-国家队",
+   "color": "白色",
+   "material": "100% 聚酯纤维（Climacool）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2016-17-japan-away-retro-front.webp",
+     "alt": "2016-17 Japan away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2016-17-japan-away-retro-back.webp",
+     "alt": "2016-17 Japan away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2016-17-japan-away-retro-crest.webp",
+     "alt": "Close-up of the Japan crest on the 2016-17 Japan away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2016-17-japan-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2016-17 Japan away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2016-17-japan-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2016-17 Japan away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2016-17-japan-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2016-17 Japan away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2016-17-japan-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2016-17 Japan away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 70,
+   "album_id": "195700853",
+   "title": "长袖：1998赛季巴西客场复古0B",
+   "year": "1998",
+   "team_league": "巴西-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1998-brazil-away-long-sleeve-retro-front.webp",
+     "alt": "1998 Brazil away long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1998-brazil-away-long-sleeve-retro-back.webp",
+     "alt": "1998 Brazil away long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1998-brazil-away-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 1998 Brazil away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1998-brazil-away-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998 Brazil away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1998-brazil-away-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998 Brazil away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1998-brazil-away-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998 Brazil away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1998-brazil-away-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998 Brazil away long-sleeve retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 73,
+   "album_id": "191755261",
+   "title": "2022赛季阿根廷主场复古5A",
+   "year": "2022",
+   "team_league": "阿根廷-国家队",
+   "color": "白蓝",
+   "material": "100% 聚酯纤维（AEROREADY）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2022-argentina-home-retro-front.webp",
+     "alt": "2022 Argentina home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2022-argentina-home-retro-back.webp",
+     "alt": "2022 Argentina home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2022-argentina-home-retro-crest.webp",
+     "alt": "Close-up of the Argentina crest on the 2022 Argentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2022-argentina-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2022 Argentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2022-argentina-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2022 Argentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2022-argentina-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2022 Argentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2022-argentina-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2022 Argentina home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 76,
+   "album_id": "197921501",
+   "title": "2014赛季巴西客场复古8A",
+   "year": "2014",
+   "team_league": "巴西-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维（DRI-FIT）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2014-brazil-away-retro-front.webp",
+     "alt": "2014 Brazil away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2014-brazil-away-retro-back.webp",
+     "alt": "2014 Brazil away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2014-brazil-away-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 2014 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2014-brazil-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2014 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2014-brazil-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2014 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2014-brazil-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2014 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2014-brazil-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2014 Brazil away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 79,
+   "album_id": "190218320",
+   "title": "2006赛季巴西主场复古8A",
+   "year": "2006",
+   "team_league": "巴西-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2006-brazil-home-retro-front.webp",
+     "alt": "2006 Brazil home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2006-brazil-home-retro-back.webp",
+     "alt": "2006 Brazil home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2006-brazil-home-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 2006 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2006-brazil-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2006 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2006-brazil-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2006 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2006-brazil-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2006 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2006-brazil-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2006 Brazil home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 103,
+   "album_id": "158099861",
+   "title": "1998赛季日本客场复古8A",
+   "year": "1998",
+   "team_league": "日本-国家队",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1998-japan-away-retro-front.webp",
+     "alt": "1998 Japan away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1998-japan-away-retro-back.webp",
+     "alt": "1998 Japan away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1998-japan-away-retro-crest.webp",
+     "alt": "Close-up of the Japan crest on the 1998 Japan away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1998-japan-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998 Japan away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1998-japan-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998 Japan away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1998-japan-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998 Japan away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1998-japan-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998 Japan away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 113,
+   "album_id": "213160063",
+   "title": "长袖：2002赛季巴西主场复古0 B",
+   "year": "2002",
+   "team_league": "巴西-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2002-brazil-home-long-sleeve-retro-front.webp",
+     "alt": "2002 Brazil home long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2002-brazil-home-long-sleeve-retro-back.webp",
+     "alt": "2002 Brazil home long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2002-brazil-home-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 2002 Brazil home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2002-brazil-home-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2002 Brazil home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2002-brazil-home-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2002 Brazil home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2002-brazil-home-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2002 Brazil home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2002-brazil-home-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2002 Brazil home long-sleeve retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 114,
+   "album_id": "220652807",
+   "title": "2018赛季巴西主场复古 8A",
+   "year": "2018",
+   "team_league": "巴西-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2018-brazil-home-retro-front.webp",
+     "alt": "2018 Brazil home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2018-brazil-home-retro-back.webp",
+     "alt": "2018 Brazil home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2018-brazil-home-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 2018 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2018-brazil-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2018 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2018-brazil-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2018 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2018-brazil-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2018 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2018-brazil-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2018 Brazil home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 123,
+   "album_id": "213159491",
+   "title": "1997赛季巴西客场蓝色复古5A",
+   "year": "1997",
+   "team_league": "巴西-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1997-brazil-away-retro-front.webp",
+     "alt": "1997 Brazil away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1997-brazil-away-retro-back.webp",
+     "alt": "1997 Brazil away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1997-brazil-away-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 1997 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1997-brazil-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1997 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1997-brazil-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1997 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1997-brazil-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1997 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1997-brazil-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1997 Brazil away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 124,
+   "album_id": "215312929",
+   "title": "2014赛季哥伦比亚主场复古8A",
+   "year": "2014",
+   "team_league": "哥伦比亚-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（网眼透气，adizero）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2014-colombia-home-retro-front.webp",
+     "alt": "2014 Colombia home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2014-colombia-home-retro-back.webp",
+     "alt": "2014 Colombia home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2014-colombia-home-retro-crest.webp",
+     "alt": "Close-up of the Colombia crest on the 2014 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2014-colombia-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2014 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2014-colombia-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2014 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2014-colombia-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2014 Colombia home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2014-colombia-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2014 Colombia home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 129,
+   "album_id": "197920655",
+   "title": "1998/99赛季喀麦隆主场复古8A",
+   "year": "1998-1999",
+   "team_league": "喀麦隆-国家队",
+   "color": "绿色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1998-99-cameroon-home-retro-front.webp",
+     "alt": "1998-99 Cameroon home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1998-99-cameroon-home-retro-back.webp",
+     "alt": "1998-99 Cameroon home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1998-99-cameroon-home-retro-crest.webp",
+     "alt": "Close-up of the Cameroon crest on the 1998-99 Cameroon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1998-99-cameroon-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 Cameroon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1998-99-cameroon-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 Cameroon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1998-99-cameroon-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 Cameroon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1998-99-cameroon-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 Cameroon home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 131,
+   "album_id": "196675715",
+   "title": "1998赛季摩洛哥 红色 复古0B",
+   "year": "1998",
+   "team_league": "摩洛哥-国家队",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1998-morocco-retro-front.webp",
+     "alt": "1998 Morocco retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1998-morocco-retro-back.webp",
+     "alt": "1998 Morocco retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1998-morocco-retro-crest.webp",
+     "alt": "Close-up of the Morocco crest on the 1998 Morocco retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1998-morocco-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998 Morocco retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1998-morocco-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998 Morocco retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1998-morocco-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998 Morocco retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1998-morocco-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998 Morocco retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 139,
+   "album_id": "203981291",
+   "title": "1998赛季巴西守门员复古8 A",
+   "year": "1998",
+   "team_league": "巴西-国家队",
+   "color": "绿色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1998-brazil-retro-front-s139.webp",
+     "alt": "1998 Brazil goalkeeper retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1998-brazil-retro-back-s139.webp",
+     "alt": "1998 Brazil goalkeeper retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1998-brazil-retro-crest-s139.webp",
+     "alt": "Close-up of the Brazil crest on the 1998 Brazil goalkeeper retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1998-brazil-retro-collar-back-s139.webp",
+     "alt": "Back collar and fabric detail of the 1998 Brazil goalkeeper retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1998-brazil-retro-chest-sleeve-s139.webp",
+     "alt": "Chest and sleeve detail of the 1998 Brazil goalkeeper retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1998-brazil-retro-inner-label-s139.webp",
+     "alt": "Inner neck label of the 1998 Brazil goalkeeper retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1998-brazil-retro-hem-tag-s139.webp",
+     "alt": "Hem tag of the 1998 Brazil goalkeeper retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 141,
+   "album_id": "165202234",
+   "title": "2010赛季墨西哥主场复古8A",
+   "year": "2010",
+   "team_league": "墨西哥-国家队",
+   "color": "绿色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2010-mexico-home-retro-front.webp",
+     "alt": "2010 Mexico home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2010-mexico-home-retro-back.webp",
+     "alt": "2010 Mexico home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2010-mexico-home-retro-crest.webp",
+     "alt": "Close-up of the Mexico crest on the 2010 Mexico home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2010-mexico-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2010 Mexico home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2010-mexico-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2010 Mexico home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2010-mexico-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2010 Mexico home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2010-mexico-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2010 Mexico home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 144,
+   "album_id": "131854650",
+   "title": "1998赛季墨西哥客场复古8A",
+   "year": "1998",
+   "team_league": "墨西哥-国家队",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1998-mexico-away-retro-front.webp",
+     "alt": "1998 Mexico away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1998-mexico-away-retro-back.webp",
+     "alt": "1998 Mexico away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1998-mexico-away-retro-crest.webp",
+     "alt": "Close-up of the Mexico crest on the 1998 Mexico away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1998-mexico-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998 Mexico away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1998-mexico-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998 Mexico away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1998-mexico-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998 Mexico away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1998-mexico-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998 Mexico away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 148,
+   "album_id": "181424763",
+   "title": "2000赛季日本主场复古上衣8A",
+   "year": "2000",
+   "team_league": "日本-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2000-japan-home-retro-front.webp",
+     "alt": "2000 Japan home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2000-japan-home-retro-back.webp",
+     "alt": "2000 Japan home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2000-japan-home-retro-crest.webp",
+     "alt": "Close-up of the Japan crest on the 2000 Japan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2000-japan-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2000 Japan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2000-japan-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2000 Japan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2000-japan-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2000 Japan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2000-japan-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2000 Japan home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 154,
+   "album_id": "226715151",
+   "title": "1992赛季巴西客场蓝色复古5A",
+   "year": "1992",
+   "team_league": "巴西-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1992-brazil-away-retro-front.webp",
+     "alt": "1992 Brazil away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1992-brazil-away-retro-back.webp",
+     "alt": "1992 Brazil away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1992-brazil-away-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 1992 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1992-brazil-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1992 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1992-brazil-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1992 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1992-brazil-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1992 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1992-brazil-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1992 Brazil away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 157,
+   "album_id": "218939145",
+   "title": "1994赛季哥伦比亚主场复古8A",
+   "year": "1994",
+   "team_league": "哥伦比亚-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1994-colombia-home-retro-front.webp",
+     "alt": "1994 Colombia home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1994-colombia-home-retro-back.webp",
+     "alt": "1994 Colombia home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1994-colombia-home-retro-crest.webp",
+     "alt": "Close-up of the Colombia crest on the 1994 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1994-colombia-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1994 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1994-colombia-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1994 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1994-colombia-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1994 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1994-colombia-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1994 Colombia home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 188,
+   "album_id": "193077501",
+   "title": "1997赛季巴西主场复古5A",
+   "year": "1997",
+   "team_league": "巴西-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1997-brazil-home-retro-front.webp",
+     "alt": "1997 Brazil home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1997-brazil-home-retro-back.webp",
+     "alt": "1997 Brazil home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1997-brazil-home-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 1997 Brazil home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1997-brazil-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1997 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1997-brazil-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1997 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1997-brazil-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1997 Brazil home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1997-brazil-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1997 Brazil home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 189,
+   "album_id": "193076889",
+   "title": "2014赛季巴西主场复古8A",
+   "year": "2014",
+   "team_league": "巴西-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（DRI-FIT）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2014-brazil-home-retro-front.webp",
+     "alt": "2014 Brazil home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2014-brazil-home-retro-back.webp",
+     "alt": "2014 Brazil home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2014-brazil-home-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 2014 Brazil home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2014-brazil-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2014 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2014-brazil-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2014 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2014-brazil-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2014 Brazil home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2014-brazil-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2014 Brazil home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 190,
+   "album_id": "191755020",
+   "title": "2022赛季阿根廷客场复古5A",
+   "year": "2022",
+   "team_league": "阿根廷-国家队",
+   "color": "紫色",
+   "material": "100% 聚酯纤维（AEROREADY）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2022-argentina-away-retro-front.webp",
+     "alt": "2022 Argentina away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2022-argentina-away-retro-back.webp",
+     "alt": "2022 Argentina away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2022-argentina-away-retro-crest.webp",
+     "alt": "Close-up of the Argentina crest on the 2022 Argentina away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2022-argentina-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2022 Argentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2022-argentina-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2022 Argentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2022-argentina-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2022 Argentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2022-argentina-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2022 Argentina away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 200,
+   "album_id": "131859121",
+   "title": "1998赛季巴西主场复古3A",
+   "year": "1998",
+   "team_league": "巴西-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1998-brazil-home-retro-front-s200.webp",
+     "alt": "1998 Brazil home retro football jersey (variant 3A), front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1998-brazil-home-retro-back-s200.webp",
+     "alt": "1998 Brazil home retro football jersey (variant 3A), back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1998-brazil-home-retro-crest-s200.webp",
+     "alt": "Close-up of the Brazil crest on the 1998 Brazil home retro football jersey (variant 3A)",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1998-brazil-home-retro-collar-back-s200.webp",
+     "alt": "Back collar and fabric detail of the 1998 Brazil home retro football jersey (variant 3A)",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1998-brazil-home-retro-chest-sleeve-s200.webp",
+     "alt": "Chest and sleeve detail of the 1998 Brazil home retro football jersey (variant 3A)",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1998-brazil-home-retro-inner-label-s200.webp",
+     "alt": "Inner neck label of the 1998 Brazil home retro football jersey (variant 3A)",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1998-brazil-home-retro-hem-tag-s200.webp",
+     "alt": "Hem tag of the 1998 Brazil home retro football jersey (variant 3A)",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 214,
+   "album_id": "213159630",
+   "title": "2012/13赛季巴西主场复古8 A",
+   "year": "2012-2013",
+   "team_league": "巴西-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（DRI-FIT）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2012-13-brazil-home-retro-front.webp",
+     "alt": "2012-13 Brazil home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2012-13-brazil-home-retro-back.webp",
+     "alt": "2012-13 Brazil home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2012-13-brazil-home-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 2012-13 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2012-13-brazil-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2012-13 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2012-13-brazil-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2012-13 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2012-13-brazil-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2012-13 Brazil home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2012-13-brazil-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2012-13 Brazil home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 217,
+   "album_id": "232318180",
+   "title": "1998赛季巴西白色复古 5A",
+   "year": "1998",
+   "team_league": "巴西-国家队",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1998-brazil-retro-front-s217.webp",
+     "alt": "1998 Brazil white retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1998-brazil-retro-back-s217.webp",
+     "alt": "1998 Brazil white retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1998-brazil-retro-crest-s217.webp",
+     "alt": "Close-up of the Brazil crest on the 1998 Brazil white retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1998-brazil-retro-collar-back-s217.webp",
+     "alt": "Back collar and fabric detail of the 1998 Brazil white retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1998-brazil-retro-chest-sleeve-s217.webp",
+     "alt": "Chest and sleeve detail of the 1998 Brazil white retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1998-brazil-retro-inner-label-s217.webp",
+     "alt": "Inner neck label of the 1998 Brazil white retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1998-brazil-retro-hem-tag-s217.webp",
+     "alt": "Hem tag of the 1998 Brazil white retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 218,
+   "album_id": "236990133",
+   "title": "新1998赛季巴西主场复古 6A",
+   "year": "1998",
+   "team_league": "巴西-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1998-brazil-home-retro-front-s218.webp",
+     "alt": "1998 Brazil home retro football jersey (variant 6A), front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1998-brazil-home-retro-back-s218.webp",
+     "alt": "1998 Brazil home retro football jersey (variant 6A), back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1998-brazil-home-retro-crest-s218.webp",
+     "alt": "Close-up of the Brazil crest on the 1998 Brazil home retro football jersey (variant 6A)",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1998-brazil-home-retro-collar-back-s218.webp",
+     "alt": "Back collar and fabric detail of the 1998 Brazil home retro football jersey (variant 6A)",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1998-brazil-home-retro-chest-sleeve-s218.webp",
+     "alt": "Chest and sleeve detail of the 1998 Brazil home retro football jersey (variant 6A)",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1998-brazil-home-retro-inner-label-s218.webp",
+     "alt": "Inner neck label of the 1998 Brazil home retro football jersey (variant 6A)",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1998-brazil-home-retro-hem-tag-s218.webp",
+     "alt": "Hem tag of the 1998 Brazil home retro football jersey (variant 6A)",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 221,
+   "album_id": "246881660",
+   "title": "1995赛季哥伦比亚主场复古8A",
+   "year": "1995",
+   "team_league": "哥伦比亚-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1995-colombia-home-retro-front.webp",
+     "alt": "1995 Colombia home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1995-colombia-home-retro-back.webp",
+     "alt": "1995 Colombia home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1995-colombia-home-retro-crest.webp",
+     "alt": "Close-up of the Colombia crest on the 1995 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1995-colombia-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1995 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1995-colombia-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1995 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1995-colombia-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1995 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1995-colombia-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1995 Colombia home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 222,
+   "album_id": "263218508",
+   "title": "1971赛季巴西主场复古 8A",
+   "year": "1971",
+   "team_league": "巴西-国家队",
+   "color": "黄色",
+   "material": "待确认",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1971-brazil-home-retro-front.webp",
+     "alt": "1971 Brazil home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1971-brazil-home-retro-back.webp",
+     "alt": "1971 Brazil home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1971-brazil-home-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 1971 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1971-brazil-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1971 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1971-brazil-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1971 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1971-brazil-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1971 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1971-brazil-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1971 Brazil home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 230,
+   "album_id": "199517953",
+   "title": "1998/99赛季喀麦隆客场黄色复古8A",
+   "year": "1998-1999",
+   "team_league": "喀麦隆-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1998-99-cameroon-away-retro-front.webp",
+     "alt": "1998-99 Cameroon away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1998-99-cameroon-away-retro-back.webp",
+     "alt": "1998-99 Cameroon away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1998-99-cameroon-away-retro-crest.webp",
+     "alt": "Close-up of the Cameroon crest on the 1998-99 Cameroon away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1998-99-cameroon-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 Cameroon away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1998-99-cameroon-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 Cameroon away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1998-99-cameroon-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 Cameroon away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1998-99-cameroon-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 Cameroon away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 239,
+   "album_id": "191751318",
+   "title": "1996赛季巴西客场复古5A",
+   "year": "1996",
+   "team_league": "巴西-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1996-brazil-away-retro-front.webp",
+     "alt": "1996 Brazil away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1996-brazil-away-retro-back.webp",
+     "alt": "1996 Brazil away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1996-brazil-away-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 1996 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1996-brazil-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1996 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1996-brazil-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1996 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1996-brazil-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1996 Brazil away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1996-brazil-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1996 Brazil away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 240,
+   "album_id": "191751027",
+   "title": "2014赛季阿根廷客场复古5A",
+   "year": "2014",
+   "team_league": "阿根廷-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2014-argentina-away-retro-front.webp",
+     "alt": "2014 Argentina away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2014-argentina-away-retro-back.webp",
+     "alt": "2014 Argentina away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2014-argentina-away-retro-crest.webp",
+     "alt": "Close-up of the Argentina crest on the 2014 Argentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2014-argentina-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2014 Argentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2014-argentina-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2014 Argentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2014-argentina-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2014 Argentina away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2014-argentina-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2014 Argentina away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 245,
+   "album_id": "193778606",
+   "title": "2010赛季巴西主场复古5A",
+   "year": "2010",
+   "team_league": "巴西-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（DRI-FIT）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2010-brazil-home-retro-front.webp",
+     "alt": "2010 Brazil home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2010-brazil-home-retro-back.webp",
+     "alt": "2010 Brazil home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2010-brazil-home-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 2010 Brazil home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2010-brazil-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2010 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2010-brazil-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2010 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2010-brazil-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2010 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2010-brazil-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2010 Brazil home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 248,
+   "album_id": "184328586",
+   "title": "2018赛季日本主场复古5A",
+   "year": "2018",
+   "team_league": "日本-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2018-japan-home-retro-front.webp",
+     "alt": "2018 Japan home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2018-japan-home-retro-back.webp",
+     "alt": "2018 Japan home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2018-japan-home-retro-crest.webp",
+     "alt": "Close-up of the Japan crest on the 2018 Japan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2018-japan-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2018 Japan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2018-japan-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2018 Japan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2018-japan-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2018 Japan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2018-japan-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2018 Japan home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 260,
+   "album_id": "173428225",
+   "title": "2014赛季阿根廷主场复古2A",
+   "year": "2014",
+   "team_league": "阿根廷-国家队",
+   "color": "蓝白",
+   "material": "100% 聚酯纤维（网眼透气，Climacool）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2014-argentina-home-retro-front.webp",
+     "alt": "2014 Argentina home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2014-argentina-home-retro-back.webp",
+     "alt": "2014 Argentina home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2014-argentina-home-retro-crest.webp",
+     "alt": "Close-up of the Argentina crest on the 2014 Argentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2014-argentina-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2014 Argentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2014-argentina-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2014 Argentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2014-argentina-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2014 Argentina home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2014-argentina-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2014 Argentina home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 276,
+   "album_id": "131864866",
+   "title": "2002赛季巴西主场复古0A",
+   "year": "2002",
+   "team_league": "巴西-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2002-brazil-home-retro-front.webp",
+     "alt": "2002 Brazil home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2002-brazil-home-retro-back.webp",
+     "alt": "2002 Brazil home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2002-brazil-home-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 2002 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2002-brazil-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2002 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2002-brazil-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2002 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2002-brazil-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2002 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2002-brazil-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2002 Brazil home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 280,
+   "album_id": "131858162",
+   "title": "1990赛季喀麦隆主场复古8A",
+   "year": "1990",
+   "team_league": "喀麦隆-国家队",
+   "color": "绿色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1990-cameroon-home-retro-front.webp",
+     "alt": "1990 Cameroon home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1990-cameroon-home-retro-back.webp",
+     "alt": "1990 Cameroon home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1990-cameroon-home-retro-crest.webp",
+     "alt": "Close-up of the Cameroon crest on the 1990 Cameroon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1990-cameroon-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1990 Cameroon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1990-cameroon-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1990 Cameroon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1990-cameroon-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1990 Cameroon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1990-cameroon-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1990 Cameroon home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 288,
+   "album_id": "213990983",
+   "title": "2001赛季哥伦比亚主场复古8A",
+   "year": "2001",
+   "team_league": "哥伦比亚-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2001-colombia-home-retro-front.webp",
+     "alt": "2001 Colombia home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2001-colombia-home-retro-back.webp",
+     "alt": "2001 Colombia home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2001-colombia-home-retro-crest.webp",
+     "alt": "Close-up of the Colombia crest on the 2001 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2001-colombia-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2001 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2001-colombia-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2001 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2001-colombia-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2001 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2001-colombia-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2001 Colombia home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 301,
+   "album_id": "259938644",
+   "title": "2016赛季巴西主场复古8A",
+   "year": "2016",
+   "team_league": "巴西-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（DRI-FIT）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2016-brazil-home-retro-front.webp",
+     "alt": "2016 Brazil home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2016-brazil-home-retro-back.webp",
+     "alt": "2016 Brazil home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2016-brazil-home-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 2016 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2016-brazil-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2016 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2016-brazil-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2016 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2016-brazil-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2016 Brazil home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2016-brazil-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2016 Brazil home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 319,
+   "album_id": "241160524",
+   "title": "1994赛季哥伦比亚客场蓝色复古8A",
+   "year": "1994",
+   "team_league": "哥伦比亚-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1994-colombia-away-retro-front.webp",
+     "alt": "1994 Colombia away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1994-colombia-away-retro-back.webp",
+     "alt": "1994 Colombia away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1994-colombia-away-retro-crest.webp",
+     "alt": "Close-up of the Colombia crest on the 1994 Colombia away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1994-colombia-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1994 Colombia away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1994-colombia-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1994 Colombia away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1994-colombia-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1994 Colombia away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1994-colombia-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1994 Colombia away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 343,
+   "album_id": "131871746",
+   "title": "2013/14赛季巴西黑色经典版球员款复古8A",
+   "year": "2013-2014",
+   "team_league": "巴西-国家队",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2013-14-brazil-retro-front.webp",
+     "alt": "2013-14 Brazil retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2013-14-brazil-retro-back.webp",
+     "alt": "2013-14 Brazil retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2013-14-brazil-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 2013-14 Brazil retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2013-14-brazil-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2013-14 Brazil retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2013-14-brazil-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2013-14 Brazil retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2013-14-brazil-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2013-14 Brazil retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2013-14-brazil-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2013-14 Brazil retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 354,
+   "album_id": "213722435",
+   "title": "2002赛季塞内加尔主场白色复古5A",
+   "year": "2002",
+   "team_league": "塞内加尔-国家队",
+   "color": "白色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2002-senegal-home-retro-front.webp",
+     "alt": "2002 Senegal home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2002-senegal-home-retro-back.webp",
+     "alt": "2002 Senegal home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2002-senegal-home-retro-crest.webp",
+     "alt": "Close-up of the Senegal crest on the 2002 Senegal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2002-senegal-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2002 Senegal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2002-senegal-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2002 Senegal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2002-senegal-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2002 Senegal home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2002-senegal-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2002 Senegal home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 355,
+   "album_id": "213722548",
+   "title": "2002赛季塞内加尔客场绿色复古5A",
+   "year": "2002",
+   "team_league": "塞内加尔-国家队",
+   "color": "绿色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2002-senegal-away-retro-front.webp",
+     "alt": "2002 Senegal away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2002-senegal-away-retro-back.webp",
+     "alt": "2002 Senegal away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2002-senegal-away-retro-crest.webp",
+     "alt": "Close-up of the Senegal crest on the 2002 Senegal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2002-senegal-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2002 Senegal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2002-senegal-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2002 Senegal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2002-senegal-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2002 Senegal away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2002-senegal-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2002 Senegal away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 376,
+   "album_id": "218939262",
+   "title": "2003/05赛季哥伦比亚主场复古 8A",
+   "year": "2003-2005",
+   "team_league": "哥伦比亚-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "2003-05-colombia-home-retro-front.webp",
+     "alt": "2003-05 Colombia home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "2003-05-colombia-home-retro-back.webp",
+     "alt": "2003-05 Colombia home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "2003-05-colombia-home-retro-crest.webp",
+     "alt": "Close-up of the Colombia crest on the 2003-05 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "2003-05-colombia-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2003-05 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "2003-05-colombia-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2003-05 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "2003-05-colombia-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2003-05 Colombia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "2003-05-colombia-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2003-05 Colombia home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 411,
+   "album_id": "214128504",
+   "title": "1990赛季哥伦比亚客场红色复古5A",
+   "year": "1990",
+   "team_league": "哥伦比亚-国家队",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "1990-colombia-away-retro-front.webp",
+     "alt": "1990 Colombia away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "1990-colombia-away-retro-back.webp",
+     "alt": "1990 Colombia away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "1990-colombia-away-retro-crest.webp",
+     "alt": "Close-up of the Colombia crest on the 1990 Colombia away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "1990-colombia-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1990 Colombia away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "1990-colombia-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1990 Colombia away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "1990-colombia-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1990 Colombia away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "1990-colombia-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1990 Colombia away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 412,
+   "album_id": "240162866",
+   "title": "日本国家队复古休闲文化针织adidas短袖V领球衣",
+   "year": "未注明",
+   "team_league": "日本-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g3",
+   "group_name": "国家队·美洲亚非",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": null,
+     "file": "japan-retro-front.webp",
+     "alt": "Japan retro casual knit Adidas short-sleeve V-neck football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": null,
+     "file": "japan-retro-back.webp",
+     "alt": "Japan retro casual knit Adidas short-sleeve V-neck football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": null,
+     "file": "japan-retro-crest.webp",
+     "alt": "Close-up of the Japan crest on the retro casual knit football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": null,
+     "file": "japan-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the Japan retro casual knit football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": null,
+     "file": "japan-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the Japan retro casual knit football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": null,
+     "file": "japan-retro-inner-label.webp",
+     "alt": "Inner neck label of the Japan retro casual knit football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": null,
+     "file": "japan-retro-hem-tag.webp",
+     "alt": "Hem tag of the Japan retro casual knit football jersey",
+     "inferred": true
+    }
+   ]
+  }
+ ]
+}
