@@ -1,0 +1,2739 @@
+{
+ "group": "g2",
+ "group_name": "国家队·欧洲二",
+ "category": "国家队",
+ "products_total": 42,
+ "images_total": 294,
+ "products": [
+  {
+   "seq": 1,
+   "album_id": "256078789",
+   "title": "1998赛季意大利主场复古",
+   "year": "1998",
+   "team_league": "意大利-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-italy-home-retro-front.webp",
+     "alt": "1998 Italy home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-italy-home-retro-back.webp",
+     "alt": "1998 Italy home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-italy-home-retro-crest.webp",
+     "alt": "Close-up of the Italy crest on the 1998 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-italy-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998 Italy home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-italy-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998 Italy home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-italy-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998 Italy home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-italy-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998 Italy home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 7,
+   "album_id": "233359223",
+   "title": "1997/98赛季挪威主场复古",
+   "year": "1997-1998",
+   "team_league": "挪威-国家队",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1997-98-norway-home-retro-front.webp",
+     "alt": "1997-98 Norway home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1997-98-norway-home-retro-back.webp",
+     "alt": "1997-98 Norway home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1997-98-norway-home-retro-crest.webp",
+     "alt": "Close-up of the Norway crest on the 1997-98 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1997-98-norway-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1997-98 Norway home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1997-98-norway-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1997-98 Norway home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1997-98-norway-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1997-98 Norway home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1997-98-norway-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1997-98 Norway home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 8,
+   "album_id": "161839185",
+   "title": "1992赛季英格兰二客复古8A",
+   "year": "1992",
+   "team_league": "英格兰-国家队",
+   "color": "浅蓝",
+   "material": "待确认",
+   "brand": "待确认",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1992-england-second-away-retro-front.webp",
+     "alt": "1992 England second-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1992-england-second-away-retro-back.webp",
+     "alt": "1992 England second-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1992-england-second-away-retro-crest.webp",
+     "alt": "Close-up of the England crest on the 1992 second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1992-england-second-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1992 England second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1992-england-second-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1992 England second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1992-england-second-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1992 England second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1992-england-second-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1992 England second-away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 11,
+   "album_id": "153725020",
+   "title": "1996赛季德国主场复古2A",
+   "year": "1996",
+   "team_league": "德国-国家队",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1996-germany-home-retro-front.webp",
+     "alt": "1996 Germany home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1996-germany-home-retro-back.webp",
+     "alt": "1996 Germany home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1996-germany-home-retro-crest.webp",
+     "alt": "Close-up of the Germany crest on the 1996 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1996-germany-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1996 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1996-germany-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1996 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1996-germany-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1996 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1996-germany-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1996 Germany home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 35,
+   "album_id": "193779634",
+   "title": "1996赛季意大利客场复古8A",
+   "year": "1996",
+   "team_league": "意大利-国家队",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1996-italy-away-retro-front.webp",
+     "alt": "1996 Italy away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1996-italy-away-retro-back.webp",
+     "alt": "1996 Italy away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1996-italy-away-retro-crest.webp",
+     "alt": "Close-up of the Italy crest on the 1996 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1996-italy-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1996 Italy away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1996-italy-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1996 Italy away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1996-italy-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1996 Italy away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1996-italy-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1996 Italy away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 59,
+   "album_id": "253193785",
+   "title": "2018赛季克罗地亚主场复古上衣8A",
+   "year": "2018",
+   "team_league": "克罗地亚-国家队",
+   "color": "红白",
+   "material": "100% 聚酯纤维（DRI-FIT）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2018-croatia-home-retro-front.webp",
+     "alt": "2018 Croatia home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2018-croatia-home-retro-back.webp",
+     "alt": "2018 Croatia home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2018-croatia-home-retro-crest.webp",
+     "alt": "Close-up of the Croatia crest on the 2018 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2018-croatia-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2018 Croatia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2018-croatia-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2018 Croatia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2018-croatia-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2018 Croatia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2018-croatia-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2018 Croatia home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 93,
+   "album_id": "131899230",
+   "title": "1992/94赛季爱尔兰主场复古5A",
+   "year": "1992-1994",
+   "team_league": "爱尔兰-国家队",
+   "color": "绿色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1992-94-ireland-home-retro-front.webp",
+     "alt": "1992-94 Ireland home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1992-94-ireland-home-retro-back.webp",
+     "alt": "1992-94 Ireland home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1992-94-ireland-home-retro-crest.webp",
+     "alt": "Close-up of the Ireland crest on the 1992-94 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1992-94-ireland-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1992-94 Ireland home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1992-94-ireland-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1992-94 Ireland home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1992-94-ireland-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1992-94 Ireland home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1992-94-ireland-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1992-94 Ireland home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 96,
+   "album_id": "131900127",
+   "title": "1982赛季英格兰客场复古5A",
+   "year": "1982",
+   "team_league": "英格兰-国家队",
+   "color": "红色",
+   "material": "待确认",
+   "brand": "待确认",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1982-england-away-retro-front.webp",
+     "alt": "1982 England away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1982-england-away-retro-back.webp",
+     "alt": "1982 England away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1982-england-away-retro-crest.webp",
+     "alt": "Close-up of the England crest on the 1982 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1982-england-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1982 England away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1982-england-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1982 England away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1982-england-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1982 England away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1982-england-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1982 England away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 98,
+   "album_id": "161838358",
+   "title": "1992赛季英格兰客场复古8A",
+   "year": "1992",
+   "team_league": "英格兰-国家队",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "待确认",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1992-england-away-retro-front.webp",
+     "alt": "1992 England away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1992-england-away-retro-back.webp",
+     "alt": "1992 England away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1992-england-away-retro-crest.webp",
+     "alt": "Close-up of the England crest on the 1992 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1992-england-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1992 England away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1992-england-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1992 England away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1992-england-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1992 England away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1992-england-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1992 England away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 99,
+   "album_id": "161836150",
+   "title": "1992赛季英格兰主场复古8A",
+   "year": "1992",
+   "team_league": "英格兰-国家队",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "待确认",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1992-england-home-retro-front.webp",
+     "alt": "1992 England home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1992-england-home-retro-back.webp",
+     "alt": "1992 England home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1992-england-home-retro-crest.webp",
+     "alt": "Close-up of the England crest on the 1992 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1992-england-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1992 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1992-england-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1992 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1992-england-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1992 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1992-england-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1992 England home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 100,
+   "album_id": "165201059",
+   "title": "2002/03赛季德国主场复古5A",
+   "year": "2002-2003",
+   "team_league": "德国-国家队",
+   "color": "白色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2002-03-germany-home-retro-front.webp",
+     "alt": "2002-03 Germany home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2002-03-germany-home-retro-back.webp",
+     "alt": "2002-03 Germany home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2002-03-germany-home-retro-crest.webp",
+     "alt": "Close-up of the Germany crest on the 2002-03 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2002-03-germany-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2002-03 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2002-03-germany-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2002-03 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2002-03-germany-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2002-03 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2002-03-germany-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2002-03 Germany home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 101,
+   "album_id": "162281845",
+   "title": "2014赛季德国客场复古7A",
+   "year": "2014",
+   "team_league": "德国-国家队",
+   "color": "黑色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2014-germany-away-retro-front.webp",
+     "alt": "2014 Germany away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2014-germany-away-retro-back.webp",
+     "alt": "2014 Germany away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2014-germany-away-retro-crest.webp",
+     "alt": "Close-up of the Germany crest on the 2014 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2014-germany-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2014 Germany away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2014-germany-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2014 Germany away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2014-germany-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2014 Germany away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2014-germany-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2014 Germany away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 104,
+   "album_id": "157998862",
+   "title": "1996/98赛季苏格兰客场复古8A",
+   "year": "1996-1998",
+   "team_league": "苏格兰-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1996-98-scotland-away-retro-front.webp",
+     "alt": "1996-98 Scotland away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1996-98-scotland-away-retro-back.webp",
+     "alt": "1996-98 Scotland away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1996-98-scotland-away-retro-crest.webp",
+     "alt": "Close-up of the Scotland crest on the 1996-98 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1996-98-scotland-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1996-98 Scotland away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1996-98-scotland-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1996-98 Scotland away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1996-98-scotland-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1996-98 Scotland away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1996-98-scotland-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1996-98 Scotland away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 106,
+   "album_id": "160774548",
+   "title": "2016/17赛季冰岛主场复古8A",
+   "year": "2016-2017",
+   "team_league": "冰岛-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2016-17-iceland-home-retro-front.webp",
+     "alt": "2016-17 Iceland home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2016-17-iceland-home-retro-back.webp",
+     "alt": "2016-17 Iceland home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2016-17-iceland-home-retro-crest.webp",
+     "alt": "Close-up of the Iceland crest on the 2016-17 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2016-17-iceland-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2016-17 Iceland home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2016-17-iceland-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2016-17 Iceland home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2016-17-iceland-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2016-17 Iceland home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2016-17-iceland-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2016-17 Iceland home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 115,
+   "album_id": "224966977",
+   "title": "1994/95赛季挪威主场复古2 B",
+   "year": "1994-1995",
+   "team_league": "挪威-国家队",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1994-95-norway-home-retro-front.webp",
+     "alt": "1994-95 Norway home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1994-95-norway-home-retro-back.webp",
+     "alt": "1994-95 Norway home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1994-95-norway-home-retro-crest.webp",
+     "alt": "Close-up of the Norway crest on the 1994-95 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1994-95-norway-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1994-95 Norway home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1994-95-norway-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1994-95 Norway home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1994-95-norway-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1994-95 Norway home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1994-95-norway-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1994-95 Norway home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 143,
+   "album_id": "131897821",
+   "title": "长袖：2002赛季英格兰主场复古5B",
+   "year": "2002",
+   "team_league": "英格兰-国家队",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2002-england-home-long-sleeve-retro-front.webp",
+     "alt": "2002 England home long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2002-england-home-long-sleeve-retro-back.webp",
+     "alt": "2002 England home long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2002-england-home-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the England crest on the 2002 home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2002-england-home-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2002 England home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2002-england-home-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2002 England home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2002-england-home-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2002 England home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2002-england-home-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2002 England home long-sleeve retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 165,
+   "album_id": "253651221",
+   "title": "1994赛季巴斯克主场绿色复古 5A",
+   "year": "1994",
+   "team_league": "巴斯克-国家队",
+   "color": "绿色",
+   "material": "100% 聚酯纤维",
+   "brand": "待确认",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1994-basque-country-home-retro-front.webp",
+     "alt": "1994 Basque Country home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1994-basque-country-home-retro-back.webp",
+     "alt": "1994 Basque Country home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1994-basque-country-home-retro-crest.webp",
+     "alt": "Close-up of the Basque Country crest on the 1994 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1994-basque-country-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1994 Basque Country home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1994-basque-country-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1994 Basque Country home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1994-basque-country-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1994 Basque Country home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1994-basque-country-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1994 Basque Country home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 166,
+   "album_id": "202783857",
+   "title": "2006赛季意大利守门员复古8A",
+   "year": "2006",
+   "team_league": "意大利-国家队",
+   "color": "金色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2006-italy-retro-front.webp",
+     "alt": "2006 Italy goalkeeper retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2006-italy-retro-back.webp",
+     "alt": "2006 Italy goalkeeper retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2006-italy-retro-crest.webp",
+     "alt": "Close-up of the Italy crest on the 2006 goalkeeper retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2006-italy-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2006 Italy goalkeeper retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2006-italy-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2006 Italy goalkeeper retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2006-italy-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2006 Italy goalkeeper retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2006-italy-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2006 Italy goalkeeper retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 176,
+   "album_id": "166893800",
+   "title": "2006赛季德国主场复古8A",
+   "year": "2006",
+   "team_league": "德国-国家队",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2006-germany-home-retro-front.webp",
+     "alt": "2006 Germany home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2006-germany-home-retro-back.webp",
+     "alt": "2006 Germany home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2006-germany-home-retro-crest.webp",
+     "alt": "Close-up of the Germany crest on the 2006 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2006-germany-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2006 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2006-germany-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2006 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2006-germany-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2006 Germany home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2006-germany-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2006 Germany home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 180,
+   "album_id": "193779055",
+   "title": "2012赛季意大利主场复古5A",
+   "year": "2012",
+   "team_league": "意大利-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2012-italy-home-retro-front.webp",
+     "alt": "2012 Italy home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2012-italy-home-retro-back.webp",
+     "alt": "2012 Italy home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2012-italy-home-retro-crest.webp",
+     "alt": "Close-up of the Italy crest on the 2012 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2012-italy-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2012 Italy home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2012-italy-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2012 Italy home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2012-italy-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2012 Italy home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2012-italy-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2012 Italy home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 191,
+   "album_id": "161429542",
+   "title": "1998赛季克罗地亚客场复古上衣5A",
+   "year": "1998",
+   "team_league": "克罗地亚-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-croatia-away-retro-front.webp",
+     "alt": "1998 Croatia away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-croatia-away-retro-back.webp",
+     "alt": "1998 Croatia away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-croatia-away-retro-crest.webp",
+     "alt": "Close-up of the Croatia crest on the 1998 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-croatia-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998 Croatia away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-croatia-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998 Croatia away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-croatia-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998 Croatia away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-croatia-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998 Croatia away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 192,
+   "album_id": "160774919",
+   "title": "1998赛季克罗地亚主场复古5A",
+   "year": "1998",
+   "team_league": "克罗地亚-国家队",
+   "color": "红白",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-croatia-home-retro-front.webp",
+     "alt": "1998 Croatia home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-croatia-home-retro-back.webp",
+     "alt": "1998 Croatia home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-croatia-home-retro-crest.webp",
+     "alt": "Close-up of the Croatia crest on the 1998 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-croatia-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998 Croatia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-croatia-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998 Croatia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-croatia-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998 Croatia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-croatia-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998 Croatia home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 198,
+   "album_id": "166793217",
+   "title": "1998赛季德国主场复古5A",
+   "year": "1998",
+   "team_league": "德国-国家队",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-germany-home-retro-front.webp",
+     "alt": "1998 Germany home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-germany-home-retro-back.webp",
+     "alt": "1998 Germany home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-germany-home-retro-crest.webp",
+     "alt": "Close-up of the Germany crest on the 1998 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-germany-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-germany-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-germany-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-germany-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998 Germany home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 199,
+   "album_id": "131862831",
+   "title": "1999/01赛季英格兰主场复古8A",
+   "year": "1999-2001",
+   "team_league": "英格兰-国家队",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1999-01-england-home-retro-front.webp",
+     "alt": "1999-01 England home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1999-01-england-home-retro-back.webp",
+     "alt": "1999-01 England home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1999-01-england-home-retro-crest.webp",
+     "alt": "Close-up of the England crest on the 1999-01 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1999-01-england-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1999-01 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1999-01-england-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1999-01 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1999-01-england-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1999-01 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1999-01-england-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1999-01 England home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 206,
+   "album_id": "131900151",
+   "title": "1982赛季英格兰主场复古5A",
+   "year": "1982",
+   "team_league": "英格兰-国家队",
+   "color": "白色",
+   "material": "针织棉",
+   "brand": "待确认",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1982-england-home-retro-front.webp",
+     "alt": "1982 England home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1982-england-home-retro-back.webp",
+     "alt": "1982 England home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1982-england-home-retro-crest.webp",
+     "alt": "Close-up of the England crest on the 1982 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1982-england-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1982 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1982-england-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1982 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1982-england-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1982 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1982-england-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1982 England home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 208,
+   "album_id": "166506422",
+   "title": "1986赛季德国主场复古5A",
+   "year": "1986",
+   "team_league": "德国-国家队",
+   "color": "白色",
+   "material": "待确认",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1986-germany-home-retro-front.webp",
+     "alt": "1986 Germany home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1986-germany-home-retro-back.webp",
+     "alt": "1986 Germany home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1986-germany-home-retro-crest.webp",
+     "alt": "Close-up of the Germany crest on the 1986 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1986-germany-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1986 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1986-germany-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1986 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1986-germany-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1986 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1986-germany-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1986 Germany home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 223,
+   "album_id": "262273564",
+   "title": "2006赛季意大利主场复古8A（鱼鳞布）",
+   "year": "2006",
+   "team_league": "意大利-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2006-italy-home-retro-front-s223.webp",
+     "alt": "2006 Italy home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2006-italy-home-retro-back-s223.webp",
+     "alt": "2006 Italy home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2006-italy-home-retro-crest-s223.webp",
+     "alt": "Close-up of the Italy crest on the 2006 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2006-italy-home-retro-collar-back-s223.webp",
+     "alt": "Back collar and fabric detail of the 2006 Italy home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2006-italy-home-retro-chest-sleeve-s223.webp",
+     "alt": "Chest and sleeve detail of the 2006 Italy home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2006-italy-home-retro-inner-label-s223.webp",
+     "alt": "Inner neck label of the 2006 Italy home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2006-italy-home-retro-hem-tag-s223.webp",
+     "alt": "Hem tag of the 2006 Italy home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 224,
+   "album_id": "161822728",
+   "title": "2006赛季意大利主场复古8A（雨伞布）",
+   "year": "2006",
+   "team_league": "意大利-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2006-italy-home-retro-front-s224.webp",
+     "alt": "2006 Italy home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2006-italy-home-retro-back-s224.webp",
+     "alt": "2006 Italy home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2006-italy-home-retro-crest-s224.webp",
+     "alt": "Close-up of the Italy crest on the 2006 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2006-italy-home-retro-collar-back-s224.webp",
+     "alt": "Back collar and fabric detail of the 2006 Italy home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2006-italy-home-retro-chest-sleeve-s224.webp",
+     "alt": "Chest and sleeve detail of the 2006 Italy home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2006-italy-home-retro-inner-label-s224.webp",
+     "alt": "Inner neck label of the 2006 Italy home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2006-italy-home-retro-hem-tag-s224.webp",
+     "alt": "Hem tag of the 2006 Italy home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 234,
+   "album_id": "197447932",
+   "title": "1998赛季英格兰客场复古8A",
+   "year": "1998",
+   "team_league": "英格兰-国家队",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-england-away-retro-front.webp",
+     "alt": "1998 England away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-england-away-retro-back.webp",
+     "alt": "1998 England away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-england-away-retro-crest.webp",
+     "alt": "Close-up of the England crest on the 1998 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-england-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998 England away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-england-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998 England away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-england-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998 England away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-england-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998 England away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 247,
+   "album_id": "193077088",
+   "title": "1988赛季东德主场复古5A",
+   "year": "1988",
+   "team_league": "东德-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "待确认",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1988-east-germany-home-retro-front.webp",
+     "alt": "1988 East Germany home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1988-east-germany-home-retro-back.webp",
+     "alt": "1988 East Germany home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1988-east-germany-home-retro-crest.webp",
+     "alt": "Close-up of the East Germany crest on the 1988 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1988-east-germany-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1988 East Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1988-east-germany-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1988 East Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1988-east-germany-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1988 East Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1988-east-germany-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1988 East Germany home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 254,
+   "album_id": "190221921",
+   "title": "2006赛季英格兰主场复古5A",
+   "year": "2006",
+   "team_league": "英格兰-国家队",
+   "color": "白色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2006-england-home-retro-front.webp",
+     "alt": "2006 England home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2006-england-home-retro-back.webp",
+     "alt": "2006 England home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2006-england-home-retro-crest.webp",
+     "alt": "Close-up of the England crest on the 2006 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2006-england-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2006 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2006-england-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2006 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2006-england-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2006 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2006-england-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2006 England home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 263,
+   "album_id": "163949893",
+   "title": "2012赛季波兰主场复古8A",
+   "year": "2012",
+   "team_league": "波兰-国家队",
+   "color": "白色",
+   "material": "100% 聚酯纤维（网眼透气，DRI-FIT）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2012-poland-home-retro-front.webp",
+     "alt": "2012 Poland home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2012-poland-home-retro-back.webp",
+     "alt": "2012 Poland home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2012-poland-home-retro-crest.webp",
+     "alt": "Close-up of the Poland crest on the 2012 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2012-poland-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2012 Poland home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2012-poland-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2012 Poland home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2012-poland-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2012 Poland home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2012-poland-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2012 Poland home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 264,
+   "album_id": "163949561",
+   "title": "2002赛季苏格兰客场复古8A",
+   "year": "2002",
+   "team_league": "苏格兰-国家队",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2002-scotland-away-retro-front.webp",
+     "alt": "2002 Scotland away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2002-scotland-away-retro-back.webp",
+     "alt": "2002 Scotland away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2002-scotland-away-retro-crest.webp",
+     "alt": "Close-up of the Scotland crest on the 2002 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2002-scotland-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2002 Scotland away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2002-scotland-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2002 Scotland away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2002-scotland-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2002 Scotland away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2002-scotland-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2002 Scotland away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 271,
+   "album_id": "131898664",
+   "title": "1990赛季南斯拉夫主场复古8A",
+   "year": "1990",
+   "team_league": "南斯拉夫-国家队",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1990-yugoslavia-home-retro-front.webp",
+     "alt": "1990 Yugoslavia home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1990-yugoslavia-home-retro-back.webp",
+     "alt": "1990 Yugoslavia home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1990-yugoslavia-home-retro-crest.webp",
+     "alt": "Close-up of the Yugoslavia crest on the 1990 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1990-yugoslavia-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1990 Yugoslavia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1990-yugoslavia-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1990 Yugoslavia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1990-yugoslavia-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1990 Yugoslavia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1990-yugoslavia-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1990 Yugoslavia home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 277,
+   "album_id": "131857885",
+   "title": "1987/88赛季苏格兰主复古5A",
+   "year": "1987-1988",
+   "team_league": "苏格兰-国家队",
+   "color": "蓝色",
+   "material": "棉质",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1987-88-scotland-home-retro-front.webp",
+     "alt": "1987-88 Scotland home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1987-88-scotland-home-retro-back.webp",
+     "alt": "1987-88 Scotland home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1987-88-scotland-home-retro-crest.webp",
+     "alt": "Close-up of the Scotland crest on the 1987-88 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1987-88-scotland-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1987-88 Scotland home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1987-88-scotland-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1987-88 Scotland home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1987-88-scotland-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1987-88 Scotland home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1987-88-scotland-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1987-88 Scotland home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 292,
+   "album_id": "131858917",
+   "title": "1998/99赛季挪威主场复古 8A",
+   "year": "1998-1999",
+   "team_league": "挪威-国家队",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-99-norway-home-retro-front.webp",
+     "alt": "1998-99 Norway home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-99-norway-home-retro-back.webp",
+     "alt": "1998-99 Norway home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-99-norway-home-retro-crest.webp",
+     "alt": "Close-up of the Norway crest on the 1998-99 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-99-norway-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 Norway home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-99-norway-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 Norway home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-99-norway-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 Norway home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-99-norway-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 Norway home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 297,
+   "album_id": "253651331",
+   "title": "1994赛季巴斯克客场黑色复古 5A",
+   "year": "1994",
+   "team_league": "巴斯克-国家队",
+   "color": "黑色",
+   "material": "100% 聚酯纤维",
+   "brand": "待确认",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1994-basque-country-away-retro-front.webp",
+     "alt": "1994 Basque Country away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1994-basque-country-away-retro-back.webp",
+     "alt": "1994 Basque Country away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1994-basque-country-away-retro-crest.webp",
+     "alt": "Close-up of the Basque Country crest on the 1994 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1994-basque-country-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1994 Basque Country away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1994-basque-country-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1994 Basque Country away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1994-basque-country-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1994 Basque Country away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1994-basque-country-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1994 Basque Country away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 300,
+   "album_id": "244266545",
+   "title": "长袖：2002赛季爱尔兰主场复古5B",
+   "year": "2002",
+   "team_league": "爱尔兰-国家队",
+   "color": "绿色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2002-ireland-home-long-sleeve-retro-front.webp",
+     "alt": "2002 Ireland home long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2002-ireland-home-long-sleeve-retro-back.webp",
+     "alt": "2002 Ireland home long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2002-ireland-home-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Ireland crest on the 2002 home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2002-ireland-home-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2002 Ireland home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2002-ireland-home-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2002 Ireland home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2002-ireland-home-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2002 Ireland home long-sleeve retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2002-ireland-home-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2002 Ireland home long-sleeve retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 303,
+   "album_id": "131854212",
+   "title": "2002赛季爱尔兰主场复古 0B",
+   "year": "2002",
+   "team_league": "爱尔兰-国家队",
+   "color": "绿色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2002-ireland-home-retro-front.webp",
+     "alt": "2002 Ireland home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2002-ireland-home-retro-back.webp",
+     "alt": "2002 Ireland home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2002-ireland-home-retro-crest.webp",
+     "alt": "Close-up of the Ireland crest on the 2002 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2002-ireland-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2002 Ireland home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2002-ireland-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2002 Ireland home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2002-ireland-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2002 Ireland home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2002-ireland-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2002 Ireland home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 326,
+   "album_id": "253193625",
+   "title": "2018赛季克罗地亚客场蓝黑复古上衣8A",
+   "year": "2018",
+   "team_league": "克罗地亚-国家队",
+   "color": "蓝黑",
+   "material": "100% 聚酯纤维（DRI-FIT）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2018-croatia-away-retro-front.webp",
+     "alt": "2018 Croatia away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2018-croatia-away-retro-back.webp",
+     "alt": "2018 Croatia away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2018-croatia-away-retro-crest.webp",
+     "alt": "Close-up of the Croatia crest on the 2018 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2018-croatia-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2018 Croatia away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2018-croatia-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2018 Croatia away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2018-croatia-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2018 Croatia away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2018-croatia-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2018 Croatia away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 402,
+   "album_id": "131900006",
+   "title": "1994/95赛季英格兰主场复古8A",
+   "year": "1994-1995",
+   "team_league": "英格兰-国家队",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1994-95-england-home-retro-front.webp",
+     "alt": "1994-95 England home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1994-95-england-home-retro-back.webp",
+     "alt": "1994-95 England home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1994-95-england-home-retro-crest.webp",
+     "alt": "Close-up of the England crest on the 1994-95 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1994-95-england-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1994-95 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1994-95-england-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1994-95 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1994-95-england-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1994-95 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1994-95-england-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1994-95 England home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 413,
+   "album_id": "164307382",
+   "title": "2012/14赛季苏格兰主场复古8A",
+   "year": "2012-2014",
+   "team_league": "苏格兰-国家队",
+   "color": "藏青",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g2",
+   "group_name": "国家队·欧洲二",
+   "category": "国家队",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2012-14-scotland-home-retro-front.webp",
+     "alt": "2012-14 Scotland home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2012-14-scotland-home-retro-back.webp",
+     "alt": "2012-14 Scotland home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2012-14-scotland-home-retro-crest.webp",
+     "alt": "Close-up of the Scotland crest on the 2012-14 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2012-14-scotland-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2012-14 Scotland home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2012-14-scotland-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2012-14 Scotland home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2012-14-scotland-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2012-14 Scotland home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2012-14-scotland-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2012-14 Scotland home retro football jersey",
+     "inferred": true
+    }
+   ]
+  }
+ ]
+}
