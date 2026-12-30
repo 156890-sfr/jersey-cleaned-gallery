@@ -1,0 +1,3974 @@
+{
+ "group": "g6",
+ "group_name": "俱乐部·意甲",
+ "category": "俱乐部",
+ "products_total": 61,
+ "images_total": 427,
+ "products": [
+  {
+   "seq": 25,
+   "album_id": "200295213",
+   "title": "长袖：1998/99赛季罗马客场复古3B",
+   "year": "1998-1999",
+   "team_league": "罗马-意甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-99-roma-away-long-sleeve-retro-front.webp",
+     "alt": "1998-99 Roma away long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-99-roma-away-long-sleeve-retro-back.webp",
+     "alt": "1998-99 Roma away long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-99-roma-away-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Roma crest on the 1998-99 away long-sleeve retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-99-roma-away-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 Roma away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-99-roma-away-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 Roma away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-99-roma-away-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 Roma away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-99-roma-away-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 Roma away long-sleeve retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 27,
+   "album_id": "202216686",
+   "title": "1998/99佛罗伦萨客场复古0 B",
+   "year": "1998-1999",
+   "team_league": "佛罗伦萨-意甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-99-fiorentina-away-retro-front.webp",
+     "alt": "1998-99 Fiorentina away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-99-fiorentina-away-retro-back.webp",
+     "alt": "1998-99 Fiorentina away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-99-fiorentina-away-retro-crest.webp",
+     "alt": "Close-up of the Fiorentina crest on the 1998-99 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-99-fiorentina-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 Fiorentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-99-fiorentina-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 Fiorentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-99-fiorentina-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 Fiorentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-99-fiorentina-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 Fiorentina away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 28,
+   "album_id": "195698465",
+   "title": "1997/98赛季国米客场复古8A",
+   "year": "1997-1998",
+   "team_league": "国米-意甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1997-98-inter-milan-away-retro-front.webp",
+     "alt": "1997-98 Inter Milan away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1997-98-inter-milan-away-retro-back.webp",
+     "alt": "1997-98 Inter Milan away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1997-98-inter-milan-away-retro-crest.webp",
+     "alt": "Close-up of the Inter Milan crest on the 1997-98 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1997-98-inter-milan-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1997-98 Inter Milan away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1997-98-inter-milan-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1997-98 Inter Milan away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1997-98-inter-milan-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1997-98 Inter Milan away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1997-98-inter-milan-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1997-98 Inter Milan away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 30,
+   "album_id": "199239189",
+   "title": "1999/00赛季罗马客场复古5A",
+   "year": "1999-2000",
+   "team_league": "罗马-意甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1999-00-roma-away-retro-front.webp",
+     "alt": "1999-00 Roma away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1999-00-roma-away-retro-back.webp",
+     "alt": "1999-00 Roma away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1999-00-roma-away-retro-crest.webp",
+     "alt": "Close-up of the Roma crest on the 1999-00 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1999-00-roma-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1999-00 Roma away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1999-00-roma-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1999-00 Roma away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1999-00-roma-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1999-00 Roma away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1999-00-roma-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1999-00 Roma away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 40,
+   "album_id": "189638236",
+   "title": "1992/94赛季罗马主场复古8A",
+   "year": "1992-1994",
+   "team_league": "罗马-意甲",
+   "color": "酒红",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1992-94-roma-home-retro-front.webp",
+     "alt": "1992-94 Roma home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1992-94-roma-home-retro-back.webp",
+     "alt": "1992-94 Roma home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1992-94-roma-home-retro-crest.webp",
+     "alt": "Close-up of the Roma crest on the 1992-94 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1992-94-roma-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1992-94 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1992-94-roma-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1992-94 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1992-94-roma-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1992-94 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1992-94-roma-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1992-94 Roma home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 47,
+   "album_id": "211404747",
+   "title": "2010/11赛季国米主场复古8 A",
+   "year": "2010-2011",
+   "team_league": "国米-意甲",
+   "color": "蓝黑",
+   "material": "100% 聚酯纤维（DRI-FIT）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2010-11-inter-milan-home-retro-front.webp",
+     "alt": "2010-11 Inter Milan home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2010-11-inter-milan-home-retro-back.webp",
+     "alt": "2010-11 Inter Milan home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2010-11-inter-milan-home-retro-crest.webp",
+     "alt": "Close-up of the Inter Milan crest on the 2010-11 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2010-11-inter-milan-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2010-11 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2010-11-inter-milan-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2010-11 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2010-11-inter-milan-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2010-11 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2010-11-inter-milan-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2010-11 Inter Milan home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 48,
+   "album_id": "220652288",
+   "title": "1992/93佛罗伦萨主场复古5 A",
+   "year": "1992-1993",
+   "team_league": "佛罗伦萨-意甲",
+   "color": "紫色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1992-93-fiorentina-home-retro-front.webp",
+     "alt": "1992-93 Fiorentina home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1992-93-fiorentina-home-retro-back.webp",
+     "alt": "1992-93 Fiorentina home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1992-93-fiorentina-home-retro-crest.webp",
+     "alt": "Close-up of the Fiorentina crest on the 1992-93 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1992-93-fiorentina-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1992-93 Fiorentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1992-93-fiorentina-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1992-93 Fiorentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1992-93-fiorentina-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1992-93 Fiorentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1992-93-fiorentina-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1992-93 Fiorentina home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 49,
+   "album_id": "220653385",
+   "title": "2000/01赛季罗马主场复古 8A",
+   "year": "2000-2001",
+   "team_league": "罗马-意甲",
+   "color": "红黄",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2000-01-roma-home-retro-front.webp",
+     "alt": "2000-01 Roma home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2000-01-roma-home-retro-back.webp",
+     "alt": "2000-01 Roma home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2000-01-roma-home-retro-crest.webp",
+     "alt": "Close-up of the Roma crest on the 2000-01 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2000-01-roma-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2000-01 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2000-01-roma-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2000-01 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2000-01-roma-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2000-01 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2000-01-roma-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2000-01 Roma home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 52,
+   "album_id": "241156130",
+   "title": "1995/97赛季尤文图斯主场复古5A",
+   "year": "1995-1997",
+   "team_league": "尤文图斯-意甲",
+   "color": "黑白",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1995-97-juventus-home-retro-front.webp",
+     "alt": "1995-97 Juventus home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1995-97-juventus-home-retro-back.webp",
+     "alt": "1995-97 Juventus home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1995-97-juventus-home-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 1995-97 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1995-97-juventus-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1995-97 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1995-97-juventus-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1995-97 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1995-97-juventus-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1995-97 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1995-97-juventus-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1995-97 Juventus home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 53,
+   "album_id": "241158506",
+   "title": "2018/19赛季尤文图斯主场复古 5A",
+   "year": "2018-2019",
+   "team_league": "尤文图斯-意甲",
+   "color": "黑白",
+   "material": "100% 聚酯纤维（Climacool）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2018-19-juventus-home-retro-front.webp",
+     "alt": "2018-19 Juventus home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2018-19-juventus-home-retro-back.webp",
+     "alt": "2018-19 Juventus home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2018-19-juventus-home-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 2018-19 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2018-19-juventus-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2018-19 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2018-19-juventus-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2018-19 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2018-19-juventus-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2018-19 Juventus home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2018-19-juventus-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2018-19 Juventus home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 54,
+   "album_id": "257224431",
+   "title": "2015/16赛季尤文图斯主场复古 8A",
+   "year": "2015-2016",
+   "team_league": "尤文图斯-意甲",
+   "color": "黑白",
+   "material": "100% 聚酯纤维（Climacool）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2015-16-juventus-home-retro-front.webp",
+     "alt": "2015-16 Juventus home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2015-16-juventus-home-retro-back.webp",
+     "alt": "2015-16 Juventus home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2015-16-juventus-home-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 2015-16 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2015-16-juventus-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2015-16 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2015-16-juventus-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2015-16 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2015-16-juventus-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2015-16 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2015-16-juventus-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2015-16 Juventus home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 60,
+   "album_id": "250368248",
+   "title": "2016/17赛季尤文图斯主场复古 8A",
+   "year": "2016-2017",
+   "team_league": "尤文图斯-意甲",
+   "color": "黑白",
+   "material": "100% 聚酯纤维（Climacool）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2016-17-juventus-home-retro-front.webp",
+     "alt": "2016-17 Juventus home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2016-17-juventus-home-retro-back.webp",
+     "alt": "2016-17 Juventus home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2016-17-juventus-home-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 2016-17 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2016-17-juventus-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2016-17 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2016-17-juventus-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2016-17 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2016-17-juventus-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2016-17 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2016-17-juventus-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2016-17 Juventus home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 84,
+   "album_id": "200294907",
+   "title": "1998/99赛季罗马客场复古8A",
+   "year": "1998-1999",
+   "team_league": "罗马-意甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-99-roma-away-retro-front.webp",
+     "alt": "1998-99 Roma away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-99-roma-away-retro-back.webp",
+     "alt": "1998-99 Roma away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-99-roma-away-retro-crest.webp",
+     "alt": "Close-up of the Roma crest on the 1998-99 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-99-roma-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 Roma away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-99-roma-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 Roma away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-99-roma-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 Roma away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-99-roma-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 Roma away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 86,
+   "album_id": "184333230",
+   "title": "2016/17赛季AC米兰主场复古8A",
+   "year": "2016-2017",
+   "team_league": "AC米兰-意甲",
+   "color": "红黑",
+   "material": "100% 聚酯纤维（Climacool）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2016-17-ac-milan-home-retro-front.webp",
+     "alt": "2016-17 AC Milan home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2016-17-ac-milan-home-retro-back.webp",
+     "alt": "2016-17 AC Milan home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2016-17-ac-milan-home-retro-crest.webp",
+     "alt": "Close-up of the AC Milan crest on the 2016-17 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2016-17-ac-milan-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2016-17 AC Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2016-17-ac-milan-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2016-17 AC Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2016-17-ac-milan-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2016-17 AC Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2016-17-ac-milan-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2016-17 AC Milan home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 118,
+   "album_id": "241156486",
+   "title": "1997/98赛季尤文图斯主场复古 8A",
+   "year": "1997-1998",
+   "team_league": "尤文图斯-意甲",
+   "color": "黑白",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1997-98-juventus-home-retro-front.webp",
+     "alt": "1997-98 Juventus home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1997-98-juventus-home-retro-back.webp",
+     "alt": "1997-98 Juventus home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1997-98-juventus-home-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 1997-98 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1997-98-juventus-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1997-98 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1997-98-juventus-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1997-98 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1997-98-juventus-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1997-98 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1997-98-juventus-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1997-98 Juventus home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 119,
+   "album_id": "241156982",
+   "title": "1999/00赛季尤文图斯主场复古 8A",
+   "year": "1999-2000",
+   "team_league": "尤文图斯-意甲",
+   "color": "黑白",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1999-00-juventus-home-retro-front.webp",
+     "alt": "1999-00 Juventus home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1999-00-juventus-home-retro-back.webp",
+     "alt": "1999-00 Juventus home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1999-00-juventus-home-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 1999-00 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1999-00-juventus-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1999-00 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1999-00-juventus-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1999-00 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1999-00-juventus-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1999-00 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1999-00-juventus-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1999-00 Juventus home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 128,
+   "album_id": "197920724",
+   "title": "1998/99赛季罗马主场复古8A",
+   "year": "1998-1999",
+   "team_league": "罗马-意甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-99-roma-home-retro-front.webp",
+     "alt": "1998-99 Roma home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-99-roma-home-retro-back.webp",
+     "alt": "1998-99 Roma home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-99-roma-home-retro-crest.webp",
+     "alt": "Close-up of the Roma crest on the 1998-99 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-99-roma-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-99-roma-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-99-roma-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-99-roma-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 Roma home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 134,
+   "album_id": "190511896",
+   "title": "2008/09赛季国米主场复古8A",
+   "year": "2008-2009",
+   "team_league": "国米-意甲",
+   "color": "蓝黑",
+   "material": "100% 聚酯纤维（网眼透气，DRI-FIT）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2008-09-inter-milan-home-retro-front.webp",
+     "alt": "2008-09 Inter Milan home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2008-09-inter-milan-home-retro-back.webp",
+     "alt": "2008-09 Inter Milan home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2008-09-inter-milan-home-retro-crest.webp",
+     "alt": "Close-up of the Inter Milan crest on the 2008-09 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2008-09-inter-milan-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2008-09 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2008-09-inter-milan-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2008-09 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2008-09-inter-milan-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2008-09 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2008-09-inter-milan-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2008-09 Inter Milan home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 140,
+   "album_id": "200295292",
+   "title": "长袖：1998/99赛季罗马长袖复古3B",
+   "year": "1998-1999",
+   "team_league": "罗马-意甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-99-roma-long-sleeve-retro-front.webp",
+     "alt": "1998-99 Roma long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-99-roma-long-sleeve-retro-back.webp",
+     "alt": "1998-99 Roma long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-99-roma-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Roma crest on the 1998-99 long-sleeve retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-99-roma-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 Roma long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-99-roma-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 Roma long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-99-roma-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 Roma long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-99-roma-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 Roma long-sleeve retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 161,
+   "album_id": "241157070",
+   "title": "2002/03赛季尤文图斯客场复古 8A",
+   "year": "2002-2003",
+   "team_league": "尤文图斯-意甲",
+   "color": "粉色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2002-03-juventus-away-retro-front.webp",
+     "alt": "2002-03 Juventus away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2002-03-juventus-away-retro-back.webp",
+     "alt": "2002-03 Juventus away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2002-03-juventus-away-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 2002-03 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2002-03-juventus-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2002-03 Juventus away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2002-03-juventus-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2002-03 Juventus away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2002-03-juventus-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2002-03 Juventus away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2002-03-juventus-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2002-03 Juventus away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 169,
+   "album_id": "201317368",
+   "title": "1998/99佛罗伦萨主场复古5 A",
+   "year": "1998-1999",
+   "team_league": "佛罗伦萨-意甲",
+   "color": "紫色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-99-fiorentina-home-retro-front.webp",
+     "alt": "1998-99 Fiorentina home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-99-fiorentina-home-retro-back.webp",
+     "alt": "1998-99 Fiorentina home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-99-fiorentina-home-retro-crest.webp",
+     "alt": "Close-up of the Fiorentina crest on the 1998-99 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-99-fiorentina-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 Fiorentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-99-fiorentina-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 Fiorentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-99-fiorentina-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 Fiorentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-99-fiorentina-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 Fiorentina home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 171,
+   "album_id": "186449829",
+   "title": "2009/10赛季国米主场复古8A",
+   "year": "2009-2010",
+   "team_league": "国米-意甲",
+   "color": "蓝黑",
+   "material": "100% 聚酯纤维（NikeFIT）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2009-10-inter-milan-home-retro-front.webp",
+     "alt": "2009-10 Inter Milan home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2009-10-inter-milan-home-retro-back.webp",
+     "alt": "2009-10 Inter Milan home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2009-10-inter-milan-home-retro-crest.webp",
+     "alt": "Close-up of the Inter Milan crest on the 2009-10 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2009-10-inter-milan-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2009-10 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2009-10-inter-milan-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2009-10 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2009-10-inter-milan-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2009-10 Inter Milan home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2009-10-inter-milan-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2009-10 Inter Milan home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 201,
+   "album_id": "131858817",
+   "title": "1998/99赛季AC米兰主场复古8A",
+   "year": "1998-1999",
+   "team_league": "AC米兰-意甲",
+   "color": "红黑",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-99-ac-milan-home-retro-front.webp",
+     "alt": "1998-99 AC Milan home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-99-ac-milan-home-retro-back.webp",
+     "alt": "1998-99 AC Milan home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-99-ac-milan-home-retro-crest.webp",
+     "alt": "Close-up of the AC Milan crest on the 1998-99 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-99-ac-milan-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 AC Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-99-ac-milan-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 AC Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-99-ac-milan-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 AC Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-99-ac-milan-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 AC Milan home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 204,
+   "album_id": "131869946",
+   "title": "2013/14赛季AC米兰二客复古8A",
+   "year": "2013-2014",
+   "team_league": "AC米兰-意甲",
+   "color": "金色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2013-14-ac-milan-second-away-retro-front.webp",
+     "alt": "2013-14 AC Milan second-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2013-14-ac-milan-second-away-retro-back.webp",
+     "alt": "2013-14 AC Milan second-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2013-14-ac-milan-second-away-retro-crest.webp",
+     "alt": "Close-up of the AC Milan crest on the 2013-14 second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2013-14-ac-milan-second-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2013-14 AC Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2013-14-ac-milan-second-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2013-14 AC Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2013-14-ac-milan-second-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2013-14 AC Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2013-14-ac-milan-second-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2013-14 AC Milan second-away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 205,
+   "album_id": "131897761",
+   "title": "2013/14赛季AC米兰复古8A",
+   "year": "2013-2014",
+   "team_league": "AC米兰-意甲",
+   "color": "红黑",
+   "material": "100% 聚酯纤维（Climacool）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2013-14-ac-milan-retro-front.webp",
+     "alt": "2013-14 AC Milan retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2013-14-ac-milan-retro-back.webp",
+     "alt": "2013-14 AC Milan retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2013-14-ac-milan-retro-crest.webp",
+     "alt": "Close-up of the AC Milan crest on the 2013-14 retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2013-14-ac-milan-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2013-14 AC Milan retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2013-14-ac-milan-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2013-14 AC Milan retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2013-14-ac-milan-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2013-14 AC Milan retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2013-14-ac-milan-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2013-14 AC Milan retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 211,
+   "album_id": "226379832",
+   "title": "长袖：2001/02赛季罗马长袖复古3B",
+   "year": "2001-2002",
+   "team_league": "罗马-意甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2001-02-roma-long-sleeve-retro-front.webp",
+     "alt": "2001-02 Roma long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2001-02-roma-long-sleeve-retro-back.webp",
+     "alt": "2001-02 Roma long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2001-02-roma-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Roma crest on the 2001-02 long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2001-02-roma-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2001-02 Roma long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2001-02-roma-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2001-02 Roma long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2001-02-roma-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2001-02 Roma long-sleeve retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2001-02-roma-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2001-02 Roma long-sleeve retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 213,
+   "album_id": "224966351",
+   "title": "2017/18赛季罗马主场复古5 A",
+   "year": "2017-2018",
+   "team_league": "罗马-意甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维（DRI-FIT）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2017-18-roma-home-retro-front.webp",
+     "alt": "2017-18 Roma home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2017-18-roma-home-retro-back.webp",
+     "alt": "2017-18 Roma home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2017-18-roma-home-retro-crest.webp",
+     "alt": "Close-up of the Roma crest on the 2017-18 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2017-18-roma-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2017-18 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2017-18-roma-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2017-18 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2017-18-roma-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2017-18 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2017-18-roma-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2017-18 Roma home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 220,
+   "album_id": "241157380",
+   "title": "2003/04赛季尤文图斯主场复古 8A",
+   "year": "2003-2004",
+   "team_league": "尤文图斯-意甲",
+   "color": "黑白",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2003-04-juventus-home-retro-front.webp",
+     "alt": "2003-04 Juventus home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2003-04-juventus-home-retro-back.webp",
+     "alt": "2003-04 Juventus home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2003-04-juventus-home-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 2003-04 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2003-04-juventus-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2003-04 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2003-04-juventus-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2003-04 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2003-04-juventus-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2003-04 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2003-04-juventus-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2003-04 Juventus home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 228,
+   "album_id": "205469584",
+   "title": "1992/94赛季国米主场复古0 B",
+   "year": "1992-1994",
+   "team_league": "国米-意甲",
+   "color": "蓝黑",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1992-94-inter-milan-home-retro-front.webp",
+     "alt": "1992-94 Inter Milan home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1992-94-inter-milan-home-retro-back.webp",
+     "alt": "1992-94 Inter Milan home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1992-94-inter-milan-home-retro-crest.webp",
+     "alt": "Close-up of the Inter Milan crest on the 1992-94 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1992-94-inter-milan-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1992-94 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1992-94-inter-milan-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1992-94 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1992-94-inter-milan-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1992-94 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1992-94-inter-milan-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1992-94 Inter Milan home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 229,
+   "album_id": "203966979",
+   "title": "长袖：1998/99佛罗伦萨主场复古3 B",
+   "year": "1998-1999",
+   "team_league": "佛罗伦萨-意甲",
+   "color": "紫色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-99-fiorentina-home-long-sleeve-retro-front.webp",
+     "alt": "1998-99 Fiorentina home long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-99-fiorentina-home-long-sleeve-retro-back.webp",
+     "alt": "1998-99 Fiorentina home long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-99-fiorentina-home-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Fiorentina crest on the 1998-99 home long-sleeve retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-99-fiorentina-home-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 Fiorentina home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-99-fiorentina-home-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 Fiorentina home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-99-fiorentina-home-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 Fiorentina home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-99-fiorentina-home-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 Fiorentina home long-sleeve retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 235,
+   "album_id": "199237388",
+   "title": "2015/16赛季AC米兰复古8A",
+   "year": "2015-2016",
+   "team_league": "AC米兰-意甲",
+   "color": "黑红",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2015-16-ac-milan-retro-front.webp",
+     "alt": "2015-16 AC Milan retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2015-16-ac-milan-retro-back.webp",
+     "alt": "2015-16 AC Milan retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2015-16-ac-milan-retro-crest.webp",
+     "alt": "Close-up of the AC Milan crest on the 2015-16 retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2015-16-ac-milan-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2015-16 AC Milan retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2015-16-ac-milan-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2015-16 AC Milan retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2015-16-ac-milan-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2015-16 AC Milan retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2015-16-ac-milan-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2015-16 AC Milan retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 236,
+   "album_id": "199238972",
+   "title": "1999/00赛季罗马主场复古5A",
+   "year": "1999-2000",
+   "team_league": "罗马-意甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1999-00-roma-home-retro-front.webp",
+     "alt": "1999-00 Roma home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1999-00-roma-home-retro-back.webp",
+     "alt": "1999-00 Roma home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1999-00-roma-home-retro-crest.webp",
+     "alt": "Close-up of the Roma crest on the 1999-00 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1999-00-roma-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1999-00 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1999-00-roma-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1999-00 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1999-00-roma-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1999-00 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1999-00-roma-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1999-00 Roma home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 237,
+   "album_id": "190795804",
+   "title": "1995/96赛季国米客场复古8A",
+   "year": "1995-1996",
+   "team_league": "国米-意甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1995-96-inter-milan-away-retro-front.webp",
+     "alt": "1995-96 Inter Milan away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1995-96-inter-milan-away-retro-back.webp",
+     "alt": "1995-96 Inter Milan away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1995-96-inter-milan-away-retro-crest.webp",
+     "alt": "Close-up of the Inter Milan crest on the 1995-96 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1995-96-inter-milan-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1995-96 Inter Milan away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1995-96-inter-milan-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1995-96 Inter Milan away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1995-96-inter-milan-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1995-96 Inter Milan away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1995-96-inter-milan-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1995-96 Inter Milan away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 246,
+   "album_id": "193078003",
+   "title": "1997/98赛季国米主场复古5A",
+   "year": "1997-1998",
+   "team_league": "国米-意甲",
+   "color": "蓝黑",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1997-98-inter-milan-home-retro-front.webp",
+     "alt": "1997-98 Inter Milan home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1997-98-inter-milan-home-retro-back.webp",
+     "alt": "1997-98 Inter Milan home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1997-98-inter-milan-home-retro-crest.webp",
+     "alt": "Close-up of the Inter Milan crest on the 1997-98 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1997-98-inter-milan-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1997-98 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1997-98-inter-milan-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1997-98 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1997-98-inter-milan-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1997-98 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1997-98-inter-milan-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1997-98 Inter Milan home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 268,
+   "album_id": "154117045",
+   "title": "1998/99赛季AC米兰二客复古8A",
+   "year": "1998-1999",
+   "team_league": "AC米兰-意甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-99-ac-milan-second-away-retro-front.webp",
+     "alt": "1998-99 AC Milan second-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-99-ac-milan-second-away-retro-back.webp",
+     "alt": "1998-99 AC Milan second-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-99-ac-milan-second-away-retro-crest.webp",
+     "alt": "Close-up of the AC Milan crest on the 1998-99 second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-99-ac-milan-second-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 AC Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-99-ac-milan-second-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 AC Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-99-ac-milan-second-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 AC Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-99-ac-milan-second-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 AC Milan second-away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 272,
+   "album_id": "131897614",
+   "title": "长袖：2013/14赛季AC米兰复古3B",
+   "year": "2013-2014",
+   "team_league": "AC米兰-意甲",
+   "color": "红黑",
+   "material": "100% 聚酯纤维（网眼透气，Climacool）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2013-14-ac-milan-long-sleeve-retro-front.webp",
+     "alt": "2013-14 AC Milan long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2013-14-ac-milan-long-sleeve-retro-back.webp",
+     "alt": "2013-14 AC Milan long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2013-14-ac-milan-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the AC Milan crest on the 2013-14 long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2013-14-ac-milan-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2013-14 AC Milan long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2013-14-ac-milan-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2013-14 AC Milan long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2013-14-ac-milan-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2013-14 AC Milan long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2013-14-ac-milan-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2013-14 AC Milan long-sleeve retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 275,
+   "album_id": "131868006",
+   "title": "2007/08赛季AC米兰二客复古5A",
+   "year": "2007-2008",
+   "team_league": "AC米兰-意甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（网眼透气，Climacool）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2007-08-ac-milan-second-away-retro-front.webp",
+     "alt": "2007-08 AC Milan second-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2007-08-ac-milan-second-away-retro-back.webp",
+     "alt": "2007-08 AC Milan second-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2007-08-ac-milan-second-away-retro-crest.webp",
+     "alt": "Close-up of the AC Milan crest on the 2007-08 second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2007-08-ac-milan-second-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2007-08 AC Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2007-08-ac-milan-second-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2007-08 AC Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2007-08-ac-milan-second-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2007-08 AC Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2007-08-ac-milan-second-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2007-08 AC Milan second-away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 282,
+   "album_id": "226960990",
+   "title": "2001/02赛季罗马主场复古 8A",
+   "year": "2001-2002",
+   "team_league": "罗马-意甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2001-02-roma-home-retro-front.webp",
+     "alt": "2001-02 Roma home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2001-02-roma-home-retro-back.webp",
+     "alt": "2001-02 Roma home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2001-02-roma-home-retro-crest.webp",
+     "alt": "Close-up of the Roma crest on the 2001-02 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2001-02-roma-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2001-02 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2001-02-roma-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2001-02 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2001-02-roma-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2001-02 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2001-02-roma-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2001-02 Roma home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 284,
+   "album_id": "220652471",
+   "title": "1992/93佛罗伦萨客场复古5 A",
+   "year": "1992-1993",
+   "team_league": "佛罗伦萨-意甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1992-93-fiorentina-away-retro-front.webp",
+     "alt": "1992-93 Fiorentina away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1992-93-fiorentina-away-retro-back.webp",
+     "alt": "1992-93 Fiorentina away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1992-93-fiorentina-away-retro-crest.webp",
+     "alt": "Close-up of the Fiorentina crest on the 1992-93 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1992-93-fiorentina-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1992-93 Fiorentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1992-93-fiorentina-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1992-93 Fiorentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1992-93-fiorentina-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1992-93 Fiorentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1992-93-fiorentina-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1992-93 Fiorentina away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 287,
+   "album_id": "211406223",
+   "title": "1999/00赛季国米主场复古8 A",
+   "year": "1999-2000",
+   "team_league": "国米-意甲",
+   "color": "蓝黑",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1999-00-inter-milan-home-retro-front.webp",
+     "alt": "1999-00 Inter Milan home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1999-00-inter-milan-home-retro-back.webp",
+     "alt": "1999-00 Inter Milan home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1999-00-inter-milan-home-retro-crest.webp",
+     "alt": "Close-up of the Inter Milan crest on the 1999-00 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1999-00-inter-milan-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1999-00 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1999-00-inter-milan-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1999-00 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1999-00-inter-milan-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1999-00 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1999-00-inter-milan-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1999-00 Inter Milan home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 289,
+   "album_id": "214656368",
+   "title": "2014/15赛季罗马主场复古 5A",
+   "year": "2014-2015",
+   "team_league": "罗马-意甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维（DRI-FIT）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2014-15-roma-home-retro-front.webp",
+     "alt": "2014-15 Roma home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2014-15-roma-home-retro-back.webp",
+     "alt": "2014-15 Roma home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2014-15-roma-home-retro-crest.webp",
+     "alt": "Close-up of the Roma crest on the 2014-15 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2014-15-roma-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2014-15 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2014-15-roma-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2014-15 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2014-15-roma-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2014-15 Roma home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2014-15-roma-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2014-15 Roma home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 291,
+   "album_id": "250370000",
+   "title": "2019/20赛季尤文图斯主场复古 8A",
+   "year": "2019-2020",
+   "team_league": "尤文图斯-意甲",
+   "color": "黑白",
+   "material": "100% 聚酯纤维（Climalite）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2019-20-juventus-home-retro-front.webp",
+     "alt": "2019-20 Juventus home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2019-20-juventus-home-retro-back.webp",
+     "alt": "2019-20 Juventus home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2019-20-juventus-home-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 2019-20 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2019-20-juventus-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2019-20 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2019-20-juventus-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2019-20 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2019-20-juventus-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2019-20 Juventus home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2019-20-juventus-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2019-20 Juventus home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 299,
+   "album_id": "241157510",
+   "title": "2004/05赛季尤文图斯主场复古 8A",
+   "year": "2004-2005",
+   "team_league": "尤文图斯-意甲",
+   "color": "黑白",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2004-05-juventus-home-retro-front.webp",
+     "alt": "2004-05 Juventus home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2004-05-juventus-home-retro-back.webp",
+     "alt": "2004-05 Juventus home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2004-05-juventus-home-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 2004-05 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2004-05-juventus-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2004-05 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2004-05-juventus-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2004-05 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2004-05-juventus-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2004-05 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2004-05-juventus-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2004-05 Juventus home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 302,
+   "album_id": "261050295",
+   "title": "1999/00佛罗伦萨主场复古5 A",
+   "year": "1999-2000",
+   "team_league": "佛罗伦萨-意甲",
+   "color": "紫色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1999-00-fiorentina-home-retro-front.webp",
+     "alt": "1999-00 Fiorentina home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1999-00-fiorentina-home-retro-back.webp",
+     "alt": "1999-00 Fiorentina home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1999-00-fiorentina-home-retro-crest.webp",
+     "alt": "Close-up of the Fiorentina crest on the 1999-00 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1999-00-fiorentina-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1999-00 Fiorentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1999-00-fiorentina-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1999-00 Fiorentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1999-00-fiorentina-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1999-00 Fiorentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1999-00-fiorentina-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1999-00 Fiorentina home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 307,
+   "album_id": "131969884",
+   "title": "1997/98赛季国米二客复古8A",
+   "year": "1997-1998",
+   "team_league": "国米-意甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1997-98-inter-milan-second-away-retro-front.webp",
+     "alt": "1997-98 Inter Milan second-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1997-98-inter-milan-second-away-retro-back.webp",
+     "alt": "1997-98 Inter Milan second-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1997-98-inter-milan-second-away-retro-crest.webp",
+     "alt": "Close-up of the Inter Milan crest on the 1997-98 second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1997-98-inter-milan-second-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1997-98 Inter Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1997-98-inter-milan-second-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1997-98 Inter Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1997-98-inter-milan-second-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1997-98 Inter Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1997-98-inter-milan-second-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1997-98 Inter Milan second-away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 320,
+   "album_id": "241160122",
+   "title": "2008/09赛季AC米兰主场复古(提花布） 8A",
+   "year": "2008-2009",
+   "team_league": "AC米兰-意甲",
+   "color": "红黑",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2008-09-ac-milan-home-retro-front.webp",
+     "alt": "2008-09 AC Milan home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2008-09-ac-milan-home-retro-back.webp",
+     "alt": "2008-09 AC Milan home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2008-09-ac-milan-home-retro-crest.webp",
+     "alt": "Close-up of the AC Milan crest on the 2008-09 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2008-09-ac-milan-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2008-09 AC Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2008-09-ac-milan-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2008-09 AC Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2008-09-ac-milan-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2008-09 AC Milan home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2008-09-ac-milan-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2008-09 AC Milan home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 321,
+   "album_id": "243244542",
+   "title": "长袖：1997/98赛季尤文图斯主场复古3B",
+   "year": "1997-1998",
+   "team_league": "尤文图斯-意甲",
+   "color": "黑白",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1997-98-juventus-home-long-sleeve-retro-front.webp",
+     "alt": "1997-98 Juventus home long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1997-98-juventus-home-long-sleeve-retro-back.webp",
+     "alt": "1997-98 Juventus home long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1997-98-juventus-home-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 1997-98 home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1997-98-juventus-home-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1997-98 Juventus home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1997-98-juventus-home-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1997-98 Juventus home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1997-98-juventus-home-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1997-98 Juventus home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1997-98-juventus-home-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1997-98 Juventus home long-sleeve retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 327,
+   "album_id": "253459372",
+   "title": "长袖：2019/20赛季尤文图斯主场复古3B",
+   "year": "2019-2020",
+   "team_league": "尤文图斯-意甲",
+   "color": "黑白",
+   "material": "100% 聚酯纤维（Climalite）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2019-20-juventus-home-long-sleeve-retro-front.webp",
+     "alt": "2019-20 Juventus home long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2019-20-juventus-home-long-sleeve-retro-back.webp",
+     "alt": "2019-20 Juventus home long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2019-20-juventus-home-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 2019-20 home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2019-20-juventus-home-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2019-20 Juventus home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2019-20-juventus-home-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2019-20 Juventus home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2019-20-juventus-home-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2019-20 Juventus home long-sleeve retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2019-20-juventus-home-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2019-20 Juventus home long-sleeve retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 345,
+   "album_id": "159769728",
+   "title": "1998/99赛季国米二客复古8A",
+   "year": "1998-1999",
+   "team_league": "国米-意甲",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-99-inter-milan-second-away-retro-front.webp",
+     "alt": "1998-99 Inter Milan second-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-99-inter-milan-second-away-retro-back.webp",
+     "alt": "1998-99 Inter Milan second-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-99-inter-milan-second-away-retro-crest.webp",
+     "alt": "Close-up of the Inter Milan crest on the 1998-99 second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-99-inter-milan-second-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 Inter Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-99-inter-milan-second-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 Inter Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-99-inter-milan-second-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 Inter Milan second-away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-99-inter-milan-second-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 Inter Milan second-away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 348,
+   "album_id": "250368474",
+   "title": "2016/17赛季尤文图斯客场复古蓝色 8A",
+   "year": "2016-2017",
+   "team_league": "尤文图斯-意甲",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维（Climacool）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2016-17-juventus-away-retro-front.webp",
+     "alt": "2016-17 Juventus away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2016-17-juventus-away-retro-back.webp",
+     "alt": "2016-17 Juventus away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2016-17-juventus-away-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 2016-17 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2016-17-juventus-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2016-17 Juventus away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2016-17-juventus-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2016-17 Juventus away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2016-17-juventus-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2016-17 Juventus away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2016-17-juventus-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2016-17 Juventus away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 349,
+   "album_id": "241157202",
+   "title": "2003/04赛季尤文图斯二客复古 8A",
+   "year": "2003-2004",
+   "team_league": "尤文图斯-意甲",
+   "color": "粉色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2003-04-juventus-second-away-retro-front.webp",
+     "alt": "2003-04 Juventus second-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2003-04-juventus-second-away-retro-back.webp",
+     "alt": "2003-04 Juventus second-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2003-04-juventus-second-away-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 2003-04 second-away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2003-04-juventus-second-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2003-04 Juventus second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2003-04-juventus-second-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2003-04 Juventus second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2003-04-juventus-second-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2003-04 Juventus second-away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2003-04-juventus-second-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2003-04 Juventus second-away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 381,
+   "album_id": "255964830",
+   "title": "长袖：1997/98赛季国米二客复古3B",
+   "year": "1997-1998",
+   "team_league": "国米-意甲",
+   "color": "黑灰",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1997-98-inter-milan-second-away-long-sleeve-retro-front.webp",
+     "alt": "1997-98 Inter Milan second-away long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1997-98-inter-milan-second-away-long-sleeve-retro-back.webp",
+     "alt": "1997-98 Inter Milan second-away long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1997-98-inter-milan-second-away-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Inter Milan crest on the 1997-98 second-away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1997-98-inter-milan-second-away-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1997-98 Inter Milan second-away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1997-98-inter-milan-second-away-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1997-98 Inter Milan second-away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1997-98-inter-milan-second-away-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1997-98 Inter Milan second-away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1997-98-inter-milan-second-away-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1997-98 Inter Milan second-away long-sleeve retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 387,
+   "album_id": "191855366",
+   "title": "长袖：2009/10赛季国米主场复古3B",
+   "year": "2009-2010",
+   "team_league": "国米-意甲",
+   "color": "蓝黑",
+   "material": "100% 聚酯纤维（NikeFIT）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2009-10-inter-milan-home-long-sleeve-retro-front.webp",
+     "alt": "2009-10 Inter Milan home long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2009-10-inter-milan-home-long-sleeve-retro-back.webp",
+     "alt": "2009-10 Inter Milan home long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2009-10-inter-milan-home-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Inter Milan crest on the 2009-10 home long-sleeve retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2009-10-inter-milan-home-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2009-10 Inter Milan home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2009-10-inter-milan-home-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2009-10 Inter Milan home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2009-10-inter-milan-home-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2009-10 Inter Milan home long-sleeve retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2009-10-inter-milan-home-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2009-10 Inter Milan home long-sleeve retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 393,
+   "album_id": "253457062",
+   "title": "2017/18赛季尤文图斯客场黄色复古 8A",
+   "year": "2017-2018",
+   "team_league": "尤文图斯-意甲",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（Climacool）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2017-18-juventus-away-retro-front.webp",
+     "alt": "2017-18 Juventus away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2017-18-juventus-away-retro-back.webp",
+     "alt": "2017-18 Juventus away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2017-18-juventus-away-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 2017-18 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2017-18-juventus-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2017-18 Juventus away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2017-18-juventus-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2017-18 Juventus away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2017-18-juventus-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2017-18 Juventus away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2017-18-juventus-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2017-18 Juventus away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 394,
+   "album_id": "243244375",
+   "title": "长袖：1999/00赛季尤文图斯主场复古3B",
+   "year": "1999-2000",
+   "team_league": "尤文图斯-意甲",
+   "color": "黑白",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1999-00-juventus-home-long-sleeve-retro-front.webp",
+     "alt": "1999-00 Juventus home long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1999-00-juventus-home-long-sleeve-retro-back.webp",
+     "alt": "1999-00 Juventus home long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1999-00-juventus-home-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 1999-00 home long-sleeve retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1999-00-juventus-home-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1999-00 Juventus home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1999-00-juventus-home-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1999-00 Juventus home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1999-00-juventus-home-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1999-00 Juventus home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1999-00-juventus-home-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1999-00 Juventus home long-sleeve retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 395,
+   "album_id": "187481937",
+   "title": "2006/07赛季AC米兰二客黑色复古8A",
+   "year": "2006-2007",
+   "team_league": "AC米兰-意甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2006-07-ac-milan-second-away-retro-front.webp",
+     "alt": "2006-07 AC Milan second-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2006-07-ac-milan-second-away-retro-back.webp",
+     "alt": "2006-07 AC Milan second-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2006-07-ac-milan-second-away-retro-crest.webp",
+     "alt": "Close-up of the AC Milan crest on the 2006-07 second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2006-07-ac-milan-second-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2006-07 AC Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2006-07-ac-milan-second-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2006-07 AC Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2006-07-ac-milan-second-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2006-07 AC Milan second-away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2006-07-ac-milan-second-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2006-07 AC Milan second-away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 400,
+   "album_id": "131899332",
+   "title": "1995/96赛季AC米兰三客复古8A",
+   "year": "1995-1996",
+   "team_league": "AC米兰-意甲",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1995-96-ac-milan-third-away-retro-front.webp",
+     "alt": "1995-96 AC Milan third-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1995-96-ac-milan-third-away-retro-back.webp",
+     "alt": "1995-96 AC Milan third-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1995-96-ac-milan-third-away-retro-crest.webp",
+     "alt": "Close-up of the AC Milan crest on the 1995-96 third-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1995-96-ac-milan-third-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1995-96 AC Milan third-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1995-96-ac-milan-third-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1995-96 AC Milan third-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1995-96-ac-milan-third-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1995-96 AC Milan third-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1995-96-ac-milan-third-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1995-96 AC Milan third-away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 415,
+   "album_id": "253192313",
+   "title": "2016/17赛季尤文图斯二客白色复古 8A",
+   "year": "2016-2017",
+   "team_league": "尤文图斯-意甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2016-17-juventus-second-away-retro-front.webp",
+     "alt": "2016-17 Juventus second-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2016-17-juventus-second-away-retro-back.webp",
+     "alt": "2016-17 Juventus second-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2016-17-juventus-second-away-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 2016-17 second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2016-17-juventus-second-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2016-17 Juventus second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2016-17-juventus-second-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2016-17 Juventus second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2016-17-juventus-second-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2016-17 Juventus second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2016-17-juventus-second-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2016-17 Juventus second-away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 418,
+   "album_id": "241156273",
+   "title": "1997/98赛季尤文图斯客场蓝色复古 8A",
+   "year": "1997-1998",
+   "team_league": "尤文图斯-意甲",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1997-98-juventus-away-retro-front.webp",
+     "alt": "1997-98 Juventus away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1997-98-juventus-away-retro-back.webp",
+     "alt": "1997-98 Juventus away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1997-98-juventus-away-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 1997-98 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1997-98-juventus-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1997-98 Juventus away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1997-98-juventus-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1997-98 Juventus away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1997-98-juventus-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1997-98 Juventus away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1997-98-juventus-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1997-98 Juventus away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 419,
+   "album_id": "262298066",
+   "title": "2019/20赛季尤二客蓝色复古8A",
+   "year": "2019-2020",
+   "team_league": "尤文图斯-意甲",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维（Climacool）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2019-20-juventus-second-away-retro-front.webp",
+     "alt": "2019-20 Juventus second-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2019-20-juventus-second-away-retro-back.webp",
+     "alt": "2019-20 Juventus second-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2019-20-juventus-second-away-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 2019-20 second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2019-20-juventus-second-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2019-20 Juventus second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2019-20-juventus-second-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2019-20 Juventus second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2019-20-juventus-second-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2019-20 Juventus second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2019-20-juventus-second-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2019-20 Juventus second-away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 420,
+   "album_id": "241156687",
+   "title": "1998/99赛季尤文图斯主场复古上衣 8A",
+   "year": "1998-1999",
+   "team_league": "尤文图斯-意甲",
+   "color": "黑白",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g6",
+   "group_name": "俱乐部·意甲",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-99-juventus-home-retro-front.webp",
+     "alt": "1998-99 Juventus home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-99-juventus-home-retro-back.webp",
+     "alt": "1998-99 Juventus home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-99-juventus-home-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 1998-99 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-99-juventus-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-99-juventus-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-99-juventus-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 Juventus home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-99-juventus-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 Juventus home retro football jersey",
+     "inferred": true
+    }
+   ]
+  }
+ ]
+}
