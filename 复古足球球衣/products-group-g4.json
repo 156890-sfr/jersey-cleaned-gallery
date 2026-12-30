@@ -1,0 +1,3844 @@
+{
+ "group": "g4",
+ "group_name": "俱乐部·英超",
+ "category": "俱乐部",
+ "products_total": 59,
+ "images_total": 413,
+ "products": [
+  {
+   "seq": 3,
+   "album_id": "131898170",
+   "title": "1996/97赛季曼联客场复古",
+   "year": "1996-1997",
+   "team_league": "曼联-英超",
+   "color": "白色",
+   "material": "待确认",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1996-97-manchester-united-away-retro-front.webp",
+     "alt": "1996-97 Manchester United away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1996-97-manchester-united-away-retro-back.webp",
+     "alt": "1996-97 Manchester United away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1996-97-manchester-united-away-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 1996-97 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1996-97-manchester-united-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1996-97 Manchester United away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1996-97-manchester-united-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1996-97 Manchester United away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1996-97-manchester-united-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1996-97 Manchester United away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1996-97-manchester-united-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1996-97 Manchester United away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 4,
+   "album_id": "166416154",
+   "title": "1998利物浦客场复古8A",
+   "year": "1998",
+   "team_league": "利物浦-英超",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-liverpool-away-retro-front.webp",
+     "alt": "1998 Liverpool away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-liverpool-away-retro-back.webp",
+     "alt": "1998 Liverpool away retro football jersey, back view",
+     "inferred": true
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-liverpool-away-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 1998 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-liverpool-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998 Liverpool away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-liverpool-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998 Liverpool away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-liverpool-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998 Liverpool away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-liverpool-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998 Liverpool away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 18,
+   "album_id": "157880765",
+   "title": "2000/01赛季利物浦主场复古上衣8A",
+   "year": "2000-2001",
+   "team_league": "利物浦-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2000-01-liverpool-home-retro-front.webp",
+     "alt": "2000-01 Liverpool home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2000-01-liverpool-home-retro-back.webp",
+     "alt": "2000-01 Liverpool home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2000-01-liverpool-home-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 2000-01 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2000-01-liverpool-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2000-01 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2000-01-liverpool-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2000-01 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2000-01-liverpool-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2000-01 Liverpool home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2000-01-liverpool-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2000-01 Liverpool home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 38,
+   "album_id": "190673569",
+   "title": "1986/87赛季利物浦主场复古8A",
+   "year": "1986-1987",
+   "team_league": "利物浦-英超",
+   "color": "红色",
+   "material": "待确认",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1986-87-liverpool-home-retro-front.webp",
+     "alt": "1986-87 Liverpool home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1986-87-liverpool-home-retro-back.webp",
+     "alt": "1986-87 Liverpool home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1986-87-liverpool-home-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 1986-87 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1986-87-liverpool-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1986-87 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1986-87-liverpool-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1986-87 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1986-87-liverpool-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1986-87 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1986-87-liverpool-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1986-87 Liverpool home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 41,
+   "album_id": "187477355",
+   "title": "2004/06赛季曼联主场复古8A",
+   "year": "2004-2006",
+   "team_league": "曼联-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2004-06-manchester-united-home-retro-front.webp",
+     "alt": "2004-06 Manchester United home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2004-06-manchester-united-home-retro-back.webp",
+     "alt": "2004-06 Manchester United home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2004-06-manchester-united-home-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 2004-06 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2004-06-manchester-united-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2004-06 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2004-06-manchester-united-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2004-06 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2004-06-manchester-united-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2004-06 Manchester United home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2004-06-manchester-united-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2004-06 Manchester United home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 46,
+   "album_id": "133790705",
+   "title": "2002/04赛季曼联主场复古8A",
+   "year": "2002-2004",
+   "team_league": "曼联-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2002-04-manchester-united-home-retro-front.webp",
+     "alt": "2002-04 Manchester United home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2002-04-manchester-united-home-retro-back.webp",
+     "alt": "2002-04 Manchester United home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2002-04-manchester-united-home-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 2002-04 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2002-04-manchester-united-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2002-04 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2002-04-manchester-united-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2002-04 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2002-04-manchester-united-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2002-04 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2002-04-manchester-united-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2002-04 Manchester United home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 50,
+   "album_id": "131899192",
+   "title": "1977赛季曼联主场复古 8A",
+   "year": "1977",
+   "team_league": "曼联-英超",
+   "color": "红色",
+   "material": "针织棉",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1977-manchester-united-home-retro-front.webp",
+     "alt": "1977 Manchester United home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1977-manchester-united-home-retro-back.webp",
+     "alt": "1977 Manchester United home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1977-manchester-united-home-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 1977 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1977-manchester-united-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1977 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1977-manchester-united-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1977 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1977-manchester-united-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1977 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1977-manchester-united-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1977 Manchester United home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 65,
+   "album_id": "187476585",
+   "title": "2000/01赛季曼联客场复古0B",
+   "year": "2000-2001",
+   "team_league": "曼联-英超",
+   "color": "白色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2000-01-manchester-united-away-retro-front.webp",
+     "alt": "2000-01 Manchester United away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2000-01-manchester-united-away-retro-back.webp",
+     "alt": "2000-01 Manchester United away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2000-01-manchester-united-away-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 2000-01 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2000-01-manchester-united-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2000-01 Manchester United away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2000-01-manchester-united-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2000-01 Manchester United away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2000-01-manchester-united-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2000-01 Manchester United away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2000-01-manchester-united-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2000-01 Manchester United away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 66,
+   "album_id": "193079772",
+   "title": "2000/01赛季利物浦客场复古上衣8A",
+   "year": "2000-2001",
+   "team_league": "利物浦-英超",
+   "color": "橙色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2000-01-liverpool-away-retro-front.webp",
+     "alt": "2000-01 Liverpool away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2000-01-liverpool-away-retro-back.webp",
+     "alt": "2000-01 Liverpool away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2000-01-liverpool-away-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 2000-01 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2000-01-liverpool-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2000-01 Liverpool away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2000-01-liverpool-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2000-01 Liverpool away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2000-01-liverpool-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2000-01 Liverpool away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2000-01-liverpool-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2000-01 Liverpool away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 71,
+   "album_id": "190673160",
+   "title": "长袖：2010赛季曼联主场复古3B",
+   "year": "2010",
+   "team_league": "曼联-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维（NikeFIT）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2010-manchester-united-home-long-sleeve-retro-front.webp",
+     "alt": "2010 Manchester United home long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2010-manchester-united-home-long-sleeve-retro-back.webp",
+     "alt": "2010 Manchester United home long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2010-manchester-united-home-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 2010 home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2010-manchester-united-home-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2010 Manchester United home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2010-manchester-united-home-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2010 Manchester United home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2010-manchester-united-home-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2010 Manchester United home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2010-manchester-united-home-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2010 Manchester United home long-sleeve retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 74,
+   "album_id": "193078166",
+   "title": "1980/81赛季利物浦主场复古8A",
+   "year": "1980-1981",
+   "team_league": "利物浦-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1980-81-liverpool-home-retro-front.webp",
+     "alt": "1980-81 Liverpool home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1980-81-liverpool-home-retro-back.webp",
+     "alt": "1980-81 Liverpool home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1980-81-liverpool-home-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 1980-81 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1980-81-liverpool-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1980-81 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1980-81-liverpool-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1980-81 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1980-81-liverpool-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1980-81 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1980-81-liverpool-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1980-81 Liverpool home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 88,
+   "album_id": "203965579",
+   "title": "1991/92赛季利物浦主场复古5A",
+   "year": "1991-1992",
+   "team_league": "利物浦-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1991-92-liverpool-home-retro-front.webp",
+     "alt": "1991-92 Liverpool home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1991-92-liverpool-home-retro-back.webp",
+     "alt": "1991-92 Liverpool home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1991-92-liverpool-home-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 1991-92 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1991-92-liverpool-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1991-92 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1991-92-liverpool-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1991-92 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1991-92-liverpool-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1991-92 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1991-92-liverpool-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1991-92 Liverpool home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 89,
+   "album_id": "133790720",
+   "title": "长袖：2002/04赛季曼联主场复古3B",
+   "year": "2002-2004",
+   "team_league": "曼联-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2002-04-manchester-united-home-long-sleeve-retro-front.webp",
+     "alt": "2002-04 Manchester United home long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2002-04-manchester-united-home-long-sleeve-retro-back.webp",
+     "alt": "2002-04 Manchester United home long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2002-04-manchester-united-home-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 2002-04 home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2002-04-manchester-united-home-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2002-04 Manchester United home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2002-04-manchester-united-home-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2002-04 Manchester United home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2002-04-manchester-united-home-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2002-04 Manchester United home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2002-04-manchester-united-home-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2002-04 Manchester United home long-sleeve retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 95,
+   "album_id": "131897893",
+   "title": "长袖：2007/08赛季曼联客场复古3B",
+   "year": "2007-2008",
+   "team_league": "曼联-英超",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（网眼透气，NikeFIT）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2007-08-manchester-united-away-long-sleeve-retro-front.webp",
+     "alt": "2007-08 Manchester United away long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2007-08-manchester-united-away-long-sleeve-retro-back.webp",
+     "alt": "2007-08 Manchester United away long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2007-08-manchester-united-away-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 2007-08 away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2007-08-manchester-united-away-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2007-08 Manchester United away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2007-08-manchester-united-away-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2007-08 Manchester United away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2007-08-manchester-united-away-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2007-08 Manchester United away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2007-08-manchester-united-away-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2007-08 Manchester United away long-sleeve retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 142,
+   "album_id": "153226810",
+   "title": "2010/11赛季曼联主场复古8A",
+   "year": "2010-2011",
+   "team_league": "曼联-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维（DRI-FIT）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2010-11-manchester-united-home-retro-front.webp",
+     "alt": "2010-11 Manchester United home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2010-11-manchester-united-home-retro-back.webp",
+     "alt": "2010-11 Manchester United home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2010-11-manchester-united-home-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 2010-11 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2010-11-manchester-united-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2010-11 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2010-11-manchester-united-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2010-11 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2010-11-manchester-united-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2010-11 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2010-11-manchester-united-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2010-11 Manchester United home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 145,
+   "album_id": "157409674",
+   "title": "2004/05赛季利物浦复古5A",
+   "year": "2004-2005",
+   "team_league": "利物浦-英超",
+   "color": "荧光黄",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2004-05-liverpool-retro-front.webp",
+     "alt": "2004-05 Liverpool retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2004-05-liverpool-retro-back.webp",
+     "alt": "2004-05 Liverpool retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2004-05-liverpool-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 2004-05 retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2004-05-liverpool-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2004-05 Liverpool retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2004-05-liverpool-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2004-05 Liverpool retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2004-05-liverpool-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2004-05 Liverpool retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2004-05-liverpool-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2004-05 Liverpool retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 155,
+   "album_id": "224966290",
+   "title": "2013/14赛季利物浦主场复古5A",
+   "year": "2013-2014",
+   "team_league": "利物浦-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2013-14-liverpool-home-retro-front.webp",
+     "alt": "2013-14 Liverpool home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2013-14-liverpool-home-retro-back.webp",
+     "alt": "2013-14 Liverpool home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2013-14-liverpool-home-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 2013-14 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2013-14-liverpool-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2013-14 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2013-14-liverpool-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2013-14 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2013-14-liverpool-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2013-14 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2013-14-liverpool-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2013-14 Liverpool home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 156,
+   "album_id": "131899915",
+   "title": "1994/95赛季热刺主场复古 8A",
+   "year": "1994-1995",
+   "team_league": "热刺-英超",
+   "color": "白色",
+   "material": "棉涤混纺",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1994-95-tottenham-home-retro-front.webp",
+     "alt": "1994-95 Tottenham home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1994-95-tottenham-home-retro-back.webp",
+     "alt": "1994-95 Tottenham home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1994-95-tottenham-home-retro-crest.webp",
+     "alt": "Close-up of the Tottenham crest on the 1994-95 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1994-95-tottenham-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1994-95 Tottenham home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1994-95-tottenham-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1994-95 Tottenham home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1994-95-tottenham-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1994-95 Tottenham home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1994-95-tottenham-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1994-95 Tottenham home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 167,
+   "album_id": "205468543",
+   "title": "1986赛季热刺主场复古 8 A",
+   "year": "1986",
+   "team_league": "热刺-英超",
+   "color": "白色",
+   "material": "待确认",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1986-tottenham-home-retro-front.webp",
+     "alt": "1986 Tottenham home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1986-tottenham-home-retro-back.webp",
+     "alt": "1986 Tottenham home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1986-tottenham-home-retro-crest.webp",
+     "alt": "Close-up of the Tottenham crest on the 1986 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1986-tottenham-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1986 Tottenham home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1986-tottenham-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1986 Tottenham home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1986-tottenham-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1986 Tottenham home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1986-tottenham-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1986 Tottenham home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 177,
+   "album_id": "189057242",
+   "title": "2018/19赛季曼联主场复古5A",
+   "year": "2018-2019",
+   "team_league": "曼联-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2018-19-manchester-united-home-retro-front.webp",
+     "alt": "2018-19 Manchester United home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2018-19-manchester-united-home-retro-back.webp",
+     "alt": "2018-19 Manchester United home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2018-19-manchester-united-home-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 2018-19 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2018-19-manchester-united-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2018-19 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2018-19-manchester-united-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2018-19 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2018-19-manchester-united-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2018-19 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2018-19-manchester-united-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2018-19 Manchester United home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 179,
+   "album_id": "193950361",
+   "title": "2018/19赛季利物浦主场复古8A",
+   "year": "2018-2019",
+   "team_league": "利物浦-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2018-19-liverpool-home-retro-front.webp",
+     "alt": "2018-19 Liverpool home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2018-19-liverpool-home-retro-back.webp",
+     "alt": "2018-19 Liverpool home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2018-19-liverpool-home-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 2018-19 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2018-19-liverpool-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2018-19 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2018-19-liverpool-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2018-19 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2018-19-liverpool-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2018-19 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2018-19-liverpool-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2018-19 Liverpool home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 182,
+   "album_id": "190672998",
+   "title": "2010赛季曼联主场复古8A",
+   "year": "2010",
+   "team_league": "曼联-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维（NikeFIT）",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2010-manchester-united-home-retro-front.webp",
+     "alt": "2010 Manchester United home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2010-manchester-united-home-retro-back.webp",
+     "alt": "2010 Manchester United home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2010-manchester-united-home-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 2010 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2010-manchester-united-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2010 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2010-manchester-united-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2010 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2010-manchester-united-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2010 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2010-manchester-united-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2010 Manchester United home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 194,
+   "album_id": "157409076",
+   "title": "2004/05赛季利物浦主场复古5A",
+   "year": "2004-2005",
+   "team_league": "利物浦-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2004-05-liverpool-home-retro-front.webp",
+     "alt": "2004-05 Liverpool home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2004-05-liverpool-home-retro-back.webp",
+     "alt": "2004-05 Liverpool home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2004-05-liverpool-home-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 2004-05 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2004-05-liverpool-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2004-05 Liverpool home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2004-05-liverpool-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2004-05 Liverpool home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2004-05-liverpool-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2004-05 Liverpool home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2004-05-liverpool-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2004-05 Liverpool home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 195,
+   "album_id": "157015657",
+   "title": "2006/07赛季利物浦主场复古上衣8A",
+   "year": "2006-2007",
+   "team_league": "利物浦-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2006-07-liverpool-home-retro-front.webp",
+     "alt": "2006-07 Liverpool home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2006-07-liverpool-home-retro-back.webp",
+     "alt": "2006-07 Liverpool home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2006-07-liverpool-home-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 2006-07 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2006-07-liverpool-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2006-07 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2006-07-liverpool-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2006-07 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2006-07-liverpool-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2006-07 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2006-07-liverpool-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2006-07 Liverpool home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 197,
+   "album_id": "157998999",
+   "title": "2010/11赛季利物浦二客复古8A",
+   "year": "2010-2011",
+   "team_league": "利物浦-英超",
+   "color": "黑色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2010-11-liverpool-second-away-retro-front.webp",
+     "alt": "2010-11 Liverpool second-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2010-11-liverpool-second-away-retro-back.webp",
+     "alt": "2010-11 Liverpool second-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2010-11-liverpool-second-away-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 2010-11 second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2010-11-liverpool-second-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2010-11 Liverpool second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2010-11-liverpool-second-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2010-11 Liverpool second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2010-11-liverpool-second-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2010-11 Liverpool second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2010-11-liverpool-second-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2010-11 Liverpool second-away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 232,
+   "album_id": "196676372",
+   "title": "2010/11赛季利物浦主场复古上衣8A",
+   "year": "2010-2011",
+   "team_league": "利物浦-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2010-11-liverpool-home-retro-front.webp",
+     "alt": "2010-11 Liverpool home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2010-11-liverpool-home-retro-back.webp",
+     "alt": "2010-11 Liverpool home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2010-11-liverpool-home-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 2010-11 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2010-11-liverpool-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2010-11 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2010-11-liverpool-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2010-11 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2010-11-liverpool-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2010-11 Liverpool home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2010-11-liverpool-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2010-11 Liverpool home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 251,
+   "album_id": "195697861",
+   "title": "1991/92赛季利物浦客场复古5A",
+   "year": "1991-1992",
+   "team_league": "利物浦-英超",
+   "color": "绿色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1991-92-liverpool-away-retro-front.webp",
+     "alt": "1991-92 Liverpool away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1991-92-liverpool-away-retro-back.webp",
+     "alt": "1991-92 Liverpool away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1991-92-liverpool-away-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 1991-92 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1991-92-liverpool-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1991-92 Liverpool away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1991-92-liverpool-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1991-92 Liverpool away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1991-92-liverpool-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1991-92 Liverpool away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1991-92-liverpool-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1991-92 Liverpool away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 257,
+   "album_id": "189112302",
+   "title": "2001/02赛季利物浦客场复古8A",
+   "year": "2001-2002",
+   "team_league": "利物浦-英超",
+   "color": "白色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2001-02-liverpool-away-retro-front.webp",
+     "alt": "2001-02 Liverpool away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2001-02-liverpool-away-retro-back.webp",
+     "alt": "2001-02 Liverpool away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2001-02-liverpool-away-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 2001-02 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2001-02-liverpool-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2001-02 Liverpool away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2001-02-liverpool-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2001-02 Liverpool away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2001-02-liverpool-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2001-02 Liverpool away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2001-02-liverpool-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2001-02 Liverpool away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 281,
+   "album_id": "222599418",
+   "title": "2019/20赛季利物浦主场复古8A",
+   "year": "2019-2020",
+   "team_league": "利物浦-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2019-20-liverpool-home-retro-front.webp",
+     "alt": "2019-20 Liverpool home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2019-20-liverpool-home-retro-back.webp",
+     "alt": "2019-20 Liverpool home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2019-20-liverpool-home-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 2019-20 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2019-20-liverpool-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2019-20 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2019-20-liverpool-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2019-20 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2019-20-liverpool-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2019-20 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2019-20-liverpool-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2019-20 Liverpool home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 290,
+   "album_id": "131898362",
+   "title": "1975/80赛季曼联客场复古 8A",
+   "year": "1975-1980",
+   "team_league": "曼联-英超",
+   "color": "白色",
+   "material": "棉质",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1975-80-manchester-united-away-retro-front.webp",
+     "alt": "1975-80 Manchester United away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1975-80-manchester-united-away-retro-back.webp",
+     "alt": "1975-80 Manchester United away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1975-80-manchester-united-away-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 1975-80 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1975-80-manchester-united-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1975-80 Manchester United away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1975-80-manchester-united-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1975-80 Manchester United away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1975-80-manchester-united-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1975-80 Manchester United away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1975-80-manchester-united-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1975-80 Manchester United away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 305,
+   "album_id": "173298919",
+   "title": "1999/00赛季纽卡斯尔联主场复古8A",
+   "year": "1999-2000",
+   "team_league": "纽卡斯尔联-英超",
+   "color": "黑白",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1999-00-newcastle-united-home-retro-front.webp",
+     "alt": "1999-00 Newcastle United home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1999-00-newcastle-united-home-retro-back.webp",
+     "alt": "1999-00 Newcastle United home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1999-00-newcastle-united-home-retro-crest.webp",
+     "alt": "Close-up of the Newcastle United crest on the 1999-00 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1999-00-newcastle-united-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1999-00 Newcastle United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1999-00-newcastle-united-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1999-00 Newcastle United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1999-00-newcastle-united-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1999-00 Newcastle United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1999-00-newcastle-united-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1999-00 Newcastle United home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 306,
+   "album_id": "165826206",
+   "title": "2001/02赛季曼联百年纪念款复古7B",
+   "year": "2001-2002",
+   "team_league": "曼联-英超",
+   "color": "金色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2001-02-manchester-united-retro-front.webp",
+     "alt": "2001-02 Manchester United retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2001-02-manchester-united-retro-back.webp",
+     "alt": "2001-02 Manchester United retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2001-02-manchester-united-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 2001-02 retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2001-02-manchester-united-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2001-02 Manchester United retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2001-02-manchester-united-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2001-02 Manchester United retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2001-02-manchester-united-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2001-02 Manchester United retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2001-02-manchester-united-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2001-02 Manchester United retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 316,
+   "album_id": "184495916",
+   "title": "2002/04赛季阿森纳主场复古0B",
+   "year": "2002-2004",
+   "team_league": "阿森纳-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2002-04-arsenal-home-retro-front.webp",
+     "alt": "2002-04 Arsenal home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2002-04-arsenal-home-retro-back.webp",
+     "alt": "2002-04 Arsenal home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2002-04-arsenal-home-retro-crest.webp",
+     "alt": "Close-up of the Arsenal crest on the 2002-04 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2002-04-arsenal-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2002-04 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2002-04-arsenal-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2002-04 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2002-04-arsenal-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2002-04 Arsenal home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2002-04-arsenal-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2002-04 Arsenal home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 324,
+   "album_id": "252354669",
+   "title": "长袖：2002/04赛季阿森纳主场复古3B",
+   "year": "2002-2004",
+   "team_league": "阿森纳-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2002-04-arsenal-home-long-sleeve-retro-front.webp",
+     "alt": "2002-04 Arsenal home long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2002-04-arsenal-home-long-sleeve-retro-back.webp",
+     "alt": "2002-04 Arsenal home long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2002-04-arsenal-home-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Arsenal crest on the 2002-04 home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2002-04-arsenal-home-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2002-04 Arsenal home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2002-04-arsenal-home-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2002-04 Arsenal home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2002-04-arsenal-home-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2002-04 Arsenal home long-sleeve retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2002-04-arsenal-home-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2002-04 Arsenal home long-sleeve retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 329,
+   "album_id": "194021418",
+   "title": "1996/97赛季阿森纳主场复古8A",
+   "year": "1996-1997",
+   "team_league": "阿森纳-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1996-97-arsenal-home-retro-front.webp",
+     "alt": "1996-97 Arsenal home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1996-97-arsenal-home-retro-back.webp",
+     "alt": "1996-97 Arsenal home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1996-97-arsenal-home-retro-crest.webp",
+     "alt": "Close-up of the Arsenal crest on the 1996-97 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1996-97-arsenal-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1996-97 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1996-97-arsenal-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1996-97 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1996-97-arsenal-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1996-97 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1996-97-arsenal-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1996-97 Arsenal home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 332,
+   "album_id": "193783042",
+   "title": "1994/95赛季阿森纳客场复古8A",
+   "year": "1994-1995",
+   "team_league": "阿森纳-英超",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1994-95-arsenal-away-retro-front.webp",
+     "alt": "1994-95 Arsenal away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1994-95-arsenal-away-retro-back.webp",
+     "alt": "1994-95 Arsenal away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1994-95-arsenal-away-retro-crest.webp",
+     "alt": "Close-up of the Arsenal crest on the 1994-95 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1994-95-arsenal-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1994-95 Arsenal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1994-95-arsenal-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1994-95 Arsenal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1994-95-arsenal-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1994-95 Arsenal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1994-95-arsenal-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1994-95 Arsenal away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 333,
+   "album_id": "195689733",
+   "title": "2006/07赛季阿森纳主场复古8A",
+   "year": "2006-2007",
+   "team_league": "阿森纳-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2006-07-arsenal-home-retro-front.webp",
+     "alt": "2006-07 Arsenal home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2006-07-arsenal-home-retro-back.webp",
+     "alt": "2006-07 Arsenal home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2006-07-arsenal-home-retro-crest.webp",
+     "alt": "Close-up of the Arsenal crest on the 2006-07 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2006-07-arsenal-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2006-07 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2006-07-arsenal-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2006-07 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2006-07-arsenal-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2006-07 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2006-07-arsenal-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2006-07 Arsenal home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 335,
+   "album_id": "190510612",
+   "title": "2004/05赛季阿森纳客场复古8A",
+   "year": "2004-2005",
+   "team_league": "阿森纳-英超",
+   "color": "蓝色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2004-05-arsenal-away-retro-front.webp",
+     "alt": "2004-05 Arsenal away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2004-05-arsenal-away-retro-back.webp",
+     "alt": "2004-05 Arsenal away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2004-05-arsenal-away-retro-crest.webp",
+     "alt": "Close-up of the Arsenal crest on the 2004-05 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2004-05-arsenal-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2004-05 Arsenal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2004-05-arsenal-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2004-05 Arsenal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2004-05-arsenal-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2004-05 Arsenal away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2004-05-arsenal-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2004-05 Arsenal away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 336,
+   "album_id": "197920589",
+   "title": "1995/97赛季纽卡斯尔联主场复古0B",
+   "year": "1995-1997",
+   "team_league": "纽卡斯尔联-英超",
+   "color": "黑白",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1995-97-newcastle-united-home-retro-front.webp",
+     "alt": "1995-97 Newcastle United home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1995-97-newcastle-united-home-retro-back.webp",
+     "alt": "1995-97 Newcastle United home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1995-97-newcastle-united-home-retro-crest.webp",
+     "alt": "Close-up of the Newcastle United crest on the 1995-97 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1995-97-newcastle-united-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1995-97 Newcastle United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1995-97-newcastle-united-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1995-97 Newcastle United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1995-97-newcastle-united-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1995-97 Newcastle United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1995-97-newcastle-united-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1995-97 Newcastle United home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 337,
+   "album_id": "199237065",
+   "title": "2014/15赛季阿森纳主场复古8A",
+   "year": "2014-2015",
+   "team_league": "阿森纳-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2014-15-arsenal-home-retro-front.webp",
+     "alt": "2014-15 Arsenal home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2014-15-arsenal-home-retro-back.webp",
+     "alt": "2014-15 Arsenal home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2014-15-arsenal-home-retro-crest.webp",
+     "alt": "Close-up of the Arsenal crest on the 2014-15 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2014-15-arsenal-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2014-15 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2014-15-arsenal-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2014-15 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2014-15-arsenal-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2014-15 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2014-15-arsenal-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2014-15 Arsenal home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 338,
+   "album_id": "209983373",
+   "title": "2000/01赛季纽卡斯尔联主场复古0B",
+   "year": "2000-2001",
+   "team_league": "纽卡斯尔联-英超",
+   "color": "黑白",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2000-01-newcastle-united-home-retro-front.webp",
+     "alt": "2000-01 Newcastle United home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2000-01-newcastle-united-home-retro-back.webp",
+     "alt": "2000-01 Newcastle United home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2000-01-newcastle-united-home-retro-crest.webp",
+     "alt": "Close-up of the Newcastle United crest on the 2000-01 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2000-01-newcastle-united-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2000-01 Newcastle United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2000-01-newcastle-united-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2000-01 Newcastle United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2000-01-newcastle-united-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2000-01 Newcastle United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2000-01-newcastle-united-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2000-01 Newcastle United home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 341,
+   "album_id": "131867765",
+   "title": "2005/06赛季阿森纳主场复古5A",
+   "year": "2005-2006",
+   "team_league": "阿森纳-英超",
+   "color": "酒红",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2005-06-arsenal-home-retro-front.webp",
+     "alt": "2005-06 Arsenal home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2005-06-arsenal-home-retro-back.webp",
+     "alt": "2005-06 Arsenal home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2005-06-arsenal-home-retro-crest.webp",
+     "alt": "Close-up of the Arsenal crest on the 2005-06 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2005-06-arsenal-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2005-06 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2005-06-arsenal-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2005-06 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2005-06-arsenal-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2005-06 Arsenal home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2005-06-arsenal-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2005-06 Arsenal home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 346,
+   "album_id": "226717783",
+   "title": "1997/99赛季纽卡斯尔联主场复古8A",
+   "year": "1997-1999",
+   "team_league": "纽卡斯尔联-英超",
+   "color": "黑白",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1997-99-newcastle-united-home-retro-front.webp",
+     "alt": "1997-99 Newcastle United home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1997-99-newcastle-united-home-retro-back.webp",
+     "alt": "1997-99 Newcastle United home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1997-99-newcastle-united-home-retro-crest.webp",
+     "alt": "Close-up of the Newcastle United crest on the 1997-99 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1997-99-newcastle-united-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1997-99 Newcastle United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1997-99-newcastle-united-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1997-99 Newcastle United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1997-99-newcastle-united-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1997-99 Newcastle United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1997-99-newcastle-united-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1997-99 Newcastle United home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 347,
+   "album_id": "226717591",
+   "title": "2005/06赛季纽卡斯尔联主场复古8A",
+   "year": "2005-2006",
+   "team_league": "纽卡斯尔联-英超",
+   "color": "黑白",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2005-06-newcastle-united-home-retro-front.webp",
+     "alt": "2005-06 Newcastle United home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2005-06-newcastle-united-home-retro-back.webp",
+     "alt": "2005-06 Newcastle United home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2005-06-newcastle-united-home-retro-crest.webp",
+     "alt": "Close-up of the Newcastle United crest on the 2005-06 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2005-06-newcastle-united-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2005-06 Newcastle United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2005-06-newcastle-united-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2005-06 Newcastle United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2005-06-newcastle-united-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2005-06 Newcastle United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2005-06-newcastle-united-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2005-06 Newcastle United home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 353,
+   "album_id": "262274606",
+   "title": "2012/13赛季阿森纳主场复古8A",
+   "year": "2012-2013",
+   "team_league": "阿森纳-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维（DRI-FIT）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2012-13-arsenal-home-retro-front.webp",
+     "alt": "2012-13 Arsenal home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2012-13-arsenal-home-retro-back.webp",
+     "alt": "2012-13 Arsenal home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2012-13-arsenal-home-retro-crest.webp",
+     "alt": "Close-up of the Arsenal crest on the 2012-13 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2012-13-arsenal-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2012-13 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2012-13-arsenal-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2012-13 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2012-13-arsenal-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2012-13 Arsenal home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2012-13-arsenal-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2012-13 Arsenal home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 356,
+   "album_id": "206527500",
+   "title": "2011/12赛季阿森纳主场复古0B",
+   "year": "2011-2012",
+   "team_league": "阿森纳-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维（DRI-FIT）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2011-12-arsenal-home-retro-front.webp",
+     "alt": "2011-12 Arsenal home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2011-12-arsenal-home-retro-back.webp",
+     "alt": "2011-12 Arsenal home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2011-12-arsenal-home-retro-crest.webp",
+     "alt": "Close-up of the Arsenal crest on the 2011-12 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2011-12-arsenal-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2011-12 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2011-12-arsenal-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2011-12 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2011-12-arsenal-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2011-12 Arsenal home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2011-12-arsenal-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2011-12 Arsenal home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 359,
+   "album_id": "195700065",
+   "title": "1999/00赛季纽卡斯尔联客场复古0B",
+   "year": "1999-2000",
+   "team_league": "纽卡斯尔联-英超",
+   "color": "白色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1999-00-newcastle-united-away-retro-front.webp",
+     "alt": "1999-00 Newcastle United away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1999-00-newcastle-united-away-retro-back.webp",
+     "alt": "1999-00 Newcastle United away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1999-00-newcastle-united-away-retro-crest.webp",
+     "alt": "Close-up of the Newcastle United crest on the 1999-00 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1999-00-newcastle-united-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1999-00 Newcastle United away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1999-00-newcastle-united-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1999-00 Newcastle United away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1999-00-newcastle-united-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1999-00 Newcastle United away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1999-00-newcastle-united-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1999-00 Newcastle United away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 362,
+   "album_id": "196523982",
+   "title": "2005/06赛季阿森纳客场复古8A",
+   "year": "2005-2006",
+   "team_league": "阿森纳-英超",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2005-06-arsenal-away-retro-front.webp",
+     "alt": "2005-06 Arsenal away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2005-06-arsenal-away-retro-back.webp",
+     "alt": "2005-06 Arsenal away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2005-06-arsenal-away-retro-crest.webp",
+     "alt": "Close-up of the Arsenal crest on the 2005-06 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2005-06-arsenal-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2005-06 Arsenal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2005-06-arsenal-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2005-06 Arsenal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2005-06-arsenal-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2005-06 Arsenal away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2005-06-arsenal-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2005-06 Arsenal away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 369,
+   "album_id": "189116128",
+   "title": "2010/11赛季曼联客场白色欧冠复古8A",
+   "year": "2010-2011",
+   "team_league": "曼联-英超",
+   "color": "白色",
+   "material": "100% 聚酯纤维（DRI-FIT）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2010-11-manchester-united-away-retro-front.webp",
+     "alt": "2010-11 Manchester United away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2010-11-manchester-united-away-retro-back.webp",
+     "alt": "2010-11 Manchester United away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2010-11-manchester-united-away-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 2010-11 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2010-11-manchester-united-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2010-11 Manchester United away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2010-11-manchester-united-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2010-11 Manchester United away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2010-11-manchester-united-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2010-11 Manchester United away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2010-11-manchester-united-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2010-11 Manchester United away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 371,
+   "album_id": "209368469",
+   "title": "长袖：2010/11赛季曼联客场白色欧冠复古3B",
+   "year": "2010-2011",
+   "team_league": "曼联-英超",
+   "color": "白色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2010-11-manchester-united-away-long-sleeve-retro-front.webp",
+     "alt": "2010-11 Manchester United away long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2010-11-manchester-united-away-long-sleeve-retro-back.webp",
+     "alt": "2010-11 Manchester United away long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2010-11-manchester-united-away-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 2010-11 away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2010-11-manchester-united-away-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2010-11 Manchester United away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2010-11-manchester-united-away-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2010-11 Manchester United away long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2010-11-manchester-united-away-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2010-11 Manchester United away long-sleeve retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2010-11-manchester-united-away-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2010-11 Manchester United away long-sleeve retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 375,
+   "album_id": "131897445",
+   "title": "1993/95赛季阿斯顿维拉客场复古3A",
+   "year": "1993-1995",
+   "team_league": "阿斯顿维拉-英超",
+   "color": "绿黑",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1993-95-aston-villa-away-retro-front.webp",
+     "alt": "1993-95 Aston Villa away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1993-95-aston-villa-away-retro-back.webp",
+     "alt": "1993-95 Aston Villa away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1993-95-aston-villa-away-retro-crest.webp",
+     "alt": "Close-up of the Aston Villa crest on the 1993-95 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1993-95-aston-villa-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1993-95 Aston Villa away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1993-95-aston-villa-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1993-95 Aston Villa away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1993-95-aston-villa-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1993-95 Aston Villa away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1993-95-aston-villa-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1993-95 Aston Villa away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 384,
+   "album_id": "199236706",
+   "title": "2007/08赛季阿森纳二客复古8A",
+   "year": "2007-2008",
+   "team_league": "阿森纳-英超",
+   "color": "酒红",
+   "material": "100% 聚酯纤维（NikeFIT）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2007-08-arsenal-second-away-retro-front.webp",
+     "alt": "2007-08 Arsenal second-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2007-08-arsenal-second-away-retro-back.webp",
+     "alt": "2007-08 Arsenal second-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2007-08-arsenal-second-away-retro-crest.webp",
+     "alt": "Close-up of the Arsenal crest on the 2007-08 second-away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2007-08-arsenal-second-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2007-08 Arsenal second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2007-08-arsenal-second-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2007-08 Arsenal second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2007-08-arsenal-second-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2007-08 Arsenal second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2007-08-arsenal-second-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2007-08 Arsenal second-away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 385,
+   "album_id": "198400041",
+   "title": "2010/11赛季阿森纳主场复古8A",
+   "year": "2010-2011",
+   "team_league": "阿森纳-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维（DRI-FIT）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2010-11-arsenal-home-retro-front.webp",
+     "alt": "2010-11 Arsenal home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2010-11-arsenal-home-retro-back.webp",
+     "alt": "2010-11 Arsenal home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2010-11-arsenal-home-retro-crest.webp",
+     "alt": "Close-up of the Arsenal crest on the 2010-11 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2010-11-arsenal-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2010-11 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2010-11-arsenal-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2010-11 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2010-11-arsenal-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2010-11 Arsenal home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2010-11-arsenal-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2010-11 Arsenal home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 397,
+   "album_id": "184495842",
+   "title": "2001/02赛季阿森纳客场复古8A",
+   "year": "2001-2002",
+   "team_league": "阿森纳-英超",
+   "color": "金色",
+   "material": "100% 聚酯纤维（DRI-FIT）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2001-02-arsenal-away-retro-front.webp",
+     "alt": "2001-02 Arsenal away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2001-02-arsenal-away-retro-back.webp",
+     "alt": "2001-02 Arsenal away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2001-02-arsenal-away-retro-crest.webp",
+     "alt": "Close-up of the Arsenal crest on the 2001-02 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2001-02-arsenal-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2001-02 Arsenal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2001-02-arsenal-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2001-02 Arsenal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2001-02-arsenal-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2001-02 Arsenal away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2001-02-arsenal-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2001-02 Arsenal away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 398,
+   "album_id": "194021933",
+   "title": "1998/99赛季阿森纳主场复古8A",
+   "year": "1998-1999",
+   "team_league": "阿森纳-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维",
+   "brand": "热压",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1998-99-arsenal-home-retro-front.webp",
+     "alt": "1998-99 Arsenal home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1998-99-arsenal-home-retro-back.webp",
+     "alt": "1998-99 Arsenal home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1998-99-arsenal-home-retro-crest.webp",
+     "alt": "Close-up of the Arsenal crest on the 1998-99 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1998-99-arsenal-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1998-99-arsenal-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 Arsenal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1998-99-arsenal-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 Arsenal home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1998-99-arsenal-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 Arsenal home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 399,
+   "album_id": "178062616",
+   "title": "长袖： 2001/02赛季曼联百年纪念款复古",
+   "year": "2001-2002",
+   "team_league": "曼联-英超",
+   "color": "金色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2001-02-manchester-united-long-sleeve-retro-front.webp",
+     "alt": "2001-02 Manchester United long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2001-02-manchester-united-long-sleeve-retro-back.webp",
+     "alt": "2001-02 Manchester United long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2001-02-manchester-united-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 2001-02 long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2001-02-manchester-united-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2001-02 Manchester United long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2001-02-manchester-united-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2001-02 Manchester United long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2001-02-manchester-united-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2001-02 Manchester United long-sleeve retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2001-02-manchester-united-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2001-02 Manchester United long-sleeve retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 403,
+   "album_id": "184336287",
+   "title": "1996/97赛季阿森纳客场复古0B",
+   "year": "1996-1997",
+   "team_league": "阿森纳-英超",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1996-97-arsenal-away-retro-front.webp",
+     "alt": "1996-97 Arsenal away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1996-97-arsenal-away-retro-back.webp",
+     "alt": "1996-97 Arsenal away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1996-97-arsenal-away-retro-crest.webp",
+     "alt": "Close-up of the Arsenal crest on the 1996-97 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1996-97-arsenal-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1996-97 Arsenal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1996-97-arsenal-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1996-97 Arsenal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1996-97-arsenal-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1996-97 Arsenal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1996-97-arsenal-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1996-97 Arsenal away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 405,
+   "album_id": "220952453",
+   "title": "长袖：2010/11赛季利物浦主场复古上衣3B",
+   "year": "2010-2011",
+   "team_league": "利物浦-英超",
+   "color": "红色",
+   "material": "100% 聚酯纤维（Climacool）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "2010-11-liverpool-home-long-sleeve-retro-front.webp",
+     "alt": "2010-11 Liverpool home long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "2010-11-liverpool-home-long-sleeve-retro-back.webp",
+     "alt": "2010-11 Liverpool home long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "2010-11-liverpool-home-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 2010-11 home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "2010-11-liverpool-home-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2010-11 Liverpool home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "2010-11-liverpool-home-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2010-11 Liverpool home long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "2010-11-liverpool-home-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2010-11 Liverpool home long-sleeve retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "2010-11-liverpool-home-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2010-11 Liverpool home long-sleeve retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 409,
+   "album_id": "191757768",
+   "title": "1997/99赛季阿森纳客场复古8A",
+   "year": "1997-1999",
+   "team_league": "阿森纳-英超",
+   "color": "黄色",
+   "material": "100% 聚酯纤维",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "group": "g4",
+   "group_name": "俱乐部·英超",
+   "category": "俱乐部",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "1997-99-arsenal-away-retro-front.webp",
+     "alt": "1997-99 Arsenal away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "1997-99-arsenal-away-retro-back.webp",
+     "alt": "1997-99 Arsenal away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "view_name": "队徽特写",
+     "file": "1997-99-arsenal-away-retro-crest.webp",
+     "alt": "Close-up of the Arsenal crest on the 1997-99 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "view_name": "后领面料",
+     "file": "1997-99-arsenal-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1997-99 Arsenal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "view_name": "胸前袖子",
+     "file": "1997-99-arsenal-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1997-99 Arsenal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "view_name": "内领标",
+     "file": "1997-99-arsenal-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1997-99 Arsenal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "view_name": "下摆标牌",
+     "file": "1997-99-arsenal-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1997-99 Arsenal away retro football jersey",
+     "inferred": false
+    }
+   ]
+  }
+ ]
+}
