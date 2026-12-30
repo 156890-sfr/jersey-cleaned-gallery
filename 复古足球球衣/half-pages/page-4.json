@@ -1,0 +1,2869 @@
+{
+ "page": 4,
+ "seq_range": [
+  160,
+  211
+ ],
+ "products": [
+  {
+   "seq": 160,
+   "album_id": "215759574",
+   "title": "1988/90赛季皇马主场复古 8A",
+   "team": "皇马",
+   "category": "俱乐部",
+   "decade": "1980年代",
+   "verified_count": 11,
+   "upload_date": "2025-11-05",
+   "display_line": "1988/90赛季皇马主场复古 8A | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "1988-90-real-madrid-home-retro-front.webp",
+     "alt": "1988-90 Real Madrid home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1988-90-real-madrid-home-retro-back.webp",
+     "alt": "1988-90 Real Madrid home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1988-90-real-madrid-home-retro-crest.webp",
+     "alt": "Close-up of the Real Madrid crest on the 1988-90 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "1988-90-real-madrid-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1988-90 Real Madrid home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1988-90-real-madrid-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1988-90 Real Madrid home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1988-90-real-madrid-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1988-90 Real Madrid home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1988-90-real-madrid-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1988-90 Real Madrid home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 161,
+   "album_id": "241157070",
+   "title": "2002/03赛季尤文图斯客场复古 8A",
+   "team": "尤文图斯",
+   "category": "俱乐部",
+   "decade": "2000年代",
+   "verified_count": 10,
+   "upload_date": "2026-06-08",
+   "display_line": "2002/03赛季尤文图斯客场复古 8A | 10",
+   "views": [
+    {
+     "view": "front",
+     "file": "2002-03-juventus-away-retro-front.webp",
+     "alt": "2002-03 Juventus away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2002-03-juventus-away-retro-back.webp",
+     "alt": "2002-03 Juventus away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2002-03-juventus-away-retro-crest.webp",
+     "alt": "Close-up of the Juventus crest on the 2002-03 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "2002-03-juventus-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2002-03 Juventus away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2002-03-juventus-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2002-03 Juventus away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2002-03-juventus-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2002-03 Juventus away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2002-03-juventus-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2002-03 Juventus away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 162,
+   "album_id": "253193972",
+   "title": "2020赛季葡萄牙客场复古 8A",
+   "team": "葡萄牙",
+   "category": "国家队",
+   "decade": "2020年代",
+   "verified_count": 10,
+   "upload_date": "2026-09-02",
+   "display_line": "2020赛季葡萄牙客场复古 8A | 10",
+   "views": [
+    {
+     "view": "front",
+     "file": "2020-portugal-away-retro-front.webp",
+     "alt": "2020 Portugal away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2020-portugal-away-retro-back.webp",
+     "alt": "2020 Portugal away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2020-portugal-away-retro-crest.webp",
+     "alt": "Close-up of the Portugal crest on the 2020 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "2020-portugal-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2020 Portugal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2020-portugal-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2020 Portugal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2020-portugal-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2020 Portugal away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2020-portugal-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2020 Portugal away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 163,
+   "album_id": "220652967",
+   "title": "2018赛季葡萄牙主场复古 5A",
+   "team": "葡萄牙",
+   "category": "国家队",
+   "decade": "2010年代",
+   "verified_count": 10,
+   "upload_date": "2025-12-19",
+   "display_line": "2018赛季葡萄牙主场复古 5A | 10",
+   "views": [
+    {
+     "view": "front",
+     "file": "2018-portugal-home-retro-front.webp",
+     "alt": "2018 Portugal home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2018-portugal-home-retro-back.webp",
+     "alt": "2018 Portugal home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2018-portugal-home-retro-crest.webp",
+     "alt": "Close-up of the Portugal crest on the 2018 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "2018-portugal-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2018 Portugal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2018-portugal-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2018 Portugal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2018-portugal-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2018 Portugal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2018-portugal-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2018 Portugal home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 164,
+   "album_id": "253454906",
+   "title": "2014/15赛季拜仁客场复古 8A",
+   "team": "拜仁",
+   "category": "俱乐部",
+   "decade": "2010年代",
+   "verified_count": 11,
+   "upload_date": "2026-09-04",
+   "display_line": "2014/15赛季拜仁客场复古 8A | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "2014-15-bayern-munich-away-retro-front.webp",
+     "alt": "2014-15 Bayern Munich away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2014-15-bayern-munich-away-retro-back.webp",
+     "alt": "2014-15 Bayern Munich away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2014-15-bayern-munich-away-retro-crest.webp",
+     "alt": "Close-up of the Bayern Munich crest on the 2014-15 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "2014-15-bayern-munich-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2014-15 Bayern Munich away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2014-15-bayern-munich-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2014-15 Bayern Munich away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2014-15-bayern-munich-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2014-15 Bayern Munich away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "file": "2014-15-bayern-munich-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2014-15 Bayern Munich away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 165,
+   "album_id": "253651221",
+   "title": "1994赛季巴斯克主场绿色复古 5A",
+   "team": "巴斯克",
+   "category": "国家队",
+   "decade": "1990年代",
+   "verified_count": 10,
+   "upload_date": "2026-09-06",
+   "display_line": "1994赛季巴斯克主场绿色复古 5A | 10",
+   "views": [
+    {
+     "view": "front",
+     "file": "1994-basque-country-home-retro-front.webp",
+     "alt": "1994 Basque Country home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1994-basque-country-home-retro-back.webp",
+     "alt": "1994 Basque Country home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1994-basque-country-home-retro-crest.webp",
+     "alt": "Close-up of the Basque Country crest on the 1994 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "1994-basque-country-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1994 Basque Country home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1994-basque-country-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1994 Basque Country home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1994-basque-country-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1994 Basque Country home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1994-basque-country-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1994 Basque Country home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 166,
+   "album_id": "202783857",
+   "title": "2006赛季意大利守门员复古8A",
+   "team": "意大利",
+   "category": "国家队",
+   "decade": "2000年代",
+   "verified_count": 9,
+   "upload_date": "2025-07-13",
+   "display_line": "2006赛季意大利守门员复古8A | 9",
+   "views": [
+    {
+     "view": "front",
+     "file": "2006-italy-retro-front.webp",
+     "alt": "2006 Italy retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2006-italy-retro-back.webp",
+     "alt": "2006 Italy retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2006-italy-retro-crest.webp",
+     "alt": "Close-up of the Italy crest on the 2006 retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "2006-italy-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2006 Italy retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2006-italy-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2006 Italy retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2006-italy-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2006 Italy retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2006-italy-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2006 Italy retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 167,
+   "album_id": "205468543",
+   "title": "1986赛季热刺主场复古 8 A",
+   "team": "热刺",
+   "category": "俱乐部",
+   "decade": "1980年代",
+   "verified_count": 11,
+   "upload_date": "2025-08-02",
+   "display_line": "1986赛季热刺主场复古 8 A | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "1986-tottenham-home-retro-front.webp",
+     "alt": "1986 Tottenham home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1986-tottenham-home-retro-back.webp",
+     "alt": "1986 Tottenham home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1986-tottenham-home-retro-crest.webp",
+     "alt": "Close-up of the Tottenham crest on the 1986 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "1986-tottenham-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1986 Tottenham home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1986-tottenham-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1986 Tottenham home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1986-tottenham-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1986 Tottenham home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1986-tottenham-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1986 Tottenham home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 168,
+   "album_id": "131898092",
+   "title": "1999/00赛季马赛二客复古0 B",
+   "team": "马赛",
+   "category": "俱乐部",
+   "decade": "1990年代",
+   "verified_count": 12,
+   "upload_date": "2023-03-24",
+   "display_line": "1999/00赛季马赛二客复古0 B | 12",
+   "views": [
+    {
+     "view": "front",
+     "file": "1999-00-marseille-second-away-retro-front.webp",
+     "alt": "1999-00 Marseille second-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1999-00-marseille-second-away-retro-back.webp",
+     "alt": "1999-00 Marseille second-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1999-00-marseille-second-away-retro-crest.webp",
+     "alt": "Close-up of the Marseille crest on the 1999-00 second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "1999-00-marseille-second-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1999-00 Marseille second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1999-00-marseille-second-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1999-00 Marseille second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1999-00-marseille-second-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1999-00 Marseille second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1999-00-marseille-second-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1999-00 Marseille second-away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 169,
+   "album_id": "201317368",
+   "title": "1998/99佛罗伦萨主场复古5 A",
+   "team": "佛罗伦萨",
+   "category": "俱乐部",
+   "decade": "1990年代",
+   "verified_count": 10,
+   "upload_date": "2025-06-30",
+   "display_line": "1998/99佛罗伦萨主场复古5 A | 10",
+   "views": [
+    {
+     "view": "front",
+     "file": "1998-99-fiorentina-home-retro-front.webp",
+     "alt": "1998-99 Fiorentina home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1998-99-fiorentina-home-retro-back.webp",
+     "alt": "1998-99 Fiorentina home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1998-99-fiorentina-home-retro-crest.webp",
+     "alt": "Close-up of the Fiorentina crest on the 1998-99 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "1998-99-fiorentina-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 Fiorentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1998-99-fiorentina-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 Fiorentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1998-99-fiorentina-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 Fiorentina home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1998-99-fiorentina-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 Fiorentina home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 170,
+   "album_id": "187475616",
+   "title": "1996/97赛季皇马主场复古5A",
+   "team": "皇马",
+   "category": "俱乐部",
+   "decade": "1990年代",
+   "verified_count": 8,
+   "upload_date": "2025-03-06",
+   "display_line": "1996/97赛季皇马主场复古5A | 8",
+   "views": [
+    {
+     "view": "front",
+     "file": "1996-97-real-madrid-home-retro-front.webp",
+     "alt": "1996-97 Real Madrid home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1996-97-real-madrid-home-retro-back.webp",
+     "alt": "1996-97 Real Madrid home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1996-97-real-madrid-home-retro-crest.webp",
+     "alt": "Close-up of the Real Madrid crest on the 1996-97 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "1996-97-real-madrid-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1996-97 Real Madrid home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1996-97-real-madrid-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1996-97 Real Madrid home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1996-97-real-madrid-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1996-97 Real Madrid home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1996-97-real-madrid-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1996-97 Real Madrid home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 171,
+   "album_id": "186449829",
+   "title": "2009/10赛季国米主场复古8A",
+   "team": "国米",
+   "category": "俱乐部",
+   "decade": "2000年代",
+   "verified_count": 8,
+   "upload_date": "2025-02-24",
+   "display_line": "2009/10赛季国米主场复古8A | 8",
+   "views": [
+    {
+     "view": "front",
+     "file": "2009-10-inter-milan-home-retro-front.webp",
+     "alt": "2009-10 Inter Milan home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2009-10-inter-milan-home-retro-back.webp",
+     "alt": "2009-10 Inter Milan home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2009-10-inter-milan-home-retro-crest.webp",
+     "alt": "Close-up of the Inter Milan crest on the 2009-10 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "2009-10-inter-milan-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2009-10 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2009-10-inter-milan-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2009-10 Inter Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2009-10-inter-milan-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2009-10 Inter Milan home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "file": "2009-10-inter-milan-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2009-10 Inter Milan home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 172,
+   "album_id": "187478043",
+   "title": "2012/13赛季多特主场复古5A",
+   "team": "多特",
+   "category": "俱乐部",
+   "decade": "2010年代",
+   "verified_count": 10,
+   "upload_date": "2025-03-06",
+   "display_line": "2012/13赛季多特主场复古5A | 10",
+   "views": [
+    {
+     "view": "front",
+     "file": "2012-13-dortmund-home-retro-front.webp",
+     "alt": "2012-13 Dortmund home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2012-13-dortmund-home-retro-back.webp",
+     "alt": "2012-13 Dortmund home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2012-13-dortmund-home-retro-crest.webp",
+     "alt": "Close-up of the Dortmund crest on the 2012-13 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "2012-13-dortmund-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2012-13 Dortmund home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2012-13-dortmund-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2012-13 Dortmund home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2012-13-dortmund-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2012-13 Dortmund home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2012-13-dortmund-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2012-13 Dortmund home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 173,
+   "album_id": "188908840",
+   "title": "2011/12赛季切尔西二客复古8A",
+   "team": "切尔西",
+   "category": "俱乐部",
+   "decade": "2010年代",
+   "verified_count": 10,
+   "upload_date": "2025-03-16",
+   "display_line": "2011/12赛季切尔西二客复古8A | 10",
+   "views": [
+    {
+     "view": "front",
+     "file": "2011-12-chelsea-second-away-retro-front.webp",
+     "alt": "2011-12 Chelsea second-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2011-12-chelsea-second-away-retro-back.webp",
+     "alt": "2011-12 Chelsea second-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2011-12-chelsea-second-away-retro-crest.webp",
+     "alt": "Close-up of the Chelsea crest on the 2011-12 second-away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "2011-12-chelsea-second-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2011-12 Chelsea second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2011-12-chelsea-second-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2011-12 Chelsea second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2011-12-chelsea-second-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2011-12 Chelsea second-away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "file": "2011-12-chelsea-second-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2011-12 Chelsea second-away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 174,
+   "album_id": "188900134",
+   "title": "1991/92赛季拉齐奥主场复古8A",
+   "team": "拉齐奥",
+   "category": "俱乐部",
+   "decade": "1990年代",
+   "verified_count": 9,
+   "upload_date": "2025-03-15",
+   "display_line": "1991/92赛季拉齐奥主场复古8A | 9",
+   "views": [
+    {
+     "view": "front",
+     "file": "1991-92-lazio-home-retro-front.webp",
+     "alt": "1991-92 Lazio home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1991-92-lazio-home-retro-back.webp",
+     "alt": "1991-92 Lazio home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1991-92-lazio-home-retro-crest.webp",
+     "alt": "Close-up of the Lazio crest on the 1991-92 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "1991-92-lazio-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1991-92 Lazio home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1991-92-lazio-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1991-92 Lazio home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1991-92-lazio-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1991-92 Lazio home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1991-92-lazio-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1991-92 Lazio home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 175,
+   "album_id": "184496173",
+   "title": "2003/04赛季皇马主场复古8A",
+   "team": "皇马",
+   "category": "俱乐部",
+   "decade": "2000年代",
+   "verified_count": 10,
+   "upload_date": "2025-01-16",
+   "display_line": "2003/04赛季皇马主场复古8A | 10",
+   "views": [
+    {
+     "view": "front",
+     "file": "2003-04-real-madrid-home-retro-front.webp",
+     "alt": "2003-04 Real Madrid home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2003-04-real-madrid-home-retro-back.webp",
+     "alt": "2003-04 Real Madrid home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2003-04-real-madrid-home-retro-crest.webp",
+     "alt": "Close-up of the Real Madrid crest on the 2003-04 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "2003-04-real-madrid-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2003-04 Real Madrid home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2003-04-real-madrid-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2003-04 Real Madrid home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2003-04-real-madrid-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2003-04 Real Madrid home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2003-04-real-madrid-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2003-04 Real Madrid home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 176,
+   "album_id": "166893800",
+   "title": "2006赛季德国主场复古8A",
+   "team": "德国",
+   "category": "国家队",
+   "decade": "2000年代",
+   "verified_count": 12,
+   "upload_date": "2024-06-17",
+   "display_line": "2006赛季德国主场复古8A | 12",
+   "views": [
+    {
+     "view": "front",
+     "file": "2006-germany-home-retro-front.webp",
+     "alt": "2006 Germany home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2006-germany-home-retro-back.webp",
+     "alt": "2006 Germany home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2006-germany-home-retro-crest.webp",
+     "alt": "Close-up of the Germany crest on the 2006 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "2006-germany-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2006 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2006-germany-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2006 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2006-germany-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2006 Germany home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "file": "2006-germany-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2006 Germany home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 177,
+   "album_id": "189057242",
+   "title": "2018/19赛季曼联主场复古5A",
+   "team": "曼联",
+   "category": "俱乐部",
+   "decade": "2010年代",
+   "verified_count": 9,
+   "upload_date": "2025-03-17",
+   "display_line": "2018/19赛季曼联主场复古5A | 9",
+   "views": [
+    {
+     "view": "front",
+     "file": "2018-19-manchester-united-home-retro-front.webp",
+     "alt": "2018-19 Manchester United home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2018-19-manchester-united-home-retro-back.webp",
+     "alt": "2018-19 Manchester United home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2018-19-manchester-united-home-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 2018-19 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "2018-19-manchester-united-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2018-19 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2018-19-manchester-united-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2018-19 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2018-19-manchester-united-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2018-19 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2018-19-manchester-united-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2018-19 Manchester United home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 178,
+   "album_id": "199238687",
+   "title": "1998/99赛季曼城客场复古8A",
+   "team": "曼城",
+   "category": "俱乐部",
+   "decade": "1990年代",
+   "verified_count": 9,
+   "upload_date": "2025-06-12",
+   "display_line": "1998/99赛季曼城客场复古8A | 9",
+   "views": [
+    {
+     "view": "front",
+     "file": "1998-99-manchester-city-away-retro-front.webp",
+     "alt": "1998-99 Manchester City away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1998-99-manchester-city-away-retro-back.webp",
+     "alt": "1998-99 Manchester City away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1998-99-manchester-city-away-retro-crest.webp",
+     "alt": "Close-up of the Manchester City crest on the 1998-99 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "1998-99-manchester-city-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 Manchester City away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1998-99-manchester-city-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 Manchester City away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1998-99-manchester-city-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 Manchester City away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1998-99-manchester-city-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 Manchester City away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 179,
+   "album_id": "193950361",
+   "title": "2018/19赛季利物浦主场复古8A",
+   "team": "利物浦",
+   "category": "俱乐部",
+   "decade": "2010年代",
+   "verified_count": 11,
+   "upload_date": "2025-04-26",
+   "display_line": "2018/19赛季利物浦主场复古8A | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "2018-19-liverpool-home-retro-front.webp",
+     "alt": "2018-19 Liverpool home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2018-19-liverpool-home-retro-back.webp",
+     "alt": "2018-19 Liverpool home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2018-19-liverpool-home-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 2018-19 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "2018-19-liverpool-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2018-19 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2018-19-liverpool-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2018-19 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2018-19-liverpool-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2018-19 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2018-19-liverpool-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2018-19 Liverpool home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 180,
+   "album_id": "193779055",
+   "title": "2012赛季意大利主场复古5A",
+   "team": "意大利",
+   "category": "国家队",
+   "decade": "2010年代",
+   "verified_count": 11,
+   "upload_date": "2025-04-25",
+   "display_line": "2012赛季意大利主场复古5A | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "2012-italy-home-retro-front.webp",
+     "alt": "2012 Italy home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2012-italy-home-retro-back.webp",
+     "alt": "2012 Italy home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2012-italy-home-retro-crest.webp",
+     "alt": "Close-up of the Italy crest on the 2012 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "2012-italy-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2012 Italy home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2012-italy-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2012 Italy home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2012-italy-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2012 Italy home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2012-italy-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2012 Italy home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 181,
+   "album_id": "190223829",
+   "title": "1982赛季法国主场复古5A",
+   "team": "法国",
+   "category": "国家队",
+   "decade": "1980年代",
+   "verified_count": 9,
+   "upload_date": "2025-03-27",
+   "display_line": "1982赛季法国主场复古5A | 9",
+   "views": [
+    {
+     "view": "front",
+     "file": "1982-france-home-retro-front.webp",
+     "alt": "1982 France home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1982-france-home-retro-back.webp",
+     "alt": "1982 France home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1982-france-home-retro-crest.webp",
+     "alt": "Close-up of the France crest on the 1982 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "1982-france-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1982 France home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1982-france-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1982 France home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1982-france-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1982 France home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1982-france-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1982 France home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 182,
+   "album_id": "190672998",
+   "title": "2010赛季曼联主场复古8A",
+   "team": "曼联",
+   "category": "俱乐部",
+   "decade": "2010年代",
+   "verified_count": 11,
+   "upload_date": "2025-03-29",
+   "display_line": "2010赛季曼联主场复古8A | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "2010-manchester-united-home-retro-front.webp",
+     "alt": "2010 Manchester United home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2010-manchester-united-home-retro-back.webp",
+     "alt": "2010 Manchester United home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2010-manchester-united-home-retro-crest.webp",
+     "alt": "Close-up of the Manchester United crest on the 2010 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "2010-manchester-united-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2010 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2010-manchester-united-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2010 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2010-manchester-united-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2010 Manchester United home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2010-manchester-united-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2010 Manchester United home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 183,
+   "album_id": "189116291",
+   "title": "2000/01赛季皇马主场复古8A",
+   "team": "皇马",
+   "category": "俱乐部",
+   "decade": "2000年代",
+   "verified_count": 12,
+   "upload_date": "2025-03-17",
+   "display_line": "2000/01赛季皇马主场复古8A | 12",
+   "views": [
+    {
+     "view": "front",
+     "file": "2000-01-real-madrid-home-retro-front.webp",
+     "alt": "2000-01 Real Madrid home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2000-01-real-madrid-home-retro-back.webp",
+     "alt": "2000-01 Real Madrid home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2000-01-real-madrid-home-retro-crest.webp",
+     "alt": "Close-up of the Real Madrid crest on the 2000-01 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "2000-01-real-madrid-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2000-01 Real Madrid home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2000-01-real-madrid-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2000-01 Real Madrid home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2000-01-real-madrid-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2000-01 Real Madrid home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2000-01-real-madrid-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2000-01 Real Madrid home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 184,
+   "album_id": "189091170",
+   "title": "2018/19赛季巴黎主场复古8A",
+   "team": "巴黎",
+   "category": "俱乐部",
+   "decade": "2010年代",
+   "verified_count": 10,
+   "upload_date": "2025-03-17",
+   "display_line": "2018/19赛季巴黎主场复古8A | 10",
+   "views": [
+    {
+     "view": "front",
+     "file": "2018-19-paris-home-retro-front.webp",
+     "alt": "2018-19 Paris Saint-Germain home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2018-19-paris-home-retro-back.webp",
+     "alt": "2018-19 Paris Saint-Germain home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2018-19-paris-home-retro-crest.webp",
+     "alt": "Close-up of the Paris Saint-Germain crest on the 2018-19 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "2018-19-paris-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2018-19 Paris Saint-Germain home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2018-19-paris-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2018-19 Paris Saint-Germain home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2018-19-paris-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2018-19 Paris Saint-Germain home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "file": "2018-19-paris-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2018-19 Paris Saint-Germain home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 185,
+   "album_id": "189061540",
+   "title": "2006赛季葡萄牙主场复古5A",
+   "team": "葡萄牙",
+   "category": "国家队",
+   "decade": "2000年代",
+   "verified_count": 9,
+   "upload_date": "2025-03-17",
+   "display_line": "2006赛季葡萄牙主场复古5A | 9",
+   "views": [
+    {
+     "view": "front",
+     "file": "2006-portugal-home-retro-front.webp",
+     "alt": "2006 Portugal home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2006-portugal-home-retro-back.webp",
+     "alt": "2006 Portugal home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2006-portugal-home-retro-crest.webp",
+     "alt": "Close-up of the Portugal crest on the 2006 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "2006-portugal-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2006 Portugal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2006-portugal-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2006 Portugal home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2006-portugal-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2006 Portugal home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "file": "2006-portugal-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2006 Portugal home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 186,
+   "album_id": "190508862",
+   "title": "2001/02赛季皇马客场复古8A",
+   "team": "皇马",
+   "category": "俱乐部",
+   "decade": "2000年代",
+   "verified_count": 11,
+   "upload_date": "2025-03-28",
+   "display_line": "2001/02赛季皇马客场复古8A | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "2001-02-real-madrid-away-retro-front.webp",
+     "alt": "2001-02 Real Madrid away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2001-02-real-madrid-away-retro-back.webp",
+     "alt": "2001-02 Real Madrid away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2001-02-real-madrid-away-retro-crest.webp",
+     "alt": "Close-up of the Real Madrid crest on the 2001-02 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "2001-02-real-madrid-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2001-02 Real Madrid away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2001-02-real-madrid-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2001-02 Real Madrid away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2001-02-real-madrid-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2001-02 Real Madrid away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2001-02-real-madrid-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2001-02 Real Madrid away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 187,
+   "album_id": "190794630",
+   "title": "1996/97赛季皇马客场复古5A",
+   "team": "皇马",
+   "category": "俱乐部",
+   "decade": "1990年代",
+   "verified_count": 9,
+   "upload_date": "2025-03-30",
+   "display_line": "1996/97赛季皇马客场复古5A | 9",
+   "views": [
+    {
+     "view": "front",
+     "file": "1996-97-real-madrid-away-retro-front.webp",
+     "alt": "1996-97 Real Madrid away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1996-97-real-madrid-away-retro-back.webp",
+     "alt": "1996-97 Real Madrid away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1996-97-real-madrid-away-retro-crest.webp",
+     "alt": "Close-up of the Real Madrid crest on the 1996-97 away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "1996-97-real-madrid-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1996-97 Real Madrid away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1996-97-real-madrid-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1996-97 Real Madrid away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1996-97-real-madrid-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1996-97 Real Madrid away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1996-97-real-madrid-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1996-97 Real Madrid away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 188,
+   "album_id": "193077501",
+   "title": "1997赛季巴西主场复古5A",
+   "team": "巴西",
+   "category": "国家队",
+   "decade": "1990年代",
+   "verified_count": 11,
+   "upload_date": "2025-04-20",
+   "display_line": "1997赛季巴西主场复古5A | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "1997-brazil-home-retro-front.webp",
+     "alt": "1997 Brazil home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1997-brazil-home-retro-back.webp",
+     "alt": "1997 Brazil home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1997-brazil-home-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 1997 Brazil home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "1997-brazil-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1997 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1997-brazil-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1997 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1997-brazil-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1997 Brazil home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "file": "1997-brazil-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1997 Brazil home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 189,
+   "album_id": "193076889",
+   "title": "2014赛季巴西主场复古8A",
+   "team": "巴西",
+   "category": "国家队",
+   "decade": "2010年代",
+   "verified_count": 11,
+   "upload_date": "2025-04-20",
+   "display_line": "2014赛季巴西主场复古8A | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "2014-brazil-home-retro-front.webp",
+     "alt": "2014 Brazil home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2014-brazil-home-retro-back.webp",
+     "alt": "2014 Brazil home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2014-brazil-home-retro-crest.webp",
+     "alt": "Close-up of the Brazil crest on the 2014 Brazil home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "2014-brazil-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2014 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2014-brazil-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2014 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2014-brazil-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2014 Brazil home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "file": "2014-brazil-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2014 Brazil home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 190,
+   "album_id": "191755020",
+   "title": "2022赛季阿根廷客场复古5A",
+   "team": "阿根廷",
+   "category": "国家队",
+   "decade": "2020年代",
+   "verified_count": 10,
+   "upload_date": "2025-04-09",
+   "display_line": "2022赛季阿根廷客场复古5A | 10",
+   "views": [
+    {
+     "view": "front",
+     "file": "2022-argentina-away-retro-front.webp",
+     "alt": "2022 Argentina away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2022-argentina-away-retro-back.webp",
+     "alt": "2022 Argentina away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2022-argentina-away-retro-crest.webp",
+     "alt": "Close-up of the Argentina crest on the 2022 Argentina away retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "2022-argentina-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2022 Argentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2022-argentina-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2022 Argentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2022-argentina-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2022 Argentina away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2022-argentina-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2022 Argentina away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 191,
+   "album_id": "161429542",
+   "title": "1998赛季克罗地亚客场复古上衣5A",
+   "team": "克罗地亚",
+   "category": "国家队",
+   "decade": "1990年代",
+   "verified_count": 11,
+   "upload_date": "2024-04-22",
+   "display_line": "1998赛季克罗地亚客场复古上衣5A | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "1998-croatia-away-retro-front.webp",
+     "alt": "1998 Croatia away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1998-croatia-away-retro-back.webp",
+     "alt": "1998 Croatia away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1998-croatia-away-retro-crest.webp",
+     "alt": "Close-up of the Croatia crest on the 1998 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "1998-croatia-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998 Croatia away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1998-croatia-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998 Croatia away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1998-croatia-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998 Croatia away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1998-croatia-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998 Croatia away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 192,
+   "album_id": "160774919",
+   "title": "1998赛季克罗地亚主场复古5A",
+   "team": "克罗地亚",
+   "category": "国家队",
+   "decade": "1990年代",
+   "verified_count": 11,
+   "upload_date": "2024-04-16",
+   "display_line": "1998赛季克罗地亚主场复古5A | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "1998-croatia-home-retro-front.webp",
+     "alt": "1998 Croatia home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1998-croatia-home-retro-back.webp",
+     "alt": "1998 Croatia home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1998-croatia-home-retro-crest.webp",
+     "alt": "Close-up of the Croatia crest on the 1998 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "1998-croatia-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998 Croatia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1998-croatia-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998 Croatia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1998-croatia-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998 Croatia home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1998-croatia-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998 Croatia home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 193,
+   "album_id": "162090543",
+   "title": "2006赛季法国主场复古8A",
+   "team": "法国",
+   "category": "国家队",
+   "decade": "2000年代",
+   "verified_count": 12,
+   "upload_date": "2024-04-28",
+   "display_line": "2006赛季法国主场复古8A | 12",
+   "views": [
+    {
+     "view": "front",
+     "file": "2006-france-home-retro-front.webp",
+     "alt": "2006 France home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2006-france-home-retro-back.webp",
+     "alt": "2006 France home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2006-france-home-retro-crest.webp",
+     "alt": "Close-up of the France crest on the 2006 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "2006-france-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2006 France home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2006-france-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2006 France home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2006-france-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2006 France home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2006-france-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2006 France home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 194,
+   "album_id": "157409076",
+   "title": "2004/05赛季利物浦主场复古5A",
+   "team": "利物浦",
+   "category": "俱乐部",
+   "decade": "2000年代",
+   "verified_count": 2,
+   "upload_date": "2024-03-19",
+   "display_line": "2004/05赛季利物浦主场复古5A | 2",
+   "views": [
+    {
+     "view": "front",
+     "file": "2004-05-liverpool-home-retro-front.webp",
+     "alt": "2004-05 Liverpool home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2004-05-liverpool-home-retro-back.webp",
+     "alt": "2004-05 Liverpool home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2004-05-liverpool-home-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 2004-05 home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "collar-back",
+     "file": "2004-05-liverpool-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2004-05 Liverpool home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2004-05-liverpool-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2004-05 Liverpool home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "inner-label",
+     "file": "2004-05-liverpool-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2004-05 Liverpool home retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "file": "2004-05-liverpool-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2004-05 Liverpool home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 195,
+   "album_id": "157015657",
+   "title": "2006/07赛季利物浦主场复古上衣8A",
+   "team": "利物浦",
+   "category": "俱乐部",
+   "decade": "2000年代",
+   "verified_count": 13,
+   "upload_date": "2024-03-16",
+   "display_line": "2006/07赛季利物浦主场复古上衣8A | 13",
+   "views": [
+    {
+     "view": "front",
+     "file": "2006-07-liverpool-home-retro-front.webp",
+     "alt": "2006-07 Liverpool home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2006-07-liverpool-home-retro-back.webp",
+     "alt": "2006-07 Liverpool home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2006-07-liverpool-home-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 2006-07 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "2006-07-liverpool-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2006-07 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2006-07-liverpool-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2006-07 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2006-07-liverpool-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2006-07 Liverpool home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2006-07-liverpool-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2006-07 Liverpool home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 196,
+   "album_id": "184329706",
+   "title": "1994赛季西班牙客场复古8A",
+   "team": "西班牙",
+   "category": "国家队",
+   "decade": "1990年代",
+   "verified_count": 8,
+   "upload_date": "2025-01-13",
+   "display_line": "1994赛季西班牙客场复古8A | 8",
+   "views": [
+    {
+     "view": "front",
+     "file": "1994-spain-away-retro-front.webp",
+     "alt": "1994 Spain away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1994-spain-away-retro-back.webp",
+     "alt": "1994 Spain away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1994-spain-away-retro-crest.webp",
+     "alt": "Close-up of the Spain crest on the 1994 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "1994-spain-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1994 Spain away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1994-spain-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1994 Spain away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1994-spain-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1994 Spain away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1994-spain-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1994 Spain away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 197,
+   "album_id": "157998999",
+   "title": "2010/11赛季利物浦二客复古8A",
+   "team": "利物浦",
+   "category": "俱乐部",
+   "decade": "2010年代",
+   "verified_count": 10,
+   "upload_date": "2024-03-24",
+   "display_line": "2010/11赛季利物浦二客复古8A | 10",
+   "views": [
+    {
+     "view": "front",
+     "file": "2010-11-liverpool-second-away-retro-front.webp",
+     "alt": "2010-11 Liverpool second-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2010-11-liverpool-second-away-retro-back.webp",
+     "alt": "2010-11 Liverpool second-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2010-11-liverpool-second-away-retro-crest.webp",
+     "alt": "Close-up of the Liverpool crest on the 2010-11 second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "2010-11-liverpool-second-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2010-11 Liverpool second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2010-11-liverpool-second-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2010-11 Liverpool second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2010-11-liverpool-second-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2010-11 Liverpool second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2010-11-liverpool-second-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2010-11 Liverpool second-away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 198,
+   "album_id": "166793217",
+   "title": "1998赛季德国主场复古5A",
+   "team": "德国",
+   "category": "国家队",
+   "decade": "1990年代",
+   "verified_count": 9,
+   "upload_date": "2024-06-15",
+   "display_line": "1998赛季德国主场复古5A | 9",
+   "views": [
+    {
+     "view": "front",
+     "file": "1998-germany-home-retro-front.webp",
+     "alt": "1998 Germany home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1998-germany-home-retro-back.webp",
+     "alt": "1998 Germany home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1998-germany-home-retro-crest.webp",
+     "alt": "Close-up of the Germany crest on the 1998 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "1998-germany-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1998-germany-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1998-germany-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1998-germany-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998 Germany home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 199,
+   "album_id": "131862831",
+   "title": "1999/01赛季英格兰主场复古8A",
+   "team": "英格兰",
+   "category": "国家队",
+   "decade": "1990年代",
+   "verified_count": 11,
+   "upload_date": "2023-03-24",
+   "display_line": "1999/01赛季英格兰主场复古8A | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "1999-01-england-home-retro-front.webp",
+     "alt": "1999-01 England home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1999-01-england-home-retro-back.webp",
+     "alt": "1999-01 England home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1999-01-england-home-retro-crest.webp",
+     "alt": "Close-up of the England crest on the 1999-01 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "1999-01-england-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1999-01 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1999-01-england-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1999-01 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1999-01-england-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1999-01 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1999-01-england-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1999-01 England home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 200,
+   "album_id": "131859121",
+   "title": "1998赛季巴西主场复古3A",
+   "team": "巴西",
+   "category": "国家队",
+   "decade": "1990年代",
+   "verified_count": 10,
+   "upload_date": "2023-03-24",
+   "display_line": "1998赛季巴西主场复古3A | 10",
+   "views": [
+    {
+     "view": "front",
+     "file": "1998-brazil-home-retro-front-s200.webp",
+     "alt": "1998 Brazil home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1998-brazil-home-retro-back-s200.webp",
+     "alt": "1998 Brazil home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1998-brazil-home-retro-crest-s200.webp",
+     "alt": "Close-up of the Brazil crest on the 1998 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "1998-brazil-home-retro-collar-back-s200.webp",
+     "alt": "Back collar and fabric detail of the 1998 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1998-brazil-home-retro-chest-sleeve-s200.webp",
+     "alt": "Chest and sleeve detail of the 1998 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1998-brazil-home-retro-inner-label-s200.webp",
+     "alt": "Inner neck label of the 1998 Brazil home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1998-brazil-home-retro-hem-tag-s200.webp",
+     "alt": "Hem tag of the 1998 Brazil home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 201,
+   "album_id": "131858817",
+   "title": "1998/99赛季AC米兰主场复古8A",
+   "team": "AC米兰",
+   "category": "俱乐部",
+   "decade": "1990年代",
+   "verified_count": 12,
+   "upload_date": "2023-03-24",
+   "display_line": "1998/99赛季AC米兰主场复古8A | 12",
+   "views": [
+    {
+     "view": "front",
+     "file": "1998-99-ac-milan-home-retro-front.webp",
+     "alt": "1998-99 AC Milan home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1998-99-ac-milan-home-retro-back.webp",
+     "alt": "1998-99 AC Milan home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1998-99-ac-milan-home-retro-crest.webp",
+     "alt": "Close-up of the AC Milan crest on the 1998-99 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "1998-99-ac-milan-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 AC Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1998-99-ac-milan-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 AC Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1998-99-ac-milan-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 AC Milan home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1998-99-ac-milan-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 AC Milan home retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 202,
+   "album_id": "131888517",
+   "title": "1988/89赛季科克城主场复古8A",
+   "team": "科克城",
+   "category": "俱乐部",
+   "decade": "1980年代",
+   "verified_count": 11,
+   "upload_date": "2023-03-24",
+   "display_line": "1988/89赛季科克城主场复古8A | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "1988-89-cork-city-home-retro-front.webp",
+     "alt": "1988-89 Cork City home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1988-89-cork-city-home-retro-back.webp",
+     "alt": "1988-89 Cork City home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1988-89-cork-city-home-retro-crest.webp",
+     "alt": "Close-up of the Cork City crest on the 1988-89 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "1988-89-cork-city-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1988-89 Cork City home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1988-89-cork-city-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1988-89 Cork City home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1988-89-cork-city-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1988-89 Cork City home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1988-89-cork-city-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1988-89 Cork City home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 203,
+   "album_id": "131870242",
+   "title": "2012/13赛季皇马客场复古5A",
+   "team": "皇马",
+   "category": "俱乐部",
+   "decade": "2010年代",
+   "verified_count": 11,
+   "upload_date": "2023-03-24",
+   "display_line": "2012/13赛季皇马客场复古5A | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "2012-13-real-madrid-away-retro-front.webp",
+     "alt": "2012-13 Real Madrid away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2012-13-real-madrid-away-retro-back.webp",
+     "alt": "2012-13 Real Madrid away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2012-13-real-madrid-away-retro-crest.webp",
+     "alt": "Close-up of the Real Madrid crest on the 2012-13 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "2012-13-real-madrid-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2012-13 Real Madrid away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2012-13-real-madrid-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2012-13 Real Madrid away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2012-13-real-madrid-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2012-13 Real Madrid away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2012-13-real-madrid-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2012-13 Real Madrid away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 204,
+   "album_id": "131869946",
+   "title": "2013/14赛季AC米兰二客复古8A",
+   "team": "AC米兰",
+   "category": "俱乐部",
+   "decade": "2010年代",
+   "verified_count": 11,
+   "upload_date": "2023-03-24",
+   "display_line": "2013/14赛季AC米兰二客复古8A | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "2013-14-ac-milan-second-away-retro-front.webp",
+     "alt": "2013-14 AC Milan second-away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2013-14-ac-milan-second-away-retro-back.webp",
+     "alt": "2013-14 AC Milan second-away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2013-14-ac-milan-second-away-retro-crest.webp",
+     "alt": "Close-up of the AC Milan crest on the 2013-14 second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "2013-14-ac-milan-second-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2013-14 AC Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2013-14-ac-milan-second-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2013-14 AC Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2013-14-ac-milan-second-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2013-14 AC Milan second-away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2013-14-ac-milan-second-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2013-14 AC Milan second-away retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 205,
+   "album_id": "131897761",
+   "title": "2013/14赛季AC米兰复古8A",
+   "team": "AC米兰",
+   "category": "俱乐部",
+   "decade": "2010年代",
+   "verified_count": 10,
+   "upload_date": "2023-03-24",
+   "display_line": "2013/14赛季AC米兰复古8A | 10",
+   "views": [
+    {
+     "view": "front",
+     "file": "2013-14-ac-milan-retro-front.webp",
+     "alt": "2013-14 AC Milan retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2013-14-ac-milan-retro-back.webp",
+     "alt": "2013-14 AC Milan retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2013-14-ac-milan-retro-crest.webp",
+     "alt": "Close-up of the AC Milan crest on the 2013-14 retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "2013-14-ac-milan-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2013-14 AC Milan retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2013-14-ac-milan-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2013-14 AC Milan retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2013-14-ac-milan-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2013-14 AC Milan retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2013-14-ac-milan-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2013-14 AC Milan retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 206,
+   "album_id": "131900151",
+   "title": "1982赛季英格兰主场复古5A",
+   "team": "英格兰",
+   "category": "国家队",
+   "decade": "1980年代",
+   "verified_count": 9,
+   "upload_date": "2023-03-25",
+   "display_line": "1982赛季英格兰主场复古5A | 9",
+   "views": [
+    {
+     "view": "front",
+     "file": "1982-england-home-retro-front.webp",
+     "alt": "1982 England home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1982-england-home-retro-back.webp",
+     "alt": "1982 England home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1982-england-home-retro-crest.webp",
+     "alt": "Close-up of the England crest on the 1982 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "1982-england-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1982 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1982-england-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1982 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1982-england-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1982 England home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1982-england-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1982 England home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 207,
+   "album_id": "131900035",
+   "title": "1998/99赛季拜仁客场复古8A",
+   "team": "拜仁",
+   "category": "俱乐部",
+   "decade": "1990年代",
+   "verified_count": 11,
+   "upload_date": "2023-03-25",
+   "display_line": "1998/99赛季拜仁客场复古8A | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "1998-99-bayern-munich-away-retro-front.webp",
+     "alt": "1998-99 Bayern Munich away retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1998-99-bayern-munich-away-retro-back.webp",
+     "alt": "1998-99 Bayern Munich away retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1998-99-bayern-munich-away-retro-crest.webp",
+     "alt": "Close-up of the Bayern Munich crest on the 1998-99 away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "1998-99-bayern-munich-away-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1998-99 Bayern Munich away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1998-99-bayern-munich-away-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1998-99 Bayern Munich away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1998-99-bayern-munich-away-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1998-99 Bayern Munich away retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1998-99-bayern-munich-away-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1998-99 Bayern Munich away retro football jersey",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "seq": 208,
+   "album_id": "166506422",
+   "title": "1986赛季德国主场复古5A",
+   "team": "德国",
+   "category": "国家队",
+   "decade": "1980年代",
+   "verified_count": 9,
+   "upload_date": "2024-06-12",
+   "display_line": "1986赛季德国主场复古5A | 9",
+   "views": [
+    {
+     "view": "front",
+     "file": "1986-germany-home-retro-front.webp",
+     "alt": "1986 Germany home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1986-germany-home-retro-back.webp",
+     "alt": "1986 Germany home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1986-germany-home-retro-crest.webp",
+     "alt": "Close-up of the Germany crest on the 1986 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "1986-germany-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1986 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1986-germany-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1986 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1986-germany-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1986 Germany home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1986-germany-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1986 Germany home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 209,
+   "album_id": "162187824",
+   "title": "1993/95赛季拜仁主场复古3B",
+   "team": "拜仁",
+   "category": "俱乐部",
+   "decade": "1990年代",
+   "verified_count": 11,
+   "upload_date": "2024-04-29",
+   "display_line": "1993/95赛季拜仁主场复古3B | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "1993-95-bayern-munich-home-retro-front.webp",
+     "alt": "1993-95 Bayern Munich home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "1993-95-bayern-munich-home-retro-back.webp",
+     "alt": "1993-95 Bayern Munich home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "1993-95-bayern-munich-home-retro-crest.webp",
+     "alt": "Close-up of the Bayern Munich crest on the 1993-95 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "1993-95-bayern-munich-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 1993-95 Bayern Munich home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "1993-95-bayern-munich-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 1993-95 Bayern Munich home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "1993-95-bayern-munich-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 1993-95 Bayern Munich home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "1993-95-bayern-munich-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 1993-95 Bayern Munich home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 210,
+   "album_id": "218326129",
+   "title": "2008/09赛季里昂主场复古 2B",
+   "team": "里昂",
+   "category": "俱乐部",
+   "decade": "2000年代",
+   "verified_count": 12,
+   "upload_date": "2025-11-28",
+   "display_line": "2008/09赛季里昂主场复古 2B | 12",
+   "views": [
+    {
+     "view": "front",
+     "file": "2008-09-lyon-home-retro-front.webp",
+     "alt": "2008-09 Lyon home retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2008-09-lyon-home-retro-back.webp",
+     "alt": "2008-09 Lyon home retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2008-09-lyon-home-retro-crest.webp",
+     "alt": "Close-up of the Lyon crest on the 2008-09 home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "2008-09-lyon-home-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2008-09 Lyon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2008-09-lyon-home-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2008-09 Lyon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2008-09-lyon-home-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2008-09 Lyon home retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "hem-tag",
+     "file": "2008-09-lyon-home-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2008-09 Lyon home retro football jersey",
+     "inferred": true
+    }
+   ]
+  },
+  {
+   "seq": 211,
+   "album_id": "226379832",
+   "title": "长袖：2001/02赛季罗马长袖复古3B",
+   "team": "罗马",
+   "category": "俱乐部",
+   "decade": "2000年代",
+   "verified_count": 11,
+   "upload_date": "2026-03-03",
+   "display_line": "长袖：2001/02赛季罗马长袖复古3B | 11",
+   "views": [
+    {
+     "view": "front",
+     "file": "2001-02-roma-long-sleeve-retro-front.webp",
+     "alt": "2001-02 Roma long-sleeve retro football jersey, front view",
+     "inferred": false
+    },
+    {
+     "view": "back",
+     "file": "2001-02-roma-long-sleeve-retro-back.webp",
+     "alt": "2001-02 Roma long-sleeve retro football jersey, back view",
+     "inferred": false
+    },
+    {
+     "view": "crest",
+     "file": "2001-02-roma-long-sleeve-retro-crest.webp",
+     "alt": "Close-up of the Roma crest on the 2001-02 long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "collar-back",
+     "file": "2001-02-roma-long-sleeve-retro-collar-back.webp",
+     "alt": "Back collar and fabric detail of the 2001-02 Roma long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "chest-sleeve",
+     "file": "2001-02-roma-long-sleeve-retro-chest-sleeve.webp",
+     "alt": "Chest and sleeve detail of the 2001-02 Roma long-sleeve retro football jersey",
+     "inferred": false
+    },
+    {
+     "view": "inner-label",
+     "file": "2001-02-roma-long-sleeve-retro-inner-label.webp",
+     "alt": "Inner neck label of the 2001-02 Roma long-sleeve retro football jersey",
+     "inferred": true
+    },
+    {
+     "view": "hem-tag",
+     "file": "2001-02-roma-long-sleeve-retro-hem-tag.webp",
+     "alt": "Hem tag of the 2001-02 Roma long-sleeve retro football jersey",
+     "inferred": true
+    }
+   ]
+  }
+ ]
+}
