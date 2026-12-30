@@ -49,7 +49,7 @@ footer{text-align:center;color:#888;font-size:12px;padding:20px}
 <div class="pop-box" role="dialog" aria-modal="true">
 <button id="pop-x" aria-label="关闭">×</button>
 <h2 id="pop-title"></h2>
-<div class="pop-imgwrap"><img id="pop-img" src="" alt="" loading="eager"></div>
+<div class="pop-imgwrap"><img id="pop-img" alt="" loading="eager"></div>
 <div class="pop-nav" id="pop-nav"><button id="pop-prev" type="button">‹ 上一张</button><span id="pop-count"></span><button id="pop-next" type="button">下一张 ›</button></div>
 <p class="pop-file" id="pop-file"></p>
 <p class="pop-alt" id="pop-alt"></p>
@@ -91,7 +91,7 @@ idx=i||0;
 pop.hidden=false;document.body.style.overflow='hidden';
 show();
 }
-function close(){pop.hidden=true;document.body.style.overflow='';cur=null;}
+function close(){pop.hidden=true;document.body.style.overflow='';popImg.removeAttribute('src');cur=null;}
 var imgs=document.querySelectorAll('.card img');
 for(var n=0;n<imgs.length;n++){
 imgs[n].addEventListener('click',function(){
