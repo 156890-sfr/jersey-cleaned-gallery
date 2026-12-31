@@ -1,0 +1,1645 @@
+{
+ "folder": "训练服",
+ "category": 4,
+ "category_name": "德甲",
+ "category_slug": "de-jia",
+ "products_total": 43,
+ "images_total": 129,
+ "views_per_product": 3,
+ "products": [
+  {
+   "b_code": "B26116",
+   "album_id": "257406427",
+   "title": "B26116#  2627半拉拜仁灰紫-Bayern Munich | 28",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "flat is clean tile-floor flat-lay (not marble)",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "德国-德甲",
+   "color": "灰紫",
+   "material": "100% 聚酯纤维（FORMOTION 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26116-bayern-munich-grey-purple-long-sleeve-training-suit-front.webp",
+     "alt": "B26116, 2026-27 Bayern Munich grey purple long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26116-bayern-munich-grey-purple-long-sleeve-training-suit-back.webp",
+     "alt": "B26116, 2026-27 Bayern Munich grey purple long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26116-bayern-munich-grey-purple-long-sleeve-training-suit-flat.webp",
+     "alt": "B26116, 2026-27 Bayern Munich grey purple long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26077",
+   "album_id": 246119055,
+   "title": "B26077# 2627半拉拜仁米色（衣领橙色）-Bayern Munich | 37",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "flat text-only: only flat-lay is DOM 01, grey carpet with white SIZE: S.M.L.XL.XXL text; no clean flat exists. front DOM 34 and back DOM 30 are grey-gradient versions, rejected.",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "德国-德甲",
+   "color": "米色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26077-bayern-munich-beige-long-sleeve-training-suit-front.webp",
+     "alt": "B26077, 2026-27 Bayern Munich beige long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26077-bayern-munich-beige-long-sleeve-training-suit-back.webp",
+     "alt": "B26077, 2026-27 Bayern Munich beige long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26077-bayern-munich-beige-long-sleeve-training-suit-flat.webp",
+     "alt": "B26077, 2026-27 Bayern Munich beige long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26057",
+   "album_id": "241016323",
+   "title": "B26057# 2627半拉拜仁米色-Bayern Munich | 28",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "flat is on beige tile floor, not marble; clean version (DOM 27 carries red text).",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "德国-德甲",
+   "color": "米色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26057-bayern-munich-beige-long-sleeve-training-suit-front.webp",
+     "alt": "B26057, 2026-27 Bayern Munich beige long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26057-bayern-munich-beige-long-sleeve-training-suit-back.webp",
+     "alt": "B26057, 2026-27 Bayern Munich beige long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26057-bayern-munich-beige-long-sleeve-training-suit-flat.webp",
+     "alt": "B26057, 2026-27 Bayern Munich beige long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26054",
+   "album_id": "240290057",
+   "title": "B26054# 2627半拉拜仁宝兰色-Bayern Munich | 28",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "德国-德甲",
+   "color": "宝兰色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26054-bayern-munich-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B26054, 2026-27 Bayern Munich royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26054-bayern-munich-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B26054, 2026-27 Bayern Munich royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26054-bayern-munich-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B26054, 2026-27 Bayern Munich royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26050",
+   "album_id": "239803137",
+   "title": "B26050# 2627半拉拜仁中兰色-Bayern Munich | 46",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "Set shots start at DOM 33 (DOM 26-32 are all detail close-ups); DOM 29 is a stripe detail close-up, not a set. Back = DOM 34, front = DOM 38 (both white-bg, verified full-size).",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "德国-德甲",
+   "color": "中兰色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26050-bayern-munich-medium-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B26050, 2026-27 Bayern Munich medium blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26050-bayern-munich-medium-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B26050, 2026-27 Bayern Munich medium blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26050-bayern-munich-medium-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B26050, 2026-27 Bayern Munich medium blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2590",
+   "album_id": "207325121",
+   "title": "B2590# 2526半拉拜仁灰色-Bayern Munich | 26",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "德国-德甲",
+   "color": "灰色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2590-bayern-munich-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B2590, 2025-26 Bayern Munich grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2590-bayern-munich-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B2590, 2025-26 Bayern Munich grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2590-bayern-munich-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B2590, 2025-26 Bayern Munich grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2564",
+   "album_id": "202781066",
+   "title": "B2564#  2526半拉拜仁橙色-Bayern Munich | 25",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "德国-德甲",
+   "color": "橙色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2564-bayern-munich-orange-long-sleeve-training-suit-front.webp",
+     "alt": "B2564, 2025-26 Bayern Munich orange long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2564-bayern-munich-orange-long-sleeve-training-suit-back.webp",
+     "alt": "B2564, 2025-26 Bayern Munich orange long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2564-bayern-munich-orange-long-sleeve-training-suit-flat.webp",
+     "alt": "B2564, 2025-26 Bayern Munich orange long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2556",
+   "album_id": "201055158",
+   "title": "B2556# 2526半拉拜仁白色复古版（蓝色夹边）-Bayern Munich | 26",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "德国-德甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2556-bayern-munich-white-long-sleeve-training-suit-front.webp",
+     "alt": "B2556, 2025-26 Bayern Munich white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2556-bayern-munich-white-long-sleeve-training-suit-back.webp",
+     "alt": "B2556, 2025-26 Bayern Munich white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2556-bayern-munich-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B2556, 2025-26 Bayern Munich white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2553",
+   "album_id": "200410157",
+   "title": "B2553# 2526半拉拜仁黑色-Bayern Munich | 24",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "德国-德甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2553-bayern-munich-black-long-sleeve-training-suit-front.webp",
+     "alt": "B2553, 2025-26 Bayern Munich black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2553-bayern-munich-black-long-sleeve-training-suit-back.webp",
+     "alt": "B2553, 2025-26 Bayern Munich black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2553-bayern-munich-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B2553, 2025-26 Bayern Munich black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2548",
+   "album_id": "198619383",
+   "title": "B2548# 2526半拉拜仁浅灰复古版（蓝色配色）-Bayern Munich | 42",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "相册只有上衣单件背面图（DOM 31 白底、DOM 32 渐变底），没有整套背面图；整套背面图已按平铺图恢复（2026-12-31）；flat is clean tile-floor flat-lay",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "德国-德甲",
+   "color": "浅灰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2548-bayern-munich-light-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B2548, 2025-26 Bayern Munich light grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2548-bayern-munich-light-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B2548, 2025-26 Bayern Munich light grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2548-bayern-munich-light-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B2548, 2025-26 Bayern Munich light grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2535",
+   "album_id": "194360364",
+   "title": "B2535# 2526半拉拜仁深绿-Bayern Munich | 28",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "德国-德甲",
+   "color": "深绿",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2535-bayern-munich-dark-green-long-sleeve-training-suit-front.webp",
+     "alt": "B2535, 2025-26 Bayern Munich dark green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2535-bayern-munich-dark-green-long-sleeve-training-suit-back.webp",
+     "alt": "B2535, 2025-26 Bayern Munich dark green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2535-bayern-munich-dark-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B2535, 2025-26 Bayern Munich dark green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2530",
+   "album_id": "193301780",
+   "title": "B2530# 2526半拉拜仁白色-Bayern Munich | 26",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "德国-德甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2530-bayern-munich-white-long-sleeve-training-suit-front.webp",
+     "alt": "B2530, 2025-26 Bayern Munich white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2530-bayern-munich-white-long-sleeve-training-suit-back.webp",
+     "alt": "B2530, 2025-26 Bayern Munich white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2530-bayern-munich-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B2530, 2025-26 Bayern Munich white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2520",
+   "album_id": "192236635",
+   "title": "B2520# 2526半拉拜仁白色125周年版-Bayern Munich | 37",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "德国-德甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2520-bayern-munich-white-long-sleeve-training-suit-front.webp",
+     "alt": "B2520, 2025-26 Bayern Munich white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2520-bayern-munich-white-long-sleeve-training-suit-back.webp",
+     "alt": "B2520, 2025-26 Bayern Munich white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2520-bayern-munich-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B2520, 2025-26 Bayern Munich white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2512",
+   "album_id": "191553234",
+   "title": "B2512# 2526半拉拜仁深枣红复古版-Bayern Munich | 39",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "德国-德甲",
+   "color": "深枣红",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2512-bayern-munich-dark-maroon-long-sleeve-training-suit-front.webp",
+     "alt": "B2512, 2025-26 Bayern Munich dark maroon long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2512-bayern-munich-dark-maroon-long-sleeve-training-suit-back.webp",
+     "alt": "B2512, 2025-26 Bayern Munich dark maroon long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2512-bayern-munich-dark-maroon-long-sleeve-training-suit-flat.webp",
+     "alt": "B2512, 2025-26 Bayern Munich dark maroon long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B933",
+   "album_id": "176540012",
+   "title": "B933# 2425半拉拜仁红色（三叶草阿迪标）-Bayern Munich | 27",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "德国-德甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b933-bayern-munich-red-long-sleeve-training-suit-front.webp",
+     "alt": "B933, 2024-25 Bayern Munich red long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b933-bayern-munich-red-long-sleeve-training-suit-back.webp",
+     "alt": "B933, 2024-25 Bayern Munich red long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b933-bayern-munich-red-long-sleeve-training-suit-flat.webp",
+     "alt": "B933, 2024-25 Bayern Munich red long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B927",
+   "album_id": "175675816",
+   "title": "B927# 2425半拉拜仁红色(黄色领)-Bayern Munich | 28",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "德国-德甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b927-bayern-munich-red-long-sleeve-training-suit-front.webp",
+     "alt": "B927, 2024-25 Bayern Munich red long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b927-bayern-munich-red-long-sleeve-training-suit-back.webp",
+     "alt": "B927, 2024-25 Bayern Munich red long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b927-bayern-munich-red-long-sleeve-training-suit-flat.webp",
+     "alt": "B927, 2024-25 Bayern Munich red long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B886",
+   "album_id": "171304587",
+   "title": "B886# 2425半拉拜仁白色-Bayern Munich | 28",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "德国-德甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b886-bayern-munich-white-long-sleeve-training-suit-front.webp",
+     "alt": "B886, 2024-25 Bayern Munich white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b886-bayern-munich-white-long-sleeve-training-suit-back.webp",
+     "alt": "B886, 2024-25 Bayern Munich white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b886-bayern-munich-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B886, 2024-25 Bayern Munich white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B860",
+   "album_id": "169291496",
+   "title": "B860# 2425半拉拜仁红棕-Bayern Munich | 28",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "德国-德甲",
+   "color": "红棕",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b860-bayern-munich-red-brown-long-sleeve-training-suit-front.webp",
+     "alt": "B860, 2024-25 Bayern Munich red and brown long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b860-bayern-munich-red-brown-long-sleeve-training-suit-back.webp",
+     "alt": "B860, 2024-25 Bayern Munich red and brown long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b860-bayern-munich-red-brown-long-sleeve-training-suit-flat.webp",
+     "alt": "B860, 2024-25 Bayern Munich red and brown long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B710",
+   "album_id": "143387500",
+   "title": "B710# 2324半拉拜仁黑色 | 38",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "德国-德甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b710-bayern-munich-black-long-sleeve-training-suit-front.webp",
+     "alt": "B710, 2023-24 Bayern Munich black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b710-bayern-munich-black-long-sleeve-training-suit-back.webp",
+     "alt": "B710, 2023-24 Bayern Munich black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b710-bayern-munich-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B710, 2023-24 Bayern Munich black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B688",
+   "album_id": "142218296",
+   "title": "B688# 2324半拉拜仁黑色 | 38",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "德国-德甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b688-bayern-munich-black-long-sleeve-training-suit-front.webp",
+     "alt": "B688, 2023-24 Bayern Munich black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b688-bayern-munich-black-long-sleeve-training-suit-back.webp",
+     "alt": "B688, 2023-24 Bayern Munich black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b688-bayern-munich-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B688, 2023-24 Bayern Munich black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B678",
+   "album_id": "140283545",
+   "title": "B678# 2324半拉拜仁白色 | 26",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "德国-德甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b678-bayern-munich-white-long-sleeve-training-suit-front.webp",
+     "alt": "B678, 2023-24 Bayern Munich white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b678-bayern-munich-white-long-sleeve-training-suit-back.webp",
+     "alt": "B678, 2023-24 Bayern Munich white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b678-bayern-munich-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B678, 2023-24 Bayern Munich white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B664",
+   "album_id": "137652067",
+   "title": "B664# 2324半拉拜仁黑色 | 28",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "德国-德甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b664-bayern-munich-black-long-sleeve-training-suit-front.webp",
+     "alt": "B664, 2023-24 Bayern Munich black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b664-bayern-munich-black-long-sleeve-training-suit-back.webp",
+     "alt": "B664, 2023-24 Bayern Munich black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b664-bayern-munich-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B664, 2023-24 Bayern Munich black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B584",
+   "album_id": "118583302",
+   "title": "B584# 2223半拉拜仁白色 | 28",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "德国-德甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b584-bayern-munich-white-long-sleeve-training-suit-front.webp",
+     "alt": "B584, 2022-23 Bayern Munich white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b584-bayern-munich-white-long-sleeve-training-suit-back.webp",
+     "alt": "B584, 2022-23 Bayern Munich white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b584-bayern-munich-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B584, 2022-23 Bayern Munich white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B566",
+   "album_id": "117090389",
+   "title": "B566# 2223半拉拜仁黑色 | 25",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "flat: text-only (DOM 01 grey-carpet flat-lay carries white SIZE text 'SIZE : S.M.L.XL.XXL'; no clean flat-lay in album — DOM 25 tile flat-lay carries red product-name text '拜仁黑色半拉2223' + red SIZE text, more texted, so DOM 01 chosen as less-texted)",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "德国-德甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b566-bayern-munich-black-long-sleeve-training-suit-front.webp",
+     "alt": "B566, 2022-23 Bayern Munich black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b566-bayern-munich-black-long-sleeve-training-suit-back.webp",
+     "alt": "B566, 2022-23 Bayern Munich black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b566-bayern-munich-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B566, 2022-23 Bayern Munich black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B558",
+   "album_id": "116777224",
+   "title": "B558# 2223半拉拜仁红色 | 26",
+   "team": "拜仁",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "德国-德甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b558-bayern-munich-red-long-sleeve-training-suit-front.webp",
+     "alt": "B558, 2022-23 Bayern Munich red long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b558-bayern-munich-red-long-sleeve-training-suit-back.webp",
+     "alt": "B558, 2022-23 Bayern Munich red long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b558-bayern-munich-red-long-sleeve-training-suit-flat.webp",
+     "alt": "B558, 2022-23 Bayern Munich red long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26120",
+   "album_id": "258861871",
+   "title": "B26120# 2627半拉多特黄色-Dortmund | 24",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "flat DOM 24 is text-only (red '2627半拉多特黄色 S.M.L.XL.XXL' text top-right) — no clean flat version exists; DOM 23 and DOM 24 are byte-identical (same md5).",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "德国-德甲",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（dryCELL 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26120-dortmund-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B26120, 2026-27 Dortmund yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26120-dortmund-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B26120, 2026-27 Dortmund yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26120-dortmund-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B26120, 2026-27 Dortmund yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26118",
+   "album_id": "257764604",
+   "title": "B26118# 2627半拉多特黑色-Dortmund | 42",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "flat is clean tile-floor flat-lay (not marble)",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "德国-德甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（dryCELL 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26118-dortmund-black-long-sleeve-training-suit-front.webp",
+     "alt": "B26118, 2026-27 Dortmund black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26118-dortmund-black-long-sleeve-training-suit-back.webp",
+     "alt": "B26118, 2026-27 Dortmund black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26118-dortmund-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B26118, 2026-27 Dortmund black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25149",
+   "album_id": "223192653",
+   "title": "B25149# 2526半拉多特黄色喷墨-Dortmund | 23",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "德国-德甲",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（dryCELL 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25149-dortmund-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B25149, 2025-26 Dortmund yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25149-dortmund-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B25149, 2025-26 Dortmund yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25149-dortmund-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B25149, 2025-26 Dortmund yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25142",
+   "album_id": "220514337",
+   "title": "B25142# 2526半拉多特浅灰喷墨-Dortmund | 41",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "德国-德甲",
+   "color": "浅灰",
+   "material": "100% 聚酯纤维（dryCELL 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25142-dortmund-light-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B25142, 2025-26 Dortmund light grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25142-dortmund-light-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B25142, 2025-26 Dortmund light grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25142-dortmund-light-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B25142, 2025-26 Dortmund light grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B997",
+   "album_id": "186567168",
+   "title": "B997# 2425半拉多特黄黑喷墨（球员版）--Dortmund | 40",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "德国-德甲",
+   "color": "黄黑",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b997-dortmund-yellow-black-long-sleeve-training-suit-front.webp",
+     "alt": "B997, 2024-25 Dortmund yellow and black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b997-dortmund-yellow-black-long-sleeve-training-suit-back.webp",
+     "alt": "B997, 2024-25 Dortmund yellow and black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b997-dortmund-yellow-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B997, 2024-25 Dortmund yellow and black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B953",
+   "album_id": "179376808",
+   "title": "B953# 2425半拉多特黑色（球员版）--Dortmund | 25",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "德国-德甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（dryCELL 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b953-dortmund-black-long-sleeve-training-suit-front.webp",
+     "alt": "B953, 2024-25 Dortmund black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b953-dortmund-black-long-sleeve-training-suit-back.webp",
+     "alt": "B953, 2024-25 Dortmund black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b953-dortmund-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B953, 2024-25 Dortmund black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B952",
+   "album_id": "179376763",
+   "title": "B952# 2425半拉多特黄色（球员版）--Dortmund | 44",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "德国-德甲",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（dryCELL 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b952-dortmund-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B952, 2024-25 Dortmund yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b952-dortmund-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B952, 2024-25 Dortmund yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b952-dortmund-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B952, 2024-25 Dortmund yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B747",
+   "album_id": "146866713",
+   "title": "B747# 2324半拉多特灰色（肩部白黄） | 36",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "flat text-only: no clean flat-lay exists; only flats are DOM 36 (tile/marble + red text '2324多特灰色半拉 S.M.L.XL.XXL') and DOM 01 (grey carpet + SIZE text); took DOM 36 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "德国-德甲",
+   "color": "灰色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b747-dortmund-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B747, 2023-24 Dortmund grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b747-dortmund-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B747, 2023-24 Dortmund grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b747-dortmund-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B747, 2023-24 Dortmund grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B743",
+   "album_id": "145943307",
+   "title": "B743# 2324半拉多特灰色 | 23",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "flat text-only: no clean flat-lay exists; only flats are DOM 23 (tile/marble + red text '2324多特灰色半拉 S.M.L.XL.XXL') and DOM 22 (grey carpet + SIZE text); took DOM 23 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "德国-德甲",
+   "color": "灰色",
+   "material": "100% 聚酯纤维（dryCELL 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b743-dortmund-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B743, 2023-24 Dortmund grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b743-dortmund-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B743, 2023-24 Dortmund grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b743-dortmund-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B743, 2023-24 Dortmund grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B742",
+   "album_id": "145722321",
+   "title": "B742# 2324半拉多特黑色（肩部白黄） | 21",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "flat text-only: no clean flat-lay exists; only flats are DOM 21 (tile/marble + red text '2324多特黑色半拉 S.M.L.XL.XXL') and DOM 20 (grey carpet + SIZE text); took DOM 21 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "德国-德甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b742-dortmund-black-long-sleeve-training-suit-front.webp",
+     "alt": "B742, 2023-24 Dortmund black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b742-dortmund-black-long-sleeve-training-suit-back.webp",
+     "alt": "B742, 2023-24 Dortmund black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b742-dortmund-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B742, 2023-24 Dortmund black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B739",
+   "album_id": "145433282",
+   "title": "B739# 2324半拉多特黄色（肩部白黑） | 36",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "flat text-only: no clean flat-lay exists in this album; only flat-lays are DOM 01 (grey carpet, SIZE: S.M.L.XL.XXL text) and DOM 36 (marble floor, red text). Took DOM 36 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "德国-德甲",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b739-dortmund-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B739, 2023-24 Dortmund yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b739-dortmund-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B739, 2023-24 Dortmund yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b739-dortmund-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B739, 2023-24 Dortmund yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B730",
+   "album_id": "144545290",
+   "title": "B730# 2324半拉多特半拉黄色（前幅喷墨） | 20",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "flat text-only: no clean flat-lay exists in this album; only flat-lays are DOM 01 (grey carpet, SIZE: S.M.L.XL.XXL text) and DOM 20 (marble floor, red text). Took DOM 20 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "德国-德甲",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b730-dortmund-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B730, 2023-24 Dortmund yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b730-dortmund-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B730, 2023-24 Dortmund yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b730-dortmund-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B730, 2023-24 Dortmund yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B696",
+   "album_id": "142304435",
+   "title": "B696# 2324半拉多特黑色（喷墨） | 21",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "德国-德甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b696-dortmund-black-long-sleeve-training-suit-front.webp",
+     "alt": "B696, 2023-24 Dortmund black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b696-dortmund-black-long-sleeve-training-suit-back.webp",
+     "alt": "B696, 2023-24 Dortmund black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b696-dortmund-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B696, 2023-24 Dortmund black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B695",
+   "album_id": "142304367",
+   "title": "B695# 2324半拉多特黑色 | 22",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "flat: text-only (DOM 01 grey-carpet flat-lay carries white SIZE text 'SIZE : S.M.L.XL.XXL'; no clean flat-lay version in album)",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "德国-德甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（dryCELL 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b695-dortmund-black-long-sleeve-training-suit-front.webp",
+     "alt": "B695, 2023-24 Dortmund black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b695-dortmund-black-long-sleeve-training-suit-back.webp",
+     "alt": "B695, 2023-24 Dortmund black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b695-dortmund-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B695, 2023-24 Dortmund black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B694",
+   "album_id": "142304342",
+   "title": "B694# 2324半拉多特黄色 | 22",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "德国-德甲",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（dryCELL 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b694-dortmund-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B694, 2023-24 Dortmund yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b694-dortmund-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B694, 2023-24 Dortmund yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b694-dortmund-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B694, 2023-24 Dortmund yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B635",
+   "album_id": "127151664",
+   "title": "B635# 2223半拉多特白色 | 27",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "back: gradient-only (no white-background back set exists; white version DOM 21 is top-only; grey-gradient no-text back set DOM 19 taken as best available)",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "德国-德甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（dryCELL 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b635-dortmund-white-long-sleeve-training-suit-front.webp",
+     "alt": "B635, 2022-23 Dortmund white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b635-dortmund-white-long-sleeve-training-suit-back.webp",
+     "alt": "B635, 2022-23 Dortmund white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b635-dortmund-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B635, 2022-23 Dortmund white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B632",
+   "album_id": "126384004",
+   "title": "B632# 2223半拉多特深灰 | 31",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "德国-德甲",
+   "color": "深灰",
+   "material": "100% 聚酯纤维（dryCELL 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b632-dortmund-dark-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B632, 2022-23 Dortmund dark grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b632-dortmund-dark-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B632, 2022-23 Dortmund dark grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b632-dortmund-dark-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B632, 2022-23 Dortmund dark grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B627",
+   "album_id": "126110983",
+   "title": "B627# 2223半拉多特黄色 | 22",
+   "team": "多特",
+   "league": "德甲",
+   "category": 4,
+   "category_name": "德甲",
+   "category_slug": "de-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "德国-德甲",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（dryCELL 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b627-dortmund-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B627, 2022-23 Dortmund yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b627-dortmund-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B627, 2022-23 Dortmund yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b627-dortmund-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B627, 2022-23 Dortmund yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  }
+ ]
+}
