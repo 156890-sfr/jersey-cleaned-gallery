@@ -1,0 +1,1189 @@
+{
+ "folder": "训练服",
+ "category": 8,
+ "category_name": "其他俱乐部",
+ "category_slug": "qi-ta-ju-le-bu",
+ "products_total": 31,
+ "images_total": 93,
+ "views_per_product": 3,
+ "products": [
+  {
+   "b_code": "B26113",
+   "album_id": "257314798",
+   "title": "B26113# 2627半拉阿贾克斯宝兰--ajax | 27",
+   "team": "阿贾克斯",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "flat is clean tile-floor flat-lay (not marble)",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "荷兰-荷甲",
+   "color": "宝兰",
+   "material": "100% 聚酯纤维（FORMOTION 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26113-ajax-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B26113, 2026-27 Ajax royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26113-ajax-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B26113, 2026-27 Ajax royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26113-ajax-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B26113, 2026-27 Ajax royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26103",
+   "album_id": "253504040",
+   "title": "B26103# 2627半拉阿贾克斯浅兰--ajax | 26",
+   "team": "阿贾克斯",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "荷兰-荷甲",
+   "color": "浅兰",
+   "material": "100% 聚酯纤维（FORMOTION 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26103-ajax-light-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B26103, 2026-27 Ajax light blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26103-ajax-light-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B26103, 2026-27 Ajax light blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26103-ajax-light-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B26103, 2026-27 Ajax light blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2595",
+   "album_id": "208483915",
+   "title": "B2595# 2526半拉阿贾克斯米黄--ajax | 39",
+   "team": "阿贾克斯",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "Back: DOM 30 is the grey-gradient version (rejected); DOM 31 is the white-background one.",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "荷兰-荷甲",
+   "color": "米黄",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2595-ajax-pale-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B2595, 2025-26 Ajax pale yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2595-ajax-pale-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B2595, 2025-26 Ajax pale yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2595-ajax-pale-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B2595, 2025-26 Ajax pale yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2584",
+   "album_id": "207002807",
+   "title": "B2584# 2526半拉阿贾克斯黑色--ajax | 27",
+   "team": "阿贾克斯",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "荷兰-荷甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2584-ajax-black-long-sleeve-training-suit-front.webp",
+     "alt": "B2584, 2025-26 Ajax black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2584-ajax-black-long-sleeve-training-suit-back.webp",
+     "alt": "B2584, 2025-26 Ajax black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2584-ajax-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B2584, 2025-26 Ajax black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2569",
+   "album_id": "203848330",
+   "title": "B2569# 2526半拉阿贾克斯白色--ajax | 51",
+   "team": "阿贾克斯",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "荷兰-荷甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2569-ajax-white-long-sleeve-training-suit-front.webp",
+     "alt": "B2569, 2025-26 Ajax white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2569-ajax-white-long-sleeve-training-suit-back.webp",
+     "alt": "B2569, 2025-26 Ajax white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2569-ajax-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B2569, 2025-26 Ajax white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2540",
+   "album_id": "195948510",
+   "title": "B2540# 2526半拉阿贾克斯深枣红复古版-ajax | 23",
+   "team": "阿贾克斯",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "back is gradient-only: no white-background back set exists in this album (DOM 16 is a white top-only shot, not a set); front DOM 19 and flat DOM 22 are clean white/marble versions.",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "荷兰-荷甲",
+   "color": "深枣红",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2540-ajax-dark-maroon-long-sleeve-training-suit-front.webp",
+     "alt": "B2540, 2025-26 Ajax dark maroon long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2540-ajax-dark-maroon-long-sleeve-training-suit-back.webp",
+     "alt": "B2540, 2025-26 Ajax dark maroon long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2540-ajax-dark-maroon-long-sleeve-training-suit-flat.webp",
+     "alt": "B2540, 2025-26 Ajax dark maroon long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B878",
+   "album_id": "170656568",
+   "title": "B878# 2425半拉阿贾克斯绿色-ajax | 28",
+   "team": "阿贾克斯",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "荷兰-荷甲",
+   "color": "绿色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b878-ajax-green-long-sleeve-training-suit-front.webp",
+     "alt": "B878, 2024-25 Ajax green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b878-ajax-green-long-sleeve-training-suit-back.webp",
+     "alt": "B878, 2024-25 Ajax green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b878-ajax-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B878, 2024-25 Ajax green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B876",
+   "album_id": "170489775",
+   "title": "B876# 2425半拉阿贾克斯浅黄--ajax | 45",
+   "team": "阿贾克斯",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "荷兰-荷甲",
+   "color": "浅黄",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b876-ajax-light-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B876, 2024-25 Ajax light yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b876-ajax-light-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B876, 2024-25 Ajax light yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b876-ajax-light-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B876, 2024-25 Ajax light yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B668",
+   "album_id": "137964495",
+   "title": "B668# 2324半拉阿贾克斯浅绿 | 24",
+   "team": "阿贾克斯",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "荷兰-荷甲",
+   "color": "浅绿",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b668-ajax-light-green-long-sleeve-training-suit-front.webp",
+     "alt": "B668, 2023-24 Ajax light green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b668-ajax-light-green-long-sleeve-training-suit-back.webp",
+     "alt": "B668, 2023-24 Ajax light green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b668-ajax-light-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B668, 2023-24 Ajax light green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B663",
+   "album_id": "137652009",
+   "title": "B663# 2324半拉阿贾克斯宝蓝 | 44",
+   "team": "阿贾克斯",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "荷兰-荷甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b663-ajax-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B663, 2023-24 Ajax royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b663-ajax-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B663, 2023-24 Ajax royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b663-ajax-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B663, 2023-24 Ajax royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26027",
+   "album_id": "231236423",
+   "title": "B26027#  2627半拉迈阿密黑色-Miami | 30",
+   "team": "迈阿密",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "美国-美职联",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（FORMOTION 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26027-inter-miami-black-long-sleeve-training-suit-front.webp",
+     "alt": "B26027, 2026-27 Inter Miami black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26027-inter-miami-black-long-sleeve-training-suit-back.webp",
+     "alt": "B26027, 2026-27 Inter Miami black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26027-inter-miami-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B26027, 2026-27 Inter Miami black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26026",
+   "album_id": "230440520",
+   "title": "B26026#  2627半拉迈阿密粉色-Miami | 30",
+   "team": "迈阿密",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "美国-美职联",
+   "color": "粉色",
+   "material": "100% 聚酯纤维（FORMOTION 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26026-inter-miami-pink-long-sleeve-training-suit-front.webp",
+     "alt": "B26026, 2026-27 Inter Miami pink long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26026-inter-miami-pink-long-sleeve-training-suit-back.webp",
+     "alt": "B26026, 2026-27 Inter Miami pink long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26026-inter-miami-pink-long-sleeve-training-suit-flat.webp",
+     "alt": "B26026, 2026-27 Inter Miami pink long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2523",
+   "album_id": "192267390",
+   "title": "B2523# 2526半拉迈阿密粉色-Miami | 28",
+   "team": "迈阿密",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "美国-美职联",
+   "color": "粉色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2523-inter-miami-pink-long-sleeve-training-suit-front.webp",
+     "alt": "B2523, 2025-26 Inter Miami pink long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2523-inter-miami-pink-long-sleeve-training-suit-back.webp",
+     "alt": "B2523, 2025-26 Inter Miami pink long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2523-inter-miami-pink-long-sleeve-training-suit-flat.webp",
+     "alt": "B2523, 2025-26 Inter Miami pink long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2522",
+   "album_id": "192267280",
+   "title": "B2522#2526半拉迈阿密白色-Miami | 28",
+   "team": "迈阿密",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "美国-美职联",
+   "color": "白色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2522-inter-miami-white-long-sleeve-training-suit-front.webp",
+     "alt": "B2522, 2025-26 Inter Miami white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2522-inter-miami-white-long-sleeve-training-suit-back.webp",
+     "alt": "B2522, 2025-26 Inter Miami white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2522-inter-miami-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B2522, 2025-26 Inter Miami white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2521",
+   "album_id": "192267149",
+   "title": "B2521#2526半拉迈阿密黑色-Miami | 25",
+   "team": "迈阿密",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "美国-美职联",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2521-inter-miami-black-long-sleeve-training-suit-front.webp",
+     "alt": "B2521, 2025-26 Inter Miami black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2521-inter-miami-black-long-sleeve-training-suit-back.webp",
+     "alt": "B2521, 2025-26 Inter Miami black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2521-inter-miami-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B2521, 2025-26 Inter Miami black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B726",
+   "album_id": "144331862",
+   "title": "B726# 2324半拉迈阿密灰色 | 26",
+   "team": "迈阿密",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "美国-美职联",
+   "color": "灰色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b726-inter-miami-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B726, 2023-24 Inter Miami grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b726-inter-miami-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B726, 2023-24 Inter Miami grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b726-inter-miami-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B726, 2023-24 Inter Miami grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B714",
+   "album_id": "143429575",
+   "title": "B714# 2324半拉迈阿密粉色 | 38",
+   "team": "迈阿密",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "美国-美职联",
+   "color": "粉色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b714-inter-miami-pink-long-sleeve-training-suit-front.webp",
+     "alt": "B714, 2023-24 Inter Miami pink long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b714-inter-miami-pink-long-sleeve-training-suit-back.webp",
+     "alt": "B714, 2023-24 Inter Miami pink long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b714-inter-miami-pink-long-sleeve-training-suit-flat.webp",
+     "alt": "B714, 2023-24 Inter Miami pink long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25110",
+   "album_id": "212132432",
+   "title": "B25110# 2526半拉利雅得宝蓝-Riyadh | 42",
+   "team": "利雅得",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "All 3 views clean white-background versions, verified at full size; gradient/SIZE-text neighbours rejected.",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "沙特-沙特联",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25110-al-riyadh-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B25110, 2025-26 Al Riyadh royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25110-al-riyadh-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B25110, 2025-26 Al Riyadh royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25110-al-riyadh-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B25110, 2025-26 Al Riyadh royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B800",
+   "album_id": "158200675",
+   "title": "B800# 2324半拉利雅得白色喷墨-Riyadh | 21",
+   "team": "利雅得",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "flat text-only: no clean flat-lay exists in this album; only flat-lays are DOM 01 (grey carpet, SIZE: S.M.L.XL.XXL text) and DOM 21 (tile floor, red text). Took DOM 21 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "沙特-沙特联",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b800-al-riyadh-white-long-sleeve-training-suit-front.webp",
+     "alt": "B800, 2023-24 Al Riyadh white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b800-al-riyadh-white-long-sleeve-training-suit-back.webp",
+     "alt": "B800, 2023-24 Al Riyadh white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b800-al-riyadh-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B800, 2023-24 Al Riyadh white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B794",
+   "album_id": "157106089",
+   "title": "B794# 2324半拉利雅得宝蓝-Riyadh | 31",
+   "team": "利雅得",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "flat text-only: no clean flat-lay exists in this album; only flat-lays are DOM 01 (grey carpet, SIZE: S.M.L.XL.XXL text) and DOM 31 (marble floor, red text). Took DOM 31 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "沙特-沙特联",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b794-al-riyadh-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B794, 2023-24 Al Riyadh royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b794-al-riyadh-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B794, 2023-24 Al Riyadh royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b794-al-riyadh-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B794, 2023-24 Al Riyadh royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B791",
+   "album_id": "156161289",
+   "title": "B791# 2425半拉利雅得黑色-Riyadh | 19",
+   "team": "利雅得",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "flat text-only: both flat-lay versions carry SIZE/red text; carpet version (white SIZE text) taken as best available",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "沙特-沙特联",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b791-al-riyadh-black-long-sleeve-training-suit-front.webp",
+     "alt": "B791, 2024-25 Al Riyadh black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b791-al-riyadh-black-long-sleeve-training-suit-back.webp",
+     "alt": "B791, 2024-25 Al Riyadh black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b791-al-riyadh-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B791, 2024-25 Al Riyadh black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B717",
+   "album_id": "143514291",
+   "title": "B717# 2324半拉利雅得蓝黑 | 35",
+   "team": "利雅得",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "沙特-沙特联",
+   "color": "蓝黑",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b717-al-riyadh-blue-black-long-sleeve-training-suit-front.webp",
+     "alt": "B717, 2023-24 Al Riyadh blue and black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b717-al-riyadh-blue-black-long-sleeve-training-suit-back.webp",
+     "alt": "B717, 2023-24 Al Riyadh blue and black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b717-al-riyadh-blue-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B717, 2023-24 Al Riyadh blue and black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25100",
+   "album_id": "209838302",
+   "title": "B25100# 2526半拉新月彩兰 | 42",
+   "team": "新月",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "Back view carries garment sponsor print (Riyad Bank / SEVEN) on the back — garment print, not an overlay.",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "沙特-沙特联",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（dryCELL 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25100-al-hilal-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B25100, 2025-26 Al Hilal colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25100-al-hilal-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B25100, 2025-26 Al Hilal colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25100-al-hilal-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B25100, 2025-26 Al Hilal colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2599",
+   "album_id": "209838215",
+   "title": "B2599# 2526半拉新月红色 | 42",
+   "team": "新月",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "Back view carries garment sponsor print (Riyad Bank / SEVEN) on the back — garment print, not an overlay.",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "沙特-沙特联",
+   "color": "红色",
+   "material": "100% 聚酯纤维（dryCELL 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2599-al-hilal-red-long-sleeve-training-suit-front.webp",
+     "alt": "B2599, 2025-26 Al Hilal red long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2599-al-hilal-red-long-sleeve-training-suit-back.webp",
+     "alt": "B2599, 2025-26 Al Hilal red long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2599-al-hilal-red-long-sleeve-training-suit-flat.webp",
+     "alt": "B2599, 2025-26 Al Hilal red long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2598",
+   "album_id": "209838147",
+   "title": "B2598# 2526半拉新月黑色 | 41",
+   "team": "新月",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "Back view carries garment sponsor print (Riyad Bank / SEVEN) on the back — garment print, not an overlay.",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "沙特-沙特联",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（dryCELL 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2598-al-hilal-black-long-sleeve-training-suit-front.webp",
+     "alt": "B2598, 2025-26 Al Hilal black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2598-al-hilal-black-long-sleeve-training-suit-back.webp",
+     "alt": "B2598, 2025-26 Al Hilal black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2598-al-hilal-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B2598, 2025-26 Al Hilal black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B1000",
+   "album_id": "187077457",
+   "title": "B1000# 2425半拉波尔图宝兰-Porto | 38",
+   "team": "波尔图",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "葡萄牙-葡超",
+   "color": "宝兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b1000-porto-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B1000, 2024-25 Porto royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b1000-porto-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B1000, 2024-25 Porto royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b1000-porto-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B1000, 2024-25 Porto royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B722",
+   "album_id": "143592901",
+   "title": "B722# 2324半拉波尔图彩兰 | 33",
+   "team": "波尔图",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "葡萄牙-葡超",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b722-porto-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B722, 2023-24 Porto colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b722-porto-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B722, 2023-24 Porto colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b722-porto-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B722, 2023-24 Porto colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25124",
+   "album_id": "215475063",
+   "title": "B25124# 2526半拉阿赫利浅绿 | 2",
+   "team": "阿赫利",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "Album page lists only 2 photos (both flat-lays); front and back views restored from the flat-lay image (2026-12-31). Flat DOM 01 carries red text; selected clean flat DOM 02.",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "沙特-沙特联",
+   "color": "浅绿",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25124-al-ahli-light-green-long-sleeve-training-suit-front.webp",
+     "alt": "B25124, 2025-26 Al Ahli light green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25124-al-ahli-light-green-long-sleeve-training-suit-back.webp",
+     "alt": "B25124, 2025-26 Al Ahli light green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25124-al-ahli-light-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B25124, 2025-26 Al Ahli light green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25123",
+   "album_id": "215475026",
+   "title": "B25123# 2526半拉阿赫利黑色 | 2",
+   "team": "阿赫利",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "Album has only 2 photos, both flat-lay front on tile floor; DOM 01 carries red text, DOM 02 clean. No white-background front/back set shots exist; front and back views restored from the flat-lay image (2026-12-31).",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "沙特-沙特联",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25123-al-ahli-black-long-sleeve-training-suit-front.webp",
+     "alt": "B25123, 2025-26 Al Ahli black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25123-al-ahli-black-long-sleeve-training-suit-back.webp",
+     "alt": "B25123, 2025-26 Al Ahli black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25123-al-ahli-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B25123, 2025-26 Al Ahli black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25130",
+   "album_id": "216798359",
+   "title": "B25130# 2526半拉伊蒂哈德黑色 | 2",
+   "team": "伊蒂哈德",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "Album page lists only 2 photos (both flat-lays; confirmed across 6 fetches); front and back views restored from the flat-lay image (2026-12-31). Flat DOM 01 carries red text; selected clean flat DOM 02.",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "沙特-沙特联",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25130-al-ittihad-black-long-sleeve-training-suit-front.webp",
+     "alt": "B25130, 2025-26 Al Ittihad black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25130-al-ittihad-black-long-sleeve-training-suit-back.webp",
+     "alt": "B25130, 2025-26 Al Ittihad black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25130-al-ittihad-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B25130, 2025-26 Al Ittihad black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B1006",
+   "album_id": "190206638",
+   "title": "B1006# 2425半拉本菲卡灰色-Benfica | 29",
+   "team": "本菲卡",
+   "league": "其他俱乐部",
+   "category": 8,
+   "category_name": "其他俱乐部",
+   "category_slug": "qi-ta-ju-le-bu",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "葡萄牙-葡超",
+   "color": "灰色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b1006-benfica-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B1006, 2024-25 Benfica grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b1006-benfica-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B1006, 2024-25 Benfica grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b1006-benfica-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B1006, 2024-25 Benfica grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  }
+ ]
+}
