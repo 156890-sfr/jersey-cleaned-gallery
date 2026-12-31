@@ -1,0 +1,5483 @@
+{
+ "folder": "训练服",
+ "category": 2,
+ "category_name": "西甲",
+ "category_slug": "xi-jia",
+ "products_total": 144,
+ "images_total": 432,
+ "views_per_product": 3,
+ "products": [
+  {
+   "b_code": "B26087",
+   "album_id": "247540555",
+   "title": "B26087# 2627半拉皇马米色-Real Madri | 28",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "米色",
+   "material": "100% 聚酯纤维（FORMOTION 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26087-real-madrid-beige-long-sleeve-training-suit-front.webp",
+     "alt": "B26087, 2026-27 Real Madrid beige long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26087-real-madrid-beige-long-sleeve-training-suit-back.webp",
+     "alt": "B26087, 2026-27 Real Madrid beige long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26087-real-madrid-beige-long-sleeve-training-suit-flat.webp",
+     "alt": "B26087, 2026-27 Real Madrid beige long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26084",
+   "album_id": "246924593",
+   "title": "B26084# 2627半拉皇马粉色-Real Madri | 44",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "粉色",
+   "material": "100% 聚酯纤维（FORMOTION 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26084-real-madrid-pink-long-sleeve-training-suit-front.webp",
+     "alt": "B26084, 2026-27 Real Madrid pink long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26084-real-madrid-pink-long-sleeve-training-suit-back.webp",
+     "alt": "B26084, 2026-27 Real Madrid pink long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26084-real-madrid-pink-long-sleeve-training-suit-flat.webp",
+     "alt": "B26084, 2026-27 Real Madrid pink long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26047",
+   "album_id": "239302190",
+   "title": "B26047# 2627半拉皇马白色（玫红配色）-Real Madri | 29",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "Album page first failed with HTTP 522 (6 attempts over two rounds); succeeded on retry; all 29 photos downloaded and PIL-verified.",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（FORMOTION 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26047-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B26047, 2026-27 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26047-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B26047, 2026-27 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26047-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B26047, 2026-27 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26045",
+   "album_id": "238212202",
+   "title": "B26045# 2627半拉皇马深墨绿-Real Madri | 45",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat is clean marble flat-lay",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "深墨绿",
+   "material": "100% 聚酯纤维（FORMOTION 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26045-real-madrid-dark-green-long-sleeve-training-suit-front.webp",
+     "alt": "B26045, 2026-27 Real Madrid dark green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26045-real-madrid-dark-green-long-sleeve-training-suit-back.webp",
+     "alt": "B26045, 2026-27 Real Madrid dark green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26045-real-madrid-dark-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B26045, 2026-27 Real Madrid dark green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26044",
+   "album_id": "238212282",
+   "title": "B26044# 2627半拉皇马深绿喷墨-Real Madri | 24",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat is clean marble flat-lay",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "深绿",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26044-real-madrid-dark-green-long-sleeve-training-suit-front.webp",
+     "alt": "B26044, 2026-27 Real Madrid dark green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26044-real-madrid-dark-green-long-sleeve-training-suit-back.webp",
+     "alt": "B26044, 2026-27 Real Madrid dark green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26044-real-madrid-dark-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B26044, 2026-27 Real Madrid dark green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26039",
+   "album_id": "236015352",
+   "title": "B26039# 2627半拉皇马白色（黄色织带）-Real Madri | 22",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat is clean tile-floor flat-lay",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26039-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B26039, 2026-27 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26039-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B26039, 2026-27 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26039-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B26039, 2026-27 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26028",
+   "album_id": "232330815",
+   "title": "B26028# 2627半拉皇马深宝兰-Real Madri | 22",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "深宝兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26028-real-madrid-dark-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B26028, 2026-27 Real Madrid dark royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26028-real-madrid-dark-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B26028, 2026-27 Real Madrid dark royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26028-real-madrid-dark-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B26028, 2026-27 Real Madrid dark royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26025",
+   "album_id": "230440149",
+   "title": "B26025# 2627半拉皇马宝兰（袖子白色）-Real Madri | 30",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "宝兰",
+   "material": "100% 聚酯纤维（FORMOTION 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26025-real-madrid-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B26025, 2026-27 Real Madrid royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26025-real-madrid-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B26025, 2026-27 Real Madrid royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26025-real-madrid-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B26025, 2026-27 Real Madrid royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26013",
+   "album_id": 225119213,
+   "title": "B26013# 2627半拉皇马黑色-Real Madri | 45",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "All 3 views clean white-background, full-size verified. Back: DOM 36 is the grey-gradient version, DOM 37 is the white-background one (confirmed at full size).",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（FORMOTION 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26013-real-madrid-black-long-sleeve-training-suit-front.webp",
+     "alt": "B26013, 2026-27 Real Madrid black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26013-real-madrid-black-long-sleeve-training-suit-back.webp",
+     "alt": "B26013, 2026-27 Real Madrid black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26013-real-madrid-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B26013, 2026-27 Real Madrid black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26012",
+   "album_id": 225119201,
+   "title": "B26012# 2627半拉皇马白色-Real Madri | 29",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "All 3 views clean white-background, full-size verified.",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（FORMOTION 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26012-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B26012, 2026-27 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26012-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B26012, 2026-27 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26012-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B26012, 2026-27 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25152",
+   "album_id": "223756014",
+   "title": "B25152# 2526半拉皇马白色（肩部喷墨）-Real Madri | 29",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25152-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B25152, 2025-26 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25152-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B25152, 2025-26 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25152-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B25152, 2025-26 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25151",
+   "album_id": "223755963",
+   "title": "B25151# 2526半拉皇马灰紫-Real Madri | 44",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "灰紫",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25151-real-madrid-grey-purple-long-sleeve-training-suit-front.webp",
+     "alt": "B25151, 2025-26 Real Madrid grey purple long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25151-real-madrid-grey-purple-long-sleeve-training-suit-back.webp",
+     "alt": "B25151, 2025-26 Real Madrid grey purple long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25151-real-madrid-grey-purple-long-sleeve-training-suit-flat.webp",
+     "alt": "B25151, 2025-26 Real Madrid grey purple long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25147",
+   "album_id": "221250085",
+   "title": "B25147# 2526半拉皇马宝兰(白色三边）Real Madri | 42",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "Photo 07 was truncated at exactly 1048576 bytes on first download; re-downloaded clean (1128100 bytes, 1700x1133).",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "宝兰",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25147-real-madrid-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B25147, 2025-26 Real Madrid royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25147-real-madrid-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B25147, 2025-26 Real Madrid royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25147-real-madrid-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B25147, 2025-26 Real Madrid royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25114",
+   "album_id": "213476167",
+   "title": "B25114# 2526半拉皇马灰配白-Real Madri | 27",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "灰配白",
+   "material": "100% 聚酯纤维（光面速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25114-real-madrid-grey-white-long-sleeve-training-suit-front.webp",
+     "alt": "B25114, 2025-26 Real Madrid grey and white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25114-real-madrid-grey-white-long-sleeve-training-suit-back.webp",
+     "alt": "B25114, 2025-26 Real Madrid grey and white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25114-real-madrid-grey-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B25114, 2025-26 Real Madrid grey and white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2582",
+   "album_id": "206082651",
+   "title": "B2582# 2526半拉皇马灰绿-Real Madrid | 42",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "front DOM 39 is top-only (rejected); front DOM 37 carries red SIZE text",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "灰绿",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2582-real-madrid-grey-green-long-sleeve-training-suit-front.webp",
+     "alt": "B2582, 2025-26 Real Madrid grey green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2582-real-madrid-grey-green-long-sleeve-training-suit-back.webp",
+     "alt": "B2582, 2025-26 Real Madrid grey green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2582-real-madrid-grey-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B2582, 2025-26 Real Madrid grey green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2571",
+   "album_id": "205336733",
+   "title": "B2571# 2526半拉皇马迷彩喷墨-Real Madrid | 38",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "迷彩",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2571-real-madrid-camouflage-long-sleeve-training-suit-front.webp",
+     "alt": "B2571, 2025-26 Real Madrid camouflage long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2571-real-madrid-camouflage-long-sleeve-training-suit-back.webp",
+     "alt": "B2571, 2025-26 Real Madrid camouflage long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2571-real-madrid-camouflage-long-sleeve-training-suit-flat.webp",
+     "alt": "B2571, 2025-26 Real Madrid camouflage long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2570",
+   "album_id": "205336352",
+   "title": "B2570# 2526半拉皇马湖兰（白色三边）-Real Madrid | 27",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "湖兰",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2570-real-madrid-lake-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B2570, 2025-26 Real Madrid lake blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2570-real-madrid-lake-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B2570, 2025-26 Real Madrid lake blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2570-real-madrid-lake-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B2570, 2025-26 Real Madrid lake blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2568",
+   "album_id": "203623212",
+   "title": "B2568# 2526半拉皇马白色（湖兰三边）-Real Madrid | 44",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "DOM 42 is a second white-background back set (duplicate of DOM 35); DOM 35 used.",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2568-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B2568, 2025-26 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2568-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B2568, 2025-26 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2568-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B2568, 2025-26 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2563",
+   "album_id": "202781014",
+   "title": "B2563# 2526半拉皇马深灰（黄色袖子）-Real Madri | 26",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "深灰",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2563-real-madrid-dark-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B2563, 2025-26 Real Madrid dark grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2563-real-madrid-dark-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B2563, 2025-26 Real Madrid dark grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2563-real-madrid-dark-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B2563, 2025-26 Real Madrid dark grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2562",
+   "album_id": "202111978",
+   "title": "B2562# 2526半拉皇马深灰（浅粉三边）-Real Madri | 26",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "深灰",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2562-real-madrid-dark-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B2562, 2025-26 Real Madrid dark grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2562-real-madrid-dark-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B2562, 2025-26 Real Madrid dark grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2562-real-madrid-dark-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B2562, 2025-26 Real Madrid dark grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2559",
+   "album_id": "201998961",
+   "title": "B2559# 2526半拉皇马黄色-Real Madri | 25",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2559-real-madrid-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B2559, 2025-26 Real Madrid yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2559-real-madrid-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B2559, 2025-26 Real Madrid yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2559-real-madrid-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B2559, 2025-26 Real Madrid yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2555",
+   "album_id": "200679982",
+   "title": "B2555# 2526半拉皇马白灰色-Real Madri | 43",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "白灰色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2555-real-madrid-white-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B2555, 2025-26 Real Madrid white and grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2555-real-madrid-white-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B2555, 2025-26 Real Madrid white and grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2555-real-madrid-white-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B2555, 2025-26 Real Madrid white and grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2545",
+   "album_id": "198047992",
+   "title": "B2545# 2526半拉皇马草绿复古版-Real Madri | 24",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat is clean tile-floor flat-lay",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "草绿",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2545-real-madrid-grass-green-long-sleeve-training-suit-front.webp",
+     "alt": "B2545, 2025-26 Real Madrid grass green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2545-real-madrid-grass-green-long-sleeve-training-suit-back.webp",
+     "alt": "B2545, 2025-26 Real Madrid grass green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2545-real-madrid-grass-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B2545, 2025-26 Real Madrid grass green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2544",
+   "album_id": "197568233",
+   "title": "B2544# 2526半拉皇马白色复古版（上青色配色）-Real Madri | 24",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat is clean tile-floor flat-lay",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2544-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B2544, 2025-26 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2544-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B2544, 2025-26 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2544-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B2544, 2025-26 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2543",
+   "album_id": "197537349",
+   "title": "B2543# 2526半拉皇马上青复古版（白色配色）-Real Madri | 40",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat is clean tile-floor flat-lay",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "上青",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2543-real-madrid-teal-long-sleeve-training-suit-front.webp",
+     "alt": "B2543, 2025-26 Real Madrid teal long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2543-real-madrid-teal-long-sleeve-training-suit-back.webp",
+     "alt": "B2543, 2025-26 Real Madrid teal long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2543-real-madrid-teal-long-sleeve-training-suit-flat.webp",
+     "alt": "B2543, 2025-26 Real Madrid teal long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2542",
+   "album_id": "196980943",
+   "title": "B2542# 2526半拉皇马浅绿版-Real Madri | 27",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat is clean tile-floor flat-lay",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "浅绿",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2542-real-madrid-light-green-long-sleeve-training-suit-front.webp",
+     "alt": "B2542, 2025-26 Real Madrid light green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2542-real-madrid-light-green-long-sleeve-training-suit-back.webp",
+     "alt": "B2542, 2025-26 Real Madrid light green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2542-real-madrid-light-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B2542, 2025-26 Real Madrid light green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2536",
+   "album_id": "194623124",
+   "title": "B2536# 2526半拉皇马杏色复古版-Real Madri | 23",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "杏色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2536-real-madrid-apricot-long-sleeve-training-suit-front.webp",
+     "alt": "B2536, 2025-26 Real Madrid apricot long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2536-real-madrid-apricot-long-sleeve-training-suit-back.webp",
+     "alt": "B2536, 2025-26 Real Madrid apricot long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2536-real-madrid-apricot-long-sleeve-training-suit-flat.webp",
+     "alt": "B2536, 2025-26 Real Madrid apricot long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2528",
+   "album_id": "193261639",
+   "title": "B2528# 2526半拉皇马上青色-Real Madri | 27",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "上青色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2528-real-madrid-teal-long-sleeve-training-suit-front.webp",
+     "alt": "B2528, 2025-26 Real Madrid teal long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2528-real-madrid-teal-long-sleeve-training-suit-back.webp",
+     "alt": "B2528, 2025-26 Real Madrid teal long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2528-real-madrid-teal-long-sleeve-training-suit-flat.webp",
+     "alt": "B2528, 2025-26 Real Madrid teal long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2524",
+   "album_id": "192380430",
+   "title": "B2524# 2526半拉皇马兰绿条纹喷墨-Real Madri | 25",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "兰绿条纹",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2524-real-madrid-blue-green-striped-long-sleeve-training-suit-front.webp",
+     "alt": "B2524, 2025-26 Real Madrid blue and green striped long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2524-real-madrid-blue-green-striped-long-sleeve-training-suit-back.webp",
+     "alt": "B2524, 2025-26 Real Madrid blue and green striped long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2524-real-madrid-blue-green-striped-long-sleeve-training-suit-flat.webp",
+     "alt": "B2524, 2025-26 Real Madrid blue and green striped long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2515",
+   "album_id": "191737985",
+   "title": "B2515# 2526半拉皇马紫色复古版-Real Madri | 24",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "紫色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2515-real-madrid-purple-long-sleeve-training-suit-front.webp",
+     "alt": "B2515, 2025-26 Real Madrid purple long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2515-real-madrid-purple-long-sleeve-training-suit-back.webp",
+     "alt": "B2515, 2025-26 Real Madrid purple long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2515-real-madrid-purple-long-sleeve-training-suit-flat.webp",
+     "alt": "B2515, 2025-26 Real Madrid purple long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2514",
+   "album_id": "191737783",
+   "title": "B2514# 2526半拉皇马浅兰复古版-Real Madri | 24",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "浅兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2514-real-madrid-light-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B2514, 2025-26 Real Madrid light blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2514-real-madrid-light-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B2514, 2025-26 Real Madrid light blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2514-real-madrid-light-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B2514, 2025-26 Real Madrid light blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2513",
+   "album_id": "191626843",
+   "title": "B2513# 2526半拉皇马白色复古版-Real Madri | 25",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "DOM 15 (gradient front suit + SIZE text, not selected) came via big.jpg fallback 1080x720",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2513-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B2513, 2025-26 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2513-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B2513, 2025-26 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2513-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B2513, 2025-26 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2505",
+   "album_id": "190206681",
+   "title": "B2505# 2526半拉皇马白色-Real Madri | 28",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2505-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B2505, 2025-26 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2505-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B2505, 2025-26 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2505-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B2505, 2025-26 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2501",
+   "album_id": "189340553",
+   "title": "B2501# 2526半拉皇马黑色-Real Madri | 28",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2501-real-madrid-black-long-sleeve-training-suit-front.webp",
+     "alt": "B2501, 2025-26 Real Madrid black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2501-real-madrid-black-long-sleeve-training-suit-back.webp",
+     "alt": "B2501, 2025-26 Real Madrid black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2501-real-madrid-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B2501, 2025-26 Real Madrid black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B994",
+   "album_id": "185531655",
+   "title": "B994# 2425半拉皇马兰白黄喷墨-Real Madrid | 20",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "兰白黄",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b994-real-madrid-blue-white-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B994, 2024-25 Real Madrid blue, white and yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b994-real-madrid-blue-white-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B994, 2024-25 Real Madrid blue, white and yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b994-real-madrid-blue-white-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B994, 2024-25 Real Madrid blue, white and yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B991",
+   "album_id": "184477465",
+   "title": "B991# 2425半拉皇马宝兰（衣领浅兰）-Real Madrid | 29",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "宝兰",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b991-real-madrid-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B991, 2024-25 Real Madrid royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b991-real-madrid-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B991, 2024-25 Real Madrid royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b991-real-madrid-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B991, 2024-25 Real Madrid royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B982",
+   "album_id": "183534814",
+   "title": "B982# 2425半拉皇马黑色（紫色领子）-Real Madrid | 28",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: no clean flat-lay exists; DOM 28 is the tile-floor flat-lay but carries large red text '2425 半拉皇马黑色 S.M.L.XL.2XL'; rejected DOM 01 (grey carpet + white SIZE text). Front DOM 25 / back DOM 21 are white-background, no-text versions (slight bottom reflection on back is inherent to that version).",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b982-real-madrid-black-long-sleeve-training-suit-front.webp",
+     "alt": "B982, 2024-25 Real Madrid black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b982-real-madrid-black-long-sleeve-training-suit-back.webp",
+     "alt": "B982, 2024-25 Real Madrid black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b982-real-madrid-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B982, 2024-25 Real Madrid black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B979",
+   "album_id": "182650276",
+   "title": "B979# 2425半拉皇马橘黄-Real Madrid | 45",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "橘黄",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b979-real-madrid-orange-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B979, 2024-25 Real Madrid orange and yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b979-real-madrid-orange-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B979, 2024-25 Real Madrid orange and yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b979-real-madrid-orange-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B979, 2024-25 Real Madrid orange and yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B971",
+   "album_id": "180482653",
+   "title": "B971# 2425半拉皇马灰色（复古版）-Real Madrid | 36",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "灰色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b971-real-madrid-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B971, 2024-25 Real Madrid grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b971-real-madrid-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B971, 2024-25 Real Madrid grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b971-real-madrid-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B971, 2024-25 Real Madrid grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B946",
+   "album_id": "178499400",
+   "title": "B946# 2425半拉皇马粉色-Real Madrid | 28",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "粉色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b946-real-madrid-pink-long-sleeve-training-suit-front.webp",
+     "alt": "B946, 2024-25 Real Madrid pink long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b946-real-madrid-pink-long-sleeve-training-suit-back.webp",
+     "alt": "B946, 2024-25 Real Madrid pink long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b946-real-madrid-pink-long-sleeve-training-suit-flat.webp",
+     "alt": "B946, 2024-25 Real Madrid pink long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B940",
+   "album_id": "177512076",
+   "title": "B940# 2425半拉皇马荧光粉-Real Madrid | 45",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "荧光粉",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b940-real-madrid-fluorescent-pink-long-sleeve-training-suit-front.webp",
+     "alt": "B940, 2024-25 Real Madrid fluorescent pink long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b940-real-madrid-fluorescent-pink-long-sleeve-training-suit-back.webp",
+     "alt": "B940, 2024-25 Real Madrid fluorescent pink long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b940-real-madrid-fluorescent-pink-long-sleeve-training-suit-flat.webp",
+     "alt": "B940, 2024-25 Real Madrid fluorescent pink long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B937",
+   "album_id": "177147124",
+   "title": "B937# 2425半拉皇马黑色喷墨（肩部白色三边）-Real Madrid | 22",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b937-real-madrid-black-long-sleeve-training-suit-front.webp",
+     "alt": "B937, 2024-25 Real Madrid black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b937-real-madrid-black-long-sleeve-training-suit-back.webp",
+     "alt": "B937, 2024-25 Real Madrid black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b937-real-madrid-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B937, 2024-25 Real Madrid black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B936",
+   "album_id": "177146981",
+   "title": "B936# 2425半拉皇马灰色-Real Madrid | 30",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "灰色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b936-real-madrid-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B936, 2024-25 Real Madrid grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b936-real-madrid-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B936, 2024-25 Real Madrid grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b936-real-madrid-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B936, 2024-25 Real Madrid grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B918",
+   "album_id": "174930055",
+   "title": "B918# 2425半拉皇马粉色（喷墨龙）-Real Madrid | 27",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "粉色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b918-real-madrid-pink-long-sleeve-training-suit-front.webp",
+     "alt": "B918, 2024-25 Real Madrid pink long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b918-real-madrid-pink-long-sleeve-training-suit-back.webp",
+     "alt": "B918, 2024-25 Real Madrid pink long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b918-real-madrid-pink-long-sleeve-training-suit-flat.webp",
+     "alt": "B918, 2024-25 Real Madrid pink long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B915",
+   "album_id": "174390295",
+   "title": "B915# 2425半拉皇马紫色（喷墨龙）-Real Madrid | 27",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "紫色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b915-real-madrid-purple-long-sleeve-training-suit-front.webp",
+     "alt": "B915, 2024-25 Real Madrid purple long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b915-real-madrid-purple-long-sleeve-training-suit-back.webp",
+     "alt": "B915, 2024-25 Real Madrid purple long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b915-real-madrid-purple-long-sleeve-training-suit-flat.webp",
+     "alt": "B915, 2024-25 Real Madrid purple long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B912",
+   "album_id": "174195272",
+   "title": "B912# 2425半拉皇马浅兰（喷墨龙）-Real Madrid | 24",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "Back gradient-only: no white-background back top+pants version exists in this album; DOM 22 is the grey-gradient version (no text). Rejected DOM 17 (back top-only, gradient) and DOM 01 (front gradient + SIZE text) / DOM 02 (grey carpet flat + SIZE text).",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "浅兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b912-real-madrid-light-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B912, 2024-25 Real Madrid light blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b912-real-madrid-light-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B912, 2024-25 Real Madrid light blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b912-real-madrid-light-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B912, 2024-25 Real Madrid light blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B909",
+   "album_id": "173912156",
+   "title": "B909# 2425半拉皇马浅粉-Real Madrid | 29",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "浅粉",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b909-real-madrid-light-pink-long-sleeve-training-suit-front.webp",
+     "alt": "B909, 2024-25 Real Madrid light pink long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b909-real-madrid-light-pink-long-sleeve-training-suit-back.webp",
+     "alt": "B909, 2024-25 Real Madrid light pink long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b909-real-madrid-light-pink-long-sleeve-training-suit-flat.webp",
+     "alt": "B909, 2024-25 Real Madrid light pink long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B908",
+   "album_id": "173912102",
+   "title": "B908# 2425半拉皇马黑色（喷墨龙）-Real Madrid | 26",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b908-real-madrid-black-long-sleeve-training-suit-front.webp",
+     "alt": "B908, 2024-25 Real Madrid black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b908-real-madrid-black-long-sleeve-training-suit-back.webp",
+     "alt": "B908, 2024-25 Real Madrid black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b908-real-madrid-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B908, 2024-25 Real Madrid black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B903",
+   "album_id": "173405004",
+   "title": "B903# 2425半拉皇马白色（喷墨龙）-Real Madrid | 26",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b903-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B903, 2024-25 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b903-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B903, 2024-25 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b903-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B903, 2024-25 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B898",
+   "album_id": "172314976",
+   "title": "B898# 2425半拉皇马浅绿-Real Madrid | 45",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "浅绿",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b898-real-madrid-light-green-long-sleeve-training-suit-front.webp",
+     "alt": "B898, 2024-25 Real Madrid light green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b898-real-madrid-light-green-long-sleeve-training-suit-back.webp",
+     "alt": "B898, 2024-25 Real Madrid light green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b898-real-madrid-light-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B898, 2024-25 Real Madrid light green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B895",
+   "album_id": "172067655",
+   "title": "B895# 2425半拉皇马宝蓝（浅兰配色）-Real Madrid | 28",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "back: gradient-only (no white-bg back set; 01/02 both grey-gradient)",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b895-real-madrid-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B895, 2024-25 Real Madrid royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b895-real-madrid-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B895, 2024-25 Real Madrid royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b895-real-madrid-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B895, 2024-25 Real Madrid royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B890",
+   "album_id": "171644232",
+   "title": "B890# 2425半拉皇马宝蓝喷墨(中国龙)-Real Madrid | 44",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "back: gradient-only (no white-bg back set; 35/36 both grey-gradient)",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b890-real-madrid-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B890, 2024-25 Real Madrid royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b890-real-madrid-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B890, 2024-25 Real Madrid royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b890-real-madrid-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B890, 2024-25 Real Madrid royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B888",
+   "album_id": "171412552",
+   "title": "B888# 2425半拉皇马白色喷墨-Real Madrid | 42",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "back: gradient-only (no white-bg back set; 33/34 both grey-gradient)",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b888-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B888, 2024-25 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b888-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B888, 2024-25 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b888-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B888, 2024-25 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B875",
+   "album_id": "170068676",
+   "title": "B875# 2425半拉皇马宝蓝（黄色衣领）-Real Madrid | 28",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b875-real-madrid-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B875, 2024-25 Real Madrid royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b875-real-madrid-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B875, 2024-25 Real Madrid royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b875-real-madrid-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B875, 2024-25 Real Madrid royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B859",
+   "album_id": "169291301",
+   "title": "B859# 2425半拉皇马白色-Real Madrid | 29",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b859-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B859, 2024-25 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b859-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B859, 2024-25 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b859-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B859, 2024-25 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B837",
+   "album_id": "166830271",
+   "title": "B837# 2425半拉皇马黑色-Real Madrid | 46",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b837-real-madrid-black-long-sleeve-training-suit-front.webp",
+     "alt": "B837, 2024-25 Real Madrid black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b837-real-madrid-black-long-sleeve-training-suit-back.webp",
+     "alt": "B837, 2024-25 Real Madrid black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b837-real-madrid-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B837, 2024-25 Real Madrid black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B824",
+   "album_id": "164311004",
+   "title": "B824# 2425半拉皇马白色（黄色袖子）-Real Madrid | 44",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat: text-only (DOM 43 carries red text overlay '2425半拉皇马白色 S.M.L.XL.XXL'); no clean flat-lay version in album (DOM 01 grey carpet + SIZE text, DOM 44 same flat with red text)",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b824-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B824, 2024-25 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b824-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B824, 2024-25 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b824-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B824, 2024-25 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B803",
+   "album_id": "160371185",
+   "title": "B803# 2324半拉皇马黑灰喷墨-Real Madrid | 24",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: no clean flat-lay exists in this album; only flat-lays are DOM 01 (grey carpet, SIZE: S.M.L.XL.XXL text) and DOM 24 (tile floor, red text). Took DOM 24 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "黑灰",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b803-real-madrid-black-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B803, 2023-24 Real Madrid black and grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b803-real-madrid-black-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B803, 2023-24 Real Madrid black and grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b803-real-madrid-black-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B803, 2023-24 Real Madrid black and grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B788",
+   "album_id": "153875034",
+   "title": "B788# 2324半拉皇马紫色-Real Madrid | 23",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: both flat-lay versions carry SIZE/red text; carpet version (white SIZE text) taken as best available",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "紫色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b788-real-madrid-purple-long-sleeve-training-suit-front.webp",
+     "alt": "B788, 2023-24 Real Madrid purple long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b788-real-madrid-purple-long-sleeve-training-suit-back.webp",
+     "alt": "B788, 2023-24 Real Madrid purple long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b788-real-madrid-purple-long-sleeve-training-suit-flat.webp",
+     "alt": "B788, 2023-24 Real Madrid purple long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B786",
+   "album_id": "153705357",
+   "title": "B786# 2324半拉皇马黄色-Real Madrid | 39",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: both flat-lay versions carry SIZE/red text; carpet version (white SIZE text) taken as best available",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b786-real-madrid-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B786, 2023-24 Real Madrid yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b786-real-madrid-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B786, 2023-24 Real Madrid yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b786-real-madrid-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B786, 2023-24 Real Madrid yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B776",
+   "album_id": "153004891",
+   "title": "B776# 2324半拉皇马黑色（白色三边）-Real Madrid | 24",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: both flat-lay versions carry SIZE/red text; carpet version (white SIZE text) taken as best available",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b776-real-madrid-black-long-sleeve-training-suit-front.webp",
+     "alt": "B776, 2023-24 Real Madrid black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b776-real-madrid-black-long-sleeve-training-suit-back.webp",
+     "alt": "B776, 2023-24 Real Madrid black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b776-real-madrid-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B776, 2023-24 Real Madrid black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B771",
+   "album_id": "152827828",
+   "title": "B771# 2324半拉皇马杏色喷墨-Real Madrid | 23",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: both flat-lay versions carry SIZE/red text; carpet version (white SIZE text) taken as best available",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "杏色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b771-real-madrid-apricot-long-sleeve-training-suit-front.webp",
+     "alt": "B771, 2023-24 Real Madrid apricot long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b771-real-madrid-apricot-long-sleeve-training-suit-back.webp",
+     "alt": "B771, 2023-24 Real Madrid apricot long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b771-real-madrid-apricot-long-sleeve-training-suit-flat.webp",
+     "alt": "B771, 2023-24 Real Madrid apricot long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B770",
+   "album_id": "152399857",
+   "title": "B770# 2324半拉皇马粉色喷墨-Real Madrid | 24",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: no clean flat-lay exists; only flats are DOM 24 (marble + red text '2324皇马粉色半拉-喷墨 S.M.L.XL.XXL') and DOM 01 (grey carpet + SIZE text); took DOM 24 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "粉色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b770-real-madrid-pink-long-sleeve-training-suit-front.webp",
+     "alt": "B770, 2023-24 Real Madrid pink long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b770-real-madrid-pink-long-sleeve-training-suit-back.webp",
+     "alt": "B770, 2023-24 Real Madrid pink long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b770-real-madrid-pink-long-sleeve-training-suit-flat.webp",
+     "alt": "B770, 2023-24 Real Madrid pink long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B768",
+   "album_id": "151741234",
+   "title": "B768# 2324半拉皇马白色（喷墨中国龙）-Real Madrid | 23",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: no clean flat-lay exists; only flats are DOM 23 (marble + red text) and DOM 01 (grey carpet + SIZE text); took DOM 23 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b768-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B768, 2023-24 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b768-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B768, 2023-24 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b768-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B768, 2023-24 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B767",
+   "album_id": "151482083",
+   "title": "B767# 2324圆领长袖皇马宝蓝 | 21",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: no clean flat-lay exists; only flats are DOM 21 (tile floor + red text) and DOM 01 (grey carpet + SIZE text); took DOM 21 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b767-real-madrid-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B767, 2023-24 Real Madrid royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b767-real-madrid-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B767, 2023-24 Real Madrid royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b767-real-madrid-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B767, 2023-24 Real Madrid royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B766",
+   "album_id": "151134066",
+   "title": "B766# 2324半拉皇马深灰 | 40",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: no clean flat-lay exists; only flats are DOM 40 (marble + red text) and DOM 01 (grey carpet + SIZE text); took DOM 40 as best available. DOM 28-31 are pants-only shots, not selected.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "深灰",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b766-real-madrid-dark-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B766, 2023-24 Real Madrid dark grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b766-real-madrid-dark-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B766, 2023-24 Real Madrid dark grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b766-real-madrid-dark-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B766, 2023-24 Real Madrid dark grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B761",
+   "album_id": "150360743",
+   "title": "B761# 2324圆领长袖皇马白色 | 21",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: no clean flat-lay exists; only flats are DOM 21 (tile floor + red text) and DOM 01 (grey carpet + SIZE text); took DOM 21 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b761-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B761, 2023-24 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b761-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B761, 2023-24 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b761-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B761, 2023-24 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B758",
+   "album_id": "150269619",
+   "title": "B758# 2324半拉皇马黑色（喷墨） | 21",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat: text-only (DOM 21 marble flat-lay carries red text overlay '2324皇马黑色半拉喷墨 S.M.L.XL.XXL.'); no clean flat-lay version in album (DOM 01 grey carpet + SIZE text)",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b758-real-madrid-black-long-sleeve-training-suit-front.webp",
+     "alt": "B758, 2023-24 Real Madrid black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b758-real-madrid-black-long-sleeve-training-suit-back.webp",
+     "alt": "B758, 2023-24 Real Madrid black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b758-real-madrid-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B758, 2023-24 Real Madrid black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B723",
+   "album_id": "143837113",
+   "title": "B723# 2324半拉皇马白色（喷墨） | 37",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b723-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B723, 2023-24 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b723-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B723, 2023-24 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b723-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B723, 2023-24 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B692",
+   "album_id": "142304215",
+   "title": "B692# 2324半拉皇马宝蓝 | 38",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b692-real-madrid-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B692, 2023-24 Real Madrid royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b692-real-madrid-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B692, 2023-24 Real Madrid royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b692-real-madrid-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B692, 2023-24 Real Madrid royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B684",
+   "album_id": "141077106",
+   "title": "B684# 2324半拉皇马白色 | 40",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b684-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B684, 2023-24 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b684-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B684, 2023-24 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b684-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B684, 2023-24 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B683",
+   "album_id": "141077037",
+   "title": "B683# 2324半拉皇马宝蓝 | 24",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b683-real-madrid-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B683, 2023-24 Real Madrid royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b683-real-madrid-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B683, 2023-24 Real Madrid royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b683-real-madrid-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B683, 2023-24 Real Madrid royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B675",
+   "album_id": "140055465",
+   "title": "B675# 2324半拉皇马黑色 | 24",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b675-real-madrid-black-long-sleeve-training-suit-front.webp",
+     "alt": "B675, 2023-24 Real Madrid black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b675-real-madrid-black-long-sleeve-training-suit-back.webp",
+     "alt": "B675, 2023-24 Real Madrid black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b675-real-madrid-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B675, 2023-24 Real Madrid black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B669",
+   "album_id": "137964571",
+   "title": "B669# 2324半拉皇马白色 | 24",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b669-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B669, 2023-24 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b669-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B669, 2023-24 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b669-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B669, 2023-24 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B613",
+   "album_id": "123915516",
+   "title": "B613# 2223半拉皇马紫色 | 43",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "西班牙-西甲",
+   "color": "紫色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b613-real-madrid-purple-long-sleeve-training-suit-front.webp",
+     "alt": "B613, 2022-23 Real Madrid purple long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b613-real-madrid-purple-long-sleeve-training-suit-back.webp",
+     "alt": "B613, 2022-23 Real Madrid purple long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b613-real-madrid-purple-long-sleeve-training-suit-flat.webp",
+     "alt": "B613, 2022-23 Real Madrid purple long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B601",
+   "album_id": "123178229",
+   "title": "B601# 2223半拉皇马浅紫色 | 28",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "西班牙-西甲",
+   "color": "浅紫色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b601-real-madrid-light-purple-long-sleeve-training-suit-front.webp",
+     "alt": "B601, 2022-23 Real Madrid light purple long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b601-real-madrid-light-purple-long-sleeve-training-suit-back.webp",
+     "alt": "B601, 2022-23 Real Madrid light purple long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b601-real-madrid-light-purple-long-sleeve-training-suit-flat.webp",
+     "alt": "B601, 2022-23 Real Madrid light purple long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B564",
+   "album_id": "117090208",
+   "title": "B564# 2223半拉皇马黑色 | 22",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b564-real-madrid-black-long-sleeve-training-suit-front.webp",
+     "alt": "B564, 2022-23 Real Madrid black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b564-real-madrid-black-long-sleeve-training-suit-back.webp",
+     "alt": "B564, 2022-23 Real Madrid black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b564-real-madrid-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B564, 2022-23 Real Madrid black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B563",
+   "album_id": "117090203",
+   "title": "B563# 2223半拉皇马白色 | 26",
+   "team": "皇马",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（AEROREADY 速干）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b563-real-madrid-white-long-sleeve-training-suit-front.webp",
+     "alt": "B563, 2022-23 Real Madrid white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b563-real-madrid-white-long-sleeve-training-suit-back.webp",
+     "alt": "B563, 2022-23 Real Madrid white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b563-real-madrid-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B563, 2022-23 Real Madrid white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26112",
+   "album_id": "256713244",
+   "title": "B26112# 2627半拉巴塞彩兰钢印-Barcelona | 26",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat is clean tile-floor flat-lay (not marble)",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26112-barcelona-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B26112, 2026-27 Barcelona colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26112-barcelona-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B26112, 2026-27 Barcelona colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26112-barcelona-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B26112, 2026-27 Barcelona colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26106",
+   "album_id": "255180127",
+   "title": "B26106# 2627半拉巴塞浅绿-Barcelona | 43",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "浅绿",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26106-barcelona-light-green-long-sleeve-training-suit-front.webp",
+     "alt": "B26106, 2026-27 Barcelona light green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26106-barcelona-light-green-long-sleeve-training-suit-back.webp",
+     "alt": "B26106, 2026-27 Barcelona light green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26106-barcelona-light-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B26106, 2026-27 Barcelona light green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26099",
+   "album_id": "252713538",
+   "title": "B26099# 2627半拉巴塞黑紫-Barcelona | 23",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: no clean flat exists; only flats are DOM 23 (tile floor + red text) and DOM 01 (grey carpet + SIZE text); took DOM 23 as best available.",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "黑紫",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26099-barcelona-black-purple-long-sleeve-training-suit-front.webp",
+     "alt": "B26099, 2026-27 Barcelona black and purple long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26099-barcelona-black-purple-long-sleeve-training-suit-back.webp",
+     "alt": "B26099, 2026-27 Barcelona black and purple long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26099-barcelona-black-purple-long-sleeve-training-suit-flat.webp",
+     "alt": "B26099, 2026-27 Barcelona black and purple long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26098",
+   "album_id": "252713483",
+   "title": "B26098# 2627半拉巴塞紫色-Barcelona | 25",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "紫色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26098-barcelona-purple-long-sleeve-training-suit-front.webp",
+     "alt": "B26098, 2026-27 Barcelona purple long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26098-barcelona-purple-long-sleeve-training-suit-back.webp",
+     "alt": "B26098, 2026-27 Barcelona purple long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26098-barcelona-purple-long-sleeve-training-suit-flat.webp",
+     "alt": "B26098, 2026-27 Barcelona purple long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26097",
+   "album_id": "252349776",
+   "title": "B26097# 2627半拉巴塞泥黄-Barcelona | 26",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "泥黄",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26097-barcelona-mud-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B26097, 2026-27 Barcelona mud yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26097-barcelona-mud-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B26097, 2026-27 Barcelona mud yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26097-barcelona-mud-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B26097, 2026-27 Barcelona mud yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26094",
+   "album_id": "251400681",
+   "title": "B26094# 2627半拉巴塞黑色-Barcelona | 42",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26094-barcelona-black-long-sleeve-training-suit-front.webp",
+     "alt": "B26094, 2026-27 Barcelona black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26094-barcelona-black-long-sleeve-training-suit-back.webp",
+     "alt": "B26094, 2026-27 Barcelona black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26094-barcelona-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B26094, 2026-27 Barcelona black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26086",
+   "album_id": "247039074",
+   "title": "B26086# 2627半拉巴塞宝兰-Barcelona | 26",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "宝兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26086-barcelona-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B26086, 2026-27 Barcelona royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26086-barcelona-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B26086, 2026-27 Barcelona royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26086-barcelona-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B26086, 2026-27 Barcelona royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26055",
+   "album_id": "240538839",
+   "title": "B26055# 2627半拉巴塞枣红-Barcelona | 45",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "枣红",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26055-barcelona-maroon-long-sleeve-training-suit-front.webp",
+     "alt": "B26055, 2026-27 Barcelona maroon long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26055-barcelona-maroon-long-sleeve-training-suit-back.webp",
+     "alt": "B26055, 2026-27 Barcelona maroon long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26055-barcelona-maroon-long-sleeve-training-suit-flat.webp",
+     "alt": "B26055, 2026-27 Barcelona maroon long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26048",
+   "album_id": "239802792",
+   "title": "B26048# 2627半拉巴塞方格喷墨-Barcelona | 45",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "方格",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26048-barcelona-checkered-long-sleeve-training-suit-front.webp",
+     "alt": "B26048, 2026-27 Barcelona checkered long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26048-barcelona-checkered-long-sleeve-training-suit-back.webp",
+     "alt": "B26048, 2026-27 Barcelona checkered long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26048-barcelona-checkered-long-sleeve-training-suit-flat.webp",
+     "alt": "B26048, 2026-27 Barcelona checkered long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25156",
+   "album_id": 225119102,
+   "title": "B25156# 2526半拉巴塞浅兰-Barcelona | 23",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "All 3 views clean white-background, full-size verified. 13.jpg arrived truncated, re-downloaded OK on 3rd attempt (1700x1133).",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "浅兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25156-barcelona-light-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B25156, 2025-26 Barcelona light blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25156-barcelona-light-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B25156, 2025-26 Barcelona light blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25156-barcelona-light-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B25156, 2025-26 Barcelona light blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25140",
+   "album_id": "220032070",
+   "title": "B25140# 2526半拉巴塞宝蓝（肩部双色）-Barcelona | 26",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25140-barcelona-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B25140, 2025-26 Barcelona royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25140-barcelona-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B25140, 2025-26 Barcelona royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25140-barcelona-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B25140, 2025-26 Barcelona royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25136",
+   "album_id": "218476312",
+   "title": "B25136# 2526半拉巴塞荧光橙-Barcelona | 45",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat clean version is DOM 44; DOM 45 is the marble version with red text",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "荧光橙",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25136-barcelona-fluorescent-orange-long-sleeve-training-suit-front.webp",
+     "alt": "B25136, 2025-26 Barcelona fluorescent orange long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25136-barcelona-fluorescent-orange-long-sleeve-training-suit-back.webp",
+     "alt": "B25136, 2025-26 Barcelona fluorescent orange long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25136-barcelona-fluorescent-orange-long-sleeve-training-suit-flat.webp",
+     "alt": "B25136, 2025-26 Barcelona fluorescent orange long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25135",
+   "album_id": "218476133",
+   "title": "B25135# 2526半拉巴塞浅兰喷墨-Barcelona | 40",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "浅兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25135-barcelona-light-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B25135, 2025-26 Barcelona light blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25135-barcelona-light-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B25135, 2025-26 Barcelona light blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25135-barcelona-light-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B25135, 2025-26 Barcelona light blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25112",
+   "album_id": "213472728",
+   "title": "B25112# 2526半拉巴塞紫色（钢印款）-Barcelona | 25",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "All 3 views clean white-background versions, verified at full size; gradient/SIZE-text neighbours rejected.",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "紫色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25112-barcelona-purple-long-sleeve-training-suit-front.webp",
+     "alt": "B25112, 2025-26 Barcelona purple long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25112-barcelona-purple-long-sleeve-training-suit-back.webp",
+     "alt": "B25112, 2025-26 Barcelona purple long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25112-barcelona-purple-long-sleeve-training-suit-flat.webp",
+     "alt": "B25112, 2025-26 Barcelona purple long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25106",
+   "album_id": "210731965",
+   "title": "B25106# 2526半拉巴塞彩兰（斜纹喷墨）-Barcelona | 38",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "All 3 views clean white-background versions, verified at full size; gradient/SIZE-text neighbours rejected.",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25106-barcelona-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B25106, 2025-26 Barcelona colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25106-barcelona-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B25106, 2025-26 Barcelona colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25106-barcelona-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B25106, 2025-26 Barcelona colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25105",
+   "album_id": "210040149",
+   "title": "B25105# 2526半拉巴塞宝兰（曲线喷墨）-Barcelona | 25",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "All 3 views clean white-background versions, verified at full size; gradient/SIZE-text neighbours rejected.",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "宝兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25105-barcelona-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B25105, 2025-26 Barcelona royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25105-barcelona-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B25105, 2025-26 Barcelona royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25105-barcelona-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B25105, 2025-26 Barcelona royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2596",
+   "album_id": "208884611",
+   "title": "B2596# 2526半拉巴塞黑色（钢印款）-Barcelona | 39",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "Back: DOM 30 is the grey-gradient version (rejected); DOM 31 is the white-background one.",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2596-barcelona-black-long-sleeve-training-suit-front.webp",
+     "alt": "B2596, 2025-26 Barcelona black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2596-barcelona-black-long-sleeve-training-suit-back.webp",
+     "alt": "B2596, 2025-26 Barcelona black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2596-barcelona-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B2596, 2025-26 Barcelona black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2583",
+   "album_id": "206283196",
+   "title": "B2583# 2526半拉巴塞宝兰（肩部粉色）-Barcelona | 23",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "宝兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2583-barcelona-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B2583, 2025-26 Barcelona royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2583-barcelona-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B2583, 2025-26 Barcelona royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2583-barcelona-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B2583, 2025-26 Barcelona royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2558",
+   "album_id": "201055473",
+   "title": "B2558# 2526半拉巴塞黑色（肩部紫色）-Barcelona | 23",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2558-barcelona-black-long-sleeve-training-suit-front.webp",
+     "alt": "B2558, 2025-26 Barcelona black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2558-barcelona-black-long-sleeve-training-suit-back.webp",
+     "alt": "B2558, 2025-26 Barcelona black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2558-barcelona-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B2558, 2025-26 Barcelona black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2517",
+   "album_id": "191876667",
+   "title": "B2517# 2526半拉巴塞米黄-Barcelona | 40",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "米黄",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2517-barcelona-pale-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B2517, 2025-26 Barcelona pale yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2517-barcelona-pale-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B2517, 2025-26 Barcelona pale yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2517-barcelona-pale-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B2517, 2025-26 Barcelona pale yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2504",
+   "album_id": "190011466",
+   "title": "B2504# 2526半拉巴塞紫色-Barcelona | 23",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "紫色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2504-barcelona-purple-long-sleeve-training-suit-front.webp",
+     "alt": "B2504, 2025-26 Barcelona purple long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2504-barcelona-purple-long-sleeve-training-suit-back.webp",
+     "alt": "B2504, 2025-26 Barcelona purple long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2504-barcelona-purple-long-sleeve-training-suit-flat.webp",
+     "alt": "B2504, 2025-26 Barcelona purple long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2502",
+   "album_id": "189731535",
+   "title": "B2502# 2526半拉巴塞上青（肩部紫色）-Barcelona | 36",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "上青",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2502-barcelona-teal-long-sleeve-training-suit-front.webp",
+     "alt": "B2502, 2025-26 Barcelona teal long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2502-barcelona-teal-long-sleeve-training-suit-back.webp",
+     "alt": "B2502, 2025-26 Barcelona teal long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2502-barcelona-teal-long-sleeve-training-suit-flat.webp",
+     "alt": "B2502, 2025-26 Barcelona teal long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B975",
+   "album_id": "179483173",
+   "title": "B975# 2425半拉巴塞宝兰色（几何喷墨）-Barcelona | 24",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "宝兰色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b975-barcelona-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B975, 2024-25 Barcelona royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b975-barcelona-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B975, 2024-25 Barcelona royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b975-barcelona-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B975, 2024-25 Barcelona royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B972",
+   "album_id": "180665261",
+   "title": "B972# 2425半拉巴塞宝黑色（肩部土黄）-Barcelona | 23",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "宝黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b972-barcelona-black-long-sleeve-training-suit-front.webp",
+     "alt": "B972, 2024-25 Barcelona black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b972-barcelona-black-long-sleeve-training-suit-back.webp",
+     "alt": "B972, 2024-25 Barcelona black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b972-barcelona-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B972, 2024-25 Barcelona black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B959",
+   "album_id": "179954406",
+   "title": "B959# 2425半拉巴塞彩兰喷墨（配色荧光绿）-Barcelona | 22",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b959-barcelona-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B959, 2024-25 Barcelona colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b959-barcelona-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B959, 2024-25 Barcelona colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b959-barcelona-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B959, 2024-25 Barcelona colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B954",
+   "album_id": "179483071",
+   "title": "B954# 2425半拉巴塞黑色（竖纹喷墨）-Barcelona | 37",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b954-barcelona-black-long-sleeve-training-suit-front.webp",
+     "alt": "B954, 2024-25 Barcelona black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b954-barcelona-black-long-sleeve-training-suit-back.webp",
+     "alt": "B954, 2024-25 Barcelona black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b954-barcelona-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B954, 2024-25 Barcelona black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B949",
+   "album_id": "178881465",
+   "title": "B949# 2425半拉巴塞彩兰（球员版）-Barcelona | 38",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: no clean flat-lay exists; DOM 01 is the only flat-lay (grey carpet with white 'SIZE : S.M.L.XL.XXL' text overlay).",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b949-barcelona-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B949, 2024-25 Barcelona colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b949-barcelona-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B949, 2024-25 Barcelona colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b949-barcelona-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B949, 2024-25 Barcelona colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B942",
+   "album_id": "177990578",
+   "title": "B942# 2425半拉巴塞黑色（球员版）-Barcelona | 41",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b942-barcelona-black-long-sleeve-training-suit-front.webp",
+     "alt": "B942, 2024-25 Barcelona black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b942-barcelona-black-long-sleeve-training-suit-back.webp",
+     "alt": "B942, 2024-25 Barcelona black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b942-barcelona-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B942, 2024-25 Barcelona black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B893",
+   "album_id": "171644893",
+   "title": "B893# 2425半拉巴塞枣红（球员版）-Barcelona | 41",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "back: gradient-only (no white-bg back set; 32/33 both grey-gradient)",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "枣红",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b893-barcelona-maroon-long-sleeve-training-suit-front.webp",
+     "alt": "B893, 2024-25 Barcelona maroon long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b893-barcelona-maroon-long-sleeve-training-suit-back.webp",
+     "alt": "B893, 2024-25 Barcelona maroon long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b893-barcelona-maroon-long-sleeve-training-suit-flat.webp",
+     "alt": "B893, 2024-25 Barcelona maroon long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B856",
+   "album_id": "168889031",
+   "title": "B856# 2425半拉巴塞黑色配浅灰-Barcelona | 24",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "黑色配浅灰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b856-barcelona-black-light-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B856, 2024-25 Barcelona black and light grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b856-barcelona-black-light-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B856, 2024-25 Barcelona black and light grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b856-barcelona-black-light-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B856, 2024-25 Barcelona black and light grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B848",
+   "album_id": "167897523",
+   "title": "B848# 2425半拉巴塞宝蓝喷墨-Barcelona | 24",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat is on light tile floor, not marble; clean version (DOM 24 carries red text).",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b848-barcelona-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B848, 2024-25 Barcelona royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b848-barcelona-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B848, 2024-25 Barcelona royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b848-barcelona-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B848, 2024-25 Barcelona royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B843",
+   "album_id": "167208799",
+   "title": "B843# 2425半拉巴塞浅兰-Barcelona | 38",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "浅兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b843-barcelona-light-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B843, 2024-25 Barcelona light blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b843-barcelona-light-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B843, 2024-25 Barcelona light blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b843-barcelona-light-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B843, 2024-25 Barcelona light blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B838",
+   "album_id": "167084043",
+   "title": "B838# 2425半拉巴塞彩兰喷墨-Barcelona | 24",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "Flat text-only: DOM 23 is a tile-floor flat-lay carrying red text '2425 半拉巴塞彩兰喷墨 S·M·L·XL·2XL'; DOM 24 also red text, DOM 01 grey carpet + SIZE text.",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b838-barcelona-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B838, 2024-25 Barcelona colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b838-barcelona-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B838, 2024-25 Barcelona colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b838-barcelona-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B838, 2024-25 Barcelona colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B834",
+   "album_id": "165517201",
+   "title": "B834# 2425半拉巴塞黄色喷墨-Barcelona | 37",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "黄色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b834-barcelona-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B834, 2024-25 Barcelona yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b834-barcelona-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B834, 2024-25 Barcelona yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b834-barcelona-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B834, 2024-25 Barcelona yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B833",
+   "album_id": "165517073",
+   "title": "B833# 2425半拉巴塞绿色喷墨-Barcelona | 38",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "绿色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b833-barcelona-green-long-sleeve-training-suit-front.webp",
+     "alt": "B833, 2024-25 Barcelona green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b833-barcelona-green-long-sleeve-training-suit-back.webp",
+     "alt": "B833, 2024-25 Barcelona green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b833-barcelona-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B833, 2024-25 Barcelona green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B822",
+   "album_id": "162966752",
+   "title": "B822# 2425半拉巴塞彩兰-Barcelona | 37",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b822-barcelona-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B822, 2024-25 Barcelona colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b822-barcelona-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B822, 2024-25 Barcelona colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b822-barcelona-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B822, 2024-25 Barcelona colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B804",
+   "album_id": "160468966",
+   "title": "B804# 2425半拉巴塞土黄-Barcelona | 22",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: no clean marble/tile flat-lay exists; only flat-lay is DOM 22 (marble, red text '2425巴塞土黄色半拉 S.M.L.XL.XXL'). Taken as best available.",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "土黄",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b804-barcelona-ochre-long-sleeve-training-suit-front.webp",
+     "alt": "B804, 2024-25 Barcelona ochre long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b804-barcelona-ochre-long-sleeve-training-suit-back.webp",
+     "alt": "B804, 2024-25 Barcelona ochre long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b804-barcelona-ochre-long-sleeve-training-suit-flat.webp",
+     "alt": "B804, 2024-25 Barcelona ochre long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B795",
+   "album_id": "157509798",
+   "title": "B795# 2425半拉巴塞黑色-Barcelona | 36",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: no clean flat-lay exists in this album; only flat-lays are DOM 01 (grey carpet, SIZE: S.M.L.XL.XXL text) and DOM 36 (tile floor, red text). Took DOM 36 as best available.",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b795-barcelona-black-long-sleeve-training-suit-front.webp",
+     "alt": "B795, 2024-25 Barcelona black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b795-barcelona-black-long-sleeve-training-suit-back.webp",
+     "alt": "B795, 2024-25 Barcelona black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b795-barcelona-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B795, 2024-25 Barcelona black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B793",
+   "album_id": "156835202",
+   "title": "B793# 2425半拉巴塞红色-Barcelona | 34",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: no clean flat-lay exists in this album; only flat-lays are DOM 01 (grey carpet, SIZE: S.M.L.XL.XXL text) and DOM 34 (tile floor, red text). Took DOM 34 as best available.",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "西班牙-西甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b793-barcelona-red-long-sleeve-training-suit-front.webp",
+     "alt": "B793, 2024-25 Barcelona red long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b793-barcelona-red-long-sleeve-training-suit-back.webp",
+     "alt": "B793, 2024-25 Barcelona red long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b793-barcelona-red-long-sleeve-training-suit-flat.webp",
+     "alt": "B793, 2024-25 Barcelona red long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B790",
+   "album_id": "156160593",
+   "title": "B790# 2324半拉巴塞彩兰（BARCA）-Barcelona | 19",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: both flat-lay versions carry SIZE/red text; carpet version (white SIZE text) taken as best available",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b790-barcelona-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B790, 2023-24 Barcelona colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b790-barcelona-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B790, 2023-24 Barcelona colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b790-barcelona-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B790, 2023-24 Barcelona colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B789",
+   "album_id": "155553377",
+   "title": "B789# 2324半拉巴塞荧光绿-Barcelona | 20",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: both flat-lay versions carry SIZE/red text; carpet version (white SIZE text) taken as best available",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "荧光绿",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b789-barcelona-fluorescent-green-long-sleeve-training-suit-front.webp",
+     "alt": "B789, 2023-24 Barcelona fluorescent green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b789-barcelona-fluorescent-green-long-sleeve-training-suit-back.webp",
+     "alt": "B789, 2023-24 Barcelona fluorescent green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b789-barcelona-fluorescent-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B789, 2023-24 Barcelona fluorescent green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B772",
+   "album_id": "152857094",
+   "title": "B772# 2324半拉巴塞浅绿-Barcelona | 21",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: both flat-lay versions carry SIZE/red text; carpet version (white SIZE text) taken as best available",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "浅绿",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b772-barcelona-light-green-long-sleeve-training-suit-front.webp",
+     "alt": "B772, 2023-24 Barcelona light green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b772-barcelona-light-green-long-sleeve-training-suit-back.webp",
+     "alt": "B772, 2023-24 Barcelona light green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b772-barcelona-light-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B772, 2023-24 Barcelona light green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B760",
+   "album_id": "150360705",
+   "title": "B760# 2324半拉巴塞彩兰（喷墨） | 21",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat: text-only (DOM 21 marble flat-lay carries red text overlay '2324巴塞彩蓝色半拉 S.M.L.XL..XXL.'); no clean flat-lay version in album (DOM 01 grey carpet + SIZE text)",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b760-barcelona-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B760, 2023-24 Barcelona colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b760-barcelona-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B760, 2023-24 Barcelona colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b760-barcelona-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B760, 2023-24 Barcelona colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B756",
+   "album_id": "149476719",
+   "title": "B756# 2324半拉巴塞浅灰（领口红蓝） | 22",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat: text-only (DOM 22 marble flat-lay carries red text overlay '2324巴塞浅灰色半拉 S.M.L.XL.XXL.'); no clean flat-lay version in album (DOM 01 grey carpet + SIZE text)",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "浅灰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b756-barcelona-light-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B756, 2023-24 Barcelona light grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b756-barcelona-light-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B756, 2023-24 Barcelona light grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b756-barcelona-light-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B756, 2023-24 Barcelona light grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B755",
+   "album_id": "149129098",
+   "title": "B755# 2324半拉巴塞宝蓝喷墨 | 23",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat: text-only (DOM 23 marble flat-lay carries red text overlay '2324巴塞宝蓝色半拉_喷墨 S.M.L.XL.XXL.'); no clean flat-lay version in album (DOM 01 grey carpet + SIZE text)",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b755-barcelona-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B755, 2023-24 Barcelona royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b755-barcelona-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B755, 2023-24 Barcelona royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b755-barcelona-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B755, 2023-24 Barcelona royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B753",
+   "album_id": "148400402",
+   "title": "B753# 2324半拉巴塞宝蓝（袖子绿色） | 24",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat: text-only (DOM 24 marble flat-lay carries red text overlay '2324巴塞宝兰色半拉 S.M.L.XL.XXL.'); no clean flat-lay version in album (DOM 03 grey carpet + SIZE text)",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b753-barcelona-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B753, 2023-24 Barcelona royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b753-barcelona-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B753, 2023-24 Barcelona royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b753-barcelona-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B753, 2023-24 Barcelona royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B727",
+   "album_id": "144331927",
+   "title": "B727# 2324半拉巴塞红色 | 21",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b727-barcelona-red-long-sleeve-training-suit-front.webp",
+     "alt": "B727, 2023-24 Barcelona red long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b727-barcelona-red-long-sleeve-training-suit-back.webp",
+     "alt": "B727, 2023-24 Barcelona red long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b727-barcelona-red-long-sleeve-training-suit-flat.webp",
+     "alt": "B727, 2023-24 Barcelona red long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B715",
+   "album_id": "143514220",
+   "title": "B715# 2324半拉巴塞白色（前幅喷墨） | 20",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b715-barcelona-white-long-sleeve-training-suit-front.webp",
+     "alt": "B715, 2023-24 Barcelona white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b715-barcelona-white-long-sleeve-training-suit-back.webp",
+     "alt": "B715, 2023-24 Barcelona white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b715-barcelona-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B715, 2023-24 Barcelona white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B686",
+   "album_id": "141311067",
+   "title": "B686# 2324半拉巴塞浅灰 | 21",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "浅灰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b686-barcelona-light-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B686, 2023-24 Barcelona light grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b686-barcelona-light-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B686, 2023-24 Barcelona light grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b686-barcelona-light-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B686, 2023-24 Barcelona light grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B681",
+   "album_id": "141076859",
+   "title": "B681# 2324半拉巴塞深绿色 | 37",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "深绿色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b681-barcelona-dark-green-long-sleeve-training-suit-front.webp",
+     "alt": "B681, 2023-24 Barcelona dark green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b681-barcelona-dark-green-long-sleeve-training-suit-back.webp",
+     "alt": "B681, 2023-24 Barcelona dark green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b681-barcelona-dark-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B681, 2023-24 Barcelona dark green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B652",
+   "album_id": "130928821",
+   "title": "B652# 2324半拉巴塞黑色 | 45",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b652-barcelona-black-long-sleeve-training-suit-front.webp",
+     "alt": "B652, 2023-24 Barcelona black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b652-barcelona-black-long-sleeve-training-suit-back.webp",
+     "alt": "B652, 2023-24 Barcelona black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b652-barcelona-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B652, 2023-24 Barcelona black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B609",
+   "album_id": "123489683",
+   "title": "B609# 2223半拉巴塞绿色 | 27",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "西班牙-西甲",
+   "color": "绿色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b609-barcelona-green-long-sleeve-training-suit-front.webp",
+     "alt": "B609, 2022-23 Barcelona green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b609-barcelona-green-long-sleeve-training-suit-back.webp",
+     "alt": "B609, 2022-23 Barcelona green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b609-barcelona-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B609, 2022-23 Barcelona green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B603",
+   "album_id": "123178365",
+   "title": "B603# 2223半拉巴塞彩兰 | 23",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "西班牙-西甲",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b603-barcelona-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B603, 2022-23 Barcelona colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b603-barcelona-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B603, 2022-23 Barcelona colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b603-barcelona-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B603, 2022-23 Barcelona colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B590",
+   "album_id": "119254605",
+   "title": "B590# 2223半拉巴塞彩兰（喷墨款） | 41",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "西班牙-西甲",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b590-barcelona-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B590, 2022-23 Barcelona colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b590-barcelona-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B590, 2022-23 Barcelona colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b590-barcelona-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B590, 2022-23 Barcelona colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B589",
+   "album_id": "118995853",
+   "title": "B589# 2223半拉巴塞彩兰 | 27",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "西班牙-西甲",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b589-barcelona-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B589, 2022-23 Barcelona colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b589-barcelona-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B589, 2022-23 Barcelona colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b589-barcelona-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B589, 2022-23 Barcelona colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B582",
+   "album_id": "118303994",
+   "title": "B582# 2223半拉巴塞橘色（喷墨款） | 22",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat text-only: no clean tile/marble flat-lay in album; only carpet flat-lay DOM 14 with white SIZE text",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "西班牙-西甲",
+   "color": "橘色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b582-barcelona-orange-long-sleeve-training-suit-front.webp",
+     "alt": "B582, 2022-23 Barcelona orange long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b582-barcelona-orange-long-sleeve-training-suit-back.webp",
+     "alt": "B582, 2022-23 Barcelona orange long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b582-barcelona-orange-long-sleeve-training-suit-flat.webp",
+     "alt": "B582, 2022-23 Barcelona orange long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B576",
+   "album_id": "117731946",
+   "title": "B576# 2223半拉巴塞桔色 | 24",
+   "team": "巴塞罗那",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat: text-only (DOM 07 grey-carpet flat-lay carries white SIZE text 'SIZE : S.M.L.XL.XXL'; no clean flat-lay in album — DOM 24 tile flat-lay carries red product-name text '巴塞桔黄色半拉2223' + red SIZE text, more texted, so DOM 07 chosen as less-texted)",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "西班牙-西甲",
+   "color": "桔色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b576-barcelona-orange-long-sleeve-training-suit-front.webp",
+     "alt": "B576, 2022-23 Barcelona orange long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b576-barcelona-orange-long-sleeve-training-suit-back.webp",
+     "alt": "B576, 2022-23 Barcelona orange long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b576-barcelona-orange-long-sleeve-training-suit-flat.webp",
+     "alt": "B576, 2022-23 Barcelona orange long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26137",
+   "album_id": "265551237",
+   "title": "B26137# 26276半拉马竞红色-Atletico Madrid | 2",
+   "team": "马竞",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "Album has only 2 photos (verified on re-fetch); both are front flat-lays on marble floor. flat DOM 01 is the clean version; DOM 02 carries red text '2627马竞红色半拉 S.M.L.XL.2XL'.",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26137-atletico-madrid-red-long-sleeve-training-suit-front.webp",
+     "alt": "B26137, 2026-27 Atletico Madrid red long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26137-atletico-madrid-red-long-sleeve-training-suit-back.webp",
+     "alt": "B26137, 2026-27 Atletico Madrid red long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26137-atletico-madrid-red-long-sleeve-training-suit-flat.webp",
+     "alt": "B26137, 2026-27 Atletico Madrid red long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26124",
+   "album_id": "259106488",
+   "title": "B26124#  26276半拉马竞黑色-Atletico Madrid | 25",
+   "team": "马竞",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26124-atletico-madrid-black-long-sleeve-training-suit-front.webp",
+     "alt": "B26124, 2026-27 Atletico Madrid black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26124-atletico-madrid-black-long-sleeve-training-suit-back.webp",
+     "alt": "B26124, 2026-27 Atletico Madrid black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26124-atletico-madrid-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B26124, 2026-27 Atletico Madrid black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26115",
+   "album_id": "257315615",
+   "title": "B26115#  26276半拉马竞荧光绿-Atletico Madrid | 43",
+   "team": "马竞",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "flat is clean tile-floor flat-lay (not marble)",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "西班牙-西甲",
+   "color": "荧光绿",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26115-atletico-madrid-fluorescent-green-long-sleeve-training-suit-front.webp",
+     "alt": "B26115, 2026-27 Atletico Madrid fluorescent green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26115-atletico-madrid-fluorescent-green-long-sleeve-training-suit-back.webp",
+     "alt": "B26115, 2026-27 Atletico Madrid fluorescent green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26115-atletico-madrid-fluorescent-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B26115, 2026-27 Atletico Madrid fluorescent green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2580",
+   "album_id": "206082399",
+   "title": "B2580#  2526半拉马竞宝兰-Atletico Madrid | 36",
+   "team": "马竞",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "宝兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2580-atletico-madrid-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B2580, 2025-26 Atletico Madrid royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2580-atletico-madrid-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B2580, 2025-26 Atletico Madrid royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2580-atletico-madrid-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B2580, 2025-26 Atletico Madrid royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2578",
+   "album_id": "205489738",
+   "title": "B2578#  2526半拉马竞紫色-Atletico Madrid | 22",
+   "team": "马竞",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "studio front/back shots pair the Atletico top with navy pants carrying an FCB (Barcelona) crest; the flat-lay pants carry the correct Atletico crest — supplier's own mismatch in the studio shots",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "西班牙-西甲",
+   "color": "紫色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2578-atletico-madrid-purple-long-sleeve-training-suit-front.webp",
+     "alt": "B2578, 2025-26 Atletico Madrid purple long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2578-atletico-madrid-purple-long-sleeve-training-suit-back.webp",
+     "alt": "B2578, 2025-26 Atletico Madrid purple long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2578-atletico-madrid-purple-long-sleeve-training-suit-flat.webp",
+     "alt": "B2578, 2025-26 Atletico Madrid purple long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B699",
+   "album_id": "142413002",
+   "title": "B699# 2324半拉马竞红色 | 19",
+   "team": "马竞",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b699-atletico-madrid-red-long-sleeve-training-suit-front.webp",
+     "alt": "B699, 2023-24 Atletico Madrid red long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b699-atletico-madrid-red-long-sleeve-training-suit-back.webp",
+     "alt": "B699, 2023-24 Atletico Madrid red long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b699-atletico-madrid-red-long-sleeve-training-suit-flat.webp",
+     "alt": "B699, 2023-24 Atletico Madrid red long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B680",
+   "album_id": "140739726",
+   "title": "B680# 2324半拉马竞彩兰 | 38",
+   "team": "马竞",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "西班牙-西甲",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b680-atletico-madrid-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B680, 2023-24 Atletico Madrid colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b680-atletico-madrid-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B680, 2023-24 Atletico Madrid colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b680-atletico-madrid-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B680, 2023-24 Atletico Madrid colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B578",
+   "album_id": "117942306",
+   "title": "B578# 2223半拉马竞浅蓝 | 21",
+   "team": "马竞",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "西班牙-西甲",
+   "color": "浅蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b578-atletico-madrid-light-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B578, 2022-23 Atletico Madrid light blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b578-atletico-madrid-light-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B578, 2022-23 Atletico Madrid light blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b578-atletico-madrid-light-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B578, 2022-23 Atletico Madrid light blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B577",
+   "album_id": "117942299",
+   "title": "B577# 2223半拉马竞彩兰 | 21",
+   "team": "马竞",
+   "league": "西甲",
+   "category": 2,
+   "category_name": "西甲",
+   "category_slug": "xi-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "西班牙-西甲",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b577-atletico-madrid-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B577, 2022-23 Atletico Madrid colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b577-atletico-madrid-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B577, 2022-23 Atletico Madrid colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b577-atletico-madrid-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B577, 2022-23 Atletico Madrid colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  }
+ ]
+}
