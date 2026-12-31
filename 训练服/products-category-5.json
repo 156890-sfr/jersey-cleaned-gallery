@@ -1,0 +1,3431 @@
+{
+ "folder": "训练服",
+ "category": 5,
+ "category_name": "法甲",
+ "category_slug": "fa-jia",
+ "products_total": 90,
+ "images_total": 270,
+ "views_per_product": 3,
+ "products": [
+  {
+   "b_code": "B26140",
+   "album_id": "267386040",
+   "title": "B26140#  2627半拉乔丹巴黎深绿-Paris | 2",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "Album has only 2 photos (verified on re-fetch); both are front flat-lays on tile floor. flat DOM 02 is the clean version; DOM 01 carries red text '2627半拉乔丹巴黎深绿 S.M.L.XL.XXL'.",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "法国-法甲",
+   "color": "深绿",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26140-paris-dark-green-long-sleeve-training-suit-front.webp",
+     "alt": "B26140, 2026-27 Paris dark green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26140-paris-dark-green-long-sleeve-training-suit-back.webp",
+     "alt": "B26140, 2026-27 Paris dark green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26140-paris-dark-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B26140, 2026-27 Paris dark green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26131",
+   "album_id": "260473134",
+   "title": "B26131#  2627半拉乔丹巴黎白色喷墨-Paris | 41",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "front 37, back 33 white; flat 40 clean on beige tile floor (album's only clean flat; DOM 41 has red text).",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（罗纹针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26131-paris-white-long-sleeve-training-suit-front.webp",
+     "alt": "B26131, 2026-27 Paris white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26131-paris-white-long-sleeve-training-suit-back.webp",
+     "alt": "B26131, 2026-27 Paris white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26131-paris-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B26131, 2026-27 Paris white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26111",
+   "album_id": "256713401",
+   "title": "B26111#  2627半拉巴黎白色2星-Paris | 43",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat is clean tile-floor flat-lay (not marble)",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26111-paris-white-long-sleeve-training-suit-front.webp",
+     "alt": "B26111, 2026-27 Paris white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26111-paris-white-long-sleeve-training-suit-back.webp",
+     "alt": "B26111, 2026-27 Paris white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26111-paris-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B26111, 2026-27 Paris white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26061",
+   "album_id": "242040079",
+   "title": "B26061#  2627半拉巴黎黑色（红色配色）-Paris | 26",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "法国-法甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26061-paris-black-long-sleeve-training-suit-front.webp",
+     "alt": "B26061, 2026-27 Paris black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26061-paris-black-long-sleeve-training-suit-back.webp",
+     "alt": "B26061, 2026-27 Paris black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26061-paris-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B26061, 2026-27 Paris black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26053",
+   "album_id": "240176394",
+   "title": "B26053#  2627半拉巴黎白色（红色配色）-Paris | 45",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26053-paris-white-long-sleeve-training-suit-front.webp",
+     "alt": "B26053, 2026-27 Paris white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26053-paris-white-long-sleeve-training-suit-back.webp",
+     "alt": "B26053, 2026-27 Paris white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26053-paris-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B26053, 2026-27 Paris white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26033",
+   "album_id": "234934834",
+   "title": "B26033# 2627半拉巴黎黑色-Paris | 24",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "法国-法甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26033-paris-black-long-sleeve-training-suit-front.webp",
+     "alt": "B26033, 2026-27 Paris black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26033-paris-black-long-sleeve-training-suit-back.webp",
+     "alt": "B26033, 2026-27 Paris black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26033-paris-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B26033, 2026-27 Paris black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26032",
+   "album_id": "234934509",
+   "title": "B26032# 2627半拉乔丹巴黎白色-Paris | 39",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26032-paris-white-long-sleeve-training-suit-front.webp",
+     "alt": "B26032, 2026-27 Paris white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26032-paris-white-long-sleeve-training-suit-back.webp",
+     "alt": "B26032, 2026-27 Paris white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26032-paris-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B26032, 2026-27 Paris white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26029",
+   "album_id": "232518383",
+   "title": "B26029# 2627半拉巴黎白色-Paris | 44",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26029-paris-white-long-sleeve-training-suit-front.webp",
+     "alt": "B26029, 2026-27 Paris white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26029-paris-white-long-sleeve-training-suit-back.webp",
+     "alt": "B26029, 2026-27 Paris white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26029-paris-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B26029, 2026-27 Paris white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25150",
+   "album_id": "223192706",
+   "title": "B25150# 2526半拉乔丹巴黎深灰-Paris | 24",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "Album page first failed with HTTP 522 (5 attempts); cleared on retry and all 24 photos downloaded.",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "深灰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25150-paris-dark-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B25150, 2025-26 Paris dark grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25150-paris-dark-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B25150, 2025-26 Paris dark grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25150-paris-dark-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B25150, 2025-26 Paris dark grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25122",
+   "album_id": "215474006",
+   "title": "B25122# 2526半拉巴黎黑色（T90版）-Paris | 26",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25122-paris-black-long-sleeve-training-suit-front.webp",
+     "alt": "B25122, 2025-26 Paris black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25122-paris-black-long-sleeve-training-suit-back.webp",
+     "alt": "B25122, 2025-26 Paris black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25122-paris-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B25122, 2025-26 Paris black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25121",
+   "album_id": "215473966",
+   "title": "B25121# 2526半拉巴黎白色（T90版）-Paris | 26",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25121-paris-white-long-sleeve-training-suit-front.webp",
+     "alt": "B25121, 2025-26 Paris white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25121-paris-white-long-sleeve-training-suit-back.webp",
+     "alt": "B25121, 2025-26 Paris white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25121-paris-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B25121, 2025-26 Paris white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25118",
+   "album_id": "214631890",
+   "title": "B25118# 2526半拉巴黎蓝红喷墨-Paris | 41",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "DOM 28 is the back-set grey-gradient version and DOM 24 is a crest close-up, not the white back set; corrected after full-size check.",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "蓝红",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25118-paris-blue-red-long-sleeve-training-suit-front.webp",
+     "alt": "B25118, 2025-26 Paris blue and red long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25118-paris-blue-red-long-sleeve-training-suit-back.webp",
+     "alt": "B25118, 2025-26 Paris blue and red long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25118-paris-blue-red-long-sleeve-training-suit-flat.webp",
+     "alt": "B25118, 2025-26 Paris blue and red long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25104",
+   "album_id": "209962990",
+   "title": "B25104# 2526半拉巴黎灰色-Paris | 36",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "All 3 views clean white-background versions, verified at full size; gradient/SIZE-text neighbours rejected.",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "灰色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25104-paris-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B25104, 2025-26 Paris grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25104-paris-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B25104, 2025-26 Paris grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25104-paris-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B25104, 2025-26 Paris grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2597",
+   "album_id": "209748092",
+   "title": "B2597# 2526半拉乔丹巴黎宝蓝(肩部白色)-Paris | 24",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2597-paris-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B2597, 2025-26 Paris royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2597-paris-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B2597, 2025-26 Paris royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2597-paris-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B2597, 2025-26 Paris royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2591",
+   "album_id": "207325166",
+   "title": "B2591# 2526半拉乔丹巴黎宝蓝喷墨-Paris | 40",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2591-paris-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B2591, 2025-26 Paris royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2591-paris-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B2591, 2025-26 Paris royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2591-paris-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B2591, 2025-26 Paris royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2585",
+   "album_id": "207014117",
+   "title": "B2585# 2526半拉巴黎宝兰（肩部彩兰）-Paris | 37",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "宝兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2585-paris-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B2585, 2025-26 Paris royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2585-paris-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B2585, 2025-26 Paris royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2585-paris-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B2585, 2025-26 Paris royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2574",
+   "album_id": "205338292",
+   "title": "B2574# 2526半拉乔丹巴黎白色喷墨-Pari | 23",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2574-paris-white-long-sleeve-training-suit-front.webp",
+     "alt": "B2574, 2025-26 Paris white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2574-paris-white-long-sleeve-training-suit-back.webp",
+     "alt": "B2574, 2025-26 Paris white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2574-paris-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B2574, 2025-26 Paris white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2573",
+   "album_id": "205337886",
+   "title": "B2573# 2526半拉乔丹巴黎黑色喷墨-Paris | 40",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2573-paris-black-long-sleeve-training-suit-front.webp",
+     "alt": "B2573, 2025-26 Paris black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2573-paris-black-long-sleeve-training-suit-back.webp",
+     "alt": "B2573, 2025-26 Paris black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2573-paris-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B2573, 2025-26 Paris black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2566",
+   "album_id": "203490491",
+   "title": "B2566# 2526半拉巴黎宝蓝（格子喷墨）-Paris | 38",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2566-paris-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B2566, 2025-26 Paris royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2566-paris-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B2566, 2025-26 Paris royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2566-paris-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B2566, 2025-26 Paris royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2565",
+   "album_id": "202894785",
+   "title": "B2565# 2526半拉乔丹巴黎黑色星空喷墨-Paris | 24",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "黑色星空",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2565-paris-black-long-sleeve-training-suit-front.webp",
+     "alt": "B2565, 2025-26 Paris black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2565-paris-black-long-sleeve-training-suit-back.webp",
+     "alt": "B2565, 2025-26 Paris black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2565-paris-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B2565, 2025-26 Paris black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2546",
+   "album_id": "198049548",
+   "title": "B2546# 2526半拉巴黎宝兰（肩部红色）-Paris | 22",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat is clean tile-floor flat-lay",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "宝兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2546-paris-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B2546, 2025-26 Paris royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2546-paris-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B2546, 2025-26 Paris royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2546-paris-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B2546, 2025-26 Paris royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B2516",
+   "album_id": "191738142",
+   "title": "B2516# 2526半拉乔丹巴黎红色球员版-Paris | 41",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维（罗纹针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b2516-paris-red-long-sleeve-training-suit-front.webp",
+     "alt": "B2516, 2025-26 Paris red long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b2516-paris-red-long-sleeve-training-suit-back.webp",
+     "alt": "B2516, 2025-26 Paris red long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b2516-paris-red-long-sleeve-training-suit-flat.webp",
+     "alt": "B2516, 2025-26 Paris red long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B970",
+   "album_id": "180482420",
+   "title": "B970# 2425半拉乔丹巴黎粉色（球员版）-Paris | 25",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "粉色",
+   "material": "100% 聚酯纤维（罗纹针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b970-paris-pink-long-sleeve-training-suit-front.webp",
+     "alt": "B970, 2024-25 Paris pink long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b970-paris-pink-long-sleeve-training-suit-back.webp",
+     "alt": "B970, 2024-25 Paris pink long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b970-paris-pink-long-sleeve-training-suit-flat.webp",
+     "alt": "B970, 2024-25 Paris pink long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B968",
+   "album_id": "180164038",
+   "title": "B968# 2425半拉乔丹巴黎白色（球员版）-Paris | 25",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（罗纹针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b968-paris-white-long-sleeve-training-suit-front.webp",
+     "alt": "B968, 2024-25 Paris white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b968-paris-white-long-sleeve-training-suit-back.webp",
+     "alt": "B968, 2024-25 Paris white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b968-paris-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B968, 2024-25 Paris white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B967",
+   "album_id": "180163941",
+   "title": "B967# 2425半拉乔丹巴黎黑色球员版（肩部粉色）-Paris | 41",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（罗纹针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b967-paris-black-long-sleeve-training-suit-front.webp",
+     "alt": "B967, 2024-25 Paris black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b967-paris-black-long-sleeve-training-suit-back.webp",
+     "alt": "B967, 2024-25 Paris black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b967-paris-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B967, 2024-25 Paris black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B957",
+   "album_id": "179742453",
+   "title": "B957# 2425半拉乔丹巴黎黑色喷墨-Paris | 24",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b957-paris-black-long-sleeve-training-suit-front.webp",
+     "alt": "B957, 2024-25 Paris black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b957-paris-black-long-sleeve-training-suit-back.webp",
+     "alt": "B957, 2024-25 Paris black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b957-paris-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B957, 2024-25 Paris black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B951",
+   "album_id": "179375732",
+   "title": "B951# 2425半拉乔丹巴黎黑色（球员版）-Paris | 38",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（罗纹针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b951-paris-black-long-sleeve-training-suit-front.webp",
+     "alt": "B951, 2024-25 Paris black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b951-paris-black-long-sleeve-training-suit-back.webp",
+     "alt": "B951, 2024-25 Paris black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b951-paris-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B951, 2024-25 Paris black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B931",
+   "album_id": "176120924",
+   "title": "B931# 2425半拉巴黎湖兰球员版-Paris | 38",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "湖兰",
+   "material": "100% 聚酯纤维（罗纹针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b931-paris-lake-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B931, 2024-25 Paris lake blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b931-paris-lake-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B931, 2024-25 Paris lake blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b931-paris-lake-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B931, 2024-25 Paris lake blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B929",
+   "album_id": "176073861",
+   "title": "B929# 2425半拉巴黎紫红球员版-Paris | 25",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "紫红",
+   "material": "100% 聚酯纤维（罗纹针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b929-paris-purple-red-long-sleeve-training-suit-front.webp",
+     "alt": "B929, 2024-25 Paris purple and red long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b929-paris-purple-red-long-sleeve-training-suit-back.webp",
+     "alt": "B929, 2024-25 Paris purple and red long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b929-paris-purple-red-long-sleeve-training-suit-flat.webp",
+     "alt": "B929, 2024-25 Paris purple and red long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B920",
+   "album_id": "175163964",
+   "title": "B920# 2425半拉乔丹巴黎黑色-Paris | 37",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（罗纹针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b920-paris-black-long-sleeve-training-suit-front.webp",
+     "alt": "B920, 2024-25 Paris black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b920-paris-black-long-sleeve-training-suit-back.webp",
+     "alt": "B920, 2024-25 Paris black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b920-paris-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B920, 2024-25 Paris black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B897",
+   "album_id": "172180302",
+   "title": "B897# 2425半拉巴黎黑色-Paris | 25",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b897-paris-black-long-sleeve-training-suit-front.webp",
+     "alt": "B897, 2024-25 Paris black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b897-paris-black-long-sleeve-training-suit-back.webp",
+     "alt": "B897, 2024-25 Paris black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b897-paris-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B897, 2024-25 Paris black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B857",
+   "album_id": "168889161",
+   "title": "B857# 2425半拉巴黎宝蓝喷墨-Paris | 24",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b857-paris-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B857, 2024-25 Paris royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b857-paris-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B857, 2024-25 Paris royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b857-paris-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B857, 2024-25 Paris royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B847",
+   "album_id": "167625664",
+   "title": "B847# 2425半拉巴黎白色喷墨-Paris | 37",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat is on beige tile floor, not marble; clean version (DOM 37 carries red text).",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b847-paris-white-long-sleeve-training-suit-front.webp",
+     "alt": "B847, 2024-25 Paris white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b847-paris-white-long-sleeve-training-suit-back.webp",
+     "alt": "B847, 2024-25 Paris white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b847-paris-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B847, 2024-25 Paris white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B821",
+   "album_id": "162397229",
+   "title": "B821# 2425半拉巴黎紫红-Paris | 23",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "紫红",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b821-paris-purple-red-long-sleeve-training-suit-front.webp",
+     "alt": "B821, 2024-25 Paris purple and red long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b821-paris-purple-red-long-sleeve-training-suit-back.webp",
+     "alt": "B821, 2024-25 Paris purple and red long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b821-paris-purple-red-long-sleeve-training-suit-flat.webp",
+     "alt": "B821, 2024-25 Paris purple and red long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B820",
+   "album_id": "162151669",
+   "title": "B820# 2425半拉巴黎深绿色-Paris | 24",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "深绿色",
+   "material": "100% 聚酯纤维（罗纹针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b820-paris-dark-green-long-sleeve-training-suit-front.webp",
+     "alt": "B820, 2024-25 Paris dark green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b820-paris-dark-green-long-sleeve-training-suit-back.webp",
+     "alt": "B820, 2024-25 Paris dark green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b820-paris-dark-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B820, 2024-25 Paris dark green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B805",
+   "album_id": "161124540",
+   "title": "B805# 2425半拉乔丹巴黎杏色-Paris | 35",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat text-only: no clean marble/tile flat-lay exists; only flat-lay is DOM 35 (marble, red text '2425半拉巴黎杏色 S.M.L.XL.XXL'). Taken as best available.",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "杏色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b805-paris-apricot-long-sleeve-training-suit-front.webp",
+     "alt": "B805, 2024-25 Paris apricot long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b805-paris-apricot-long-sleeve-training-suit-back.webp",
+     "alt": "B805, 2024-25 Paris apricot long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b805-paris-apricot-long-sleeve-training-suit-flat.webp",
+     "alt": "B805, 2024-25 Paris apricot long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B787",
+   "album_id": "153777206",
+   "title": "B787# 2324半拉乔丹巴黎黑色（肩部红色-Paris | 22",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat text-only: both flat-lay versions carry SIZE/red text; carpet version (white SIZE text) taken as best available",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b787-paris-black-long-sleeve-training-suit-front.webp",
+     "alt": "B787, 2023-24 Paris black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b787-paris-black-long-sleeve-training-suit-back.webp",
+     "alt": "B787, 2023-24 Paris black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b787-paris-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B787, 2023-24 Paris black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B784",
+   "album_id": "153505243",
+   "title": "B784# 2324半拉乔丹巴黎深绿-Paris | 37",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat text-only: both flat-lay versions carry SIZE/red text; carpet version (white SIZE text) taken as best available",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "深绿",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b784-paris-dark-green-long-sleeve-training-suit-front.webp",
+     "alt": "B784, 2023-24 Paris dark green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b784-paris-dark-green-long-sleeve-training-suit-back.webp",
+     "alt": "B784, 2023-24 Paris dark green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b784-paris-dark-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B784, 2023-24 Paris dark green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B783",
+   "album_id": "153453801",
+   "title": "B783# 2324半拉乔丹巴黎米黄-Paris | 24",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat text-only: both flat-lay versions carry SIZE/red text; carpet version (white SIZE text) taken as best available",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "米黄",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b783-paris-pale-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B783, 2023-24 Paris pale yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b783-paris-pale-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B783, 2023-24 Paris pale yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b783-paris-pale-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B783, 2023-24 Paris pale yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B782",
+   "album_id": "153349557",
+   "title": "B782# 2324半拉乔丹巴黎浅蓝-Paris | 38",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat text-only: both flat-lay versions carry SIZE/red text; carpet version (white SIZE text) taken as best available",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "浅蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b782-paris-light-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B782, 2023-24 Paris light blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b782-paris-light-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B782, 2023-24 Paris light blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b782-paris-light-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B782, 2023-24 Paris light blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B781",
+   "album_id": "153349424",
+   "title": "B781# 2324半拉乔丹巴黎黑黄喷墨-Paris | 24",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat text-only: both flat-lay versions carry SIZE/red text; carpet version (white SIZE text) taken as best available",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "黑黄",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b781-paris-black-yellow-long-sleeve-training-suit-front.webp",
+     "alt": "B781, 2023-24 Paris black and yellow long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b781-paris-black-yellow-long-sleeve-training-suit-back.webp",
+     "alt": "B781, 2023-24 Paris black and yellow long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b781-paris-black-yellow-long-sleeve-training-suit-flat.webp",
+     "alt": "B781, 2023-24 Paris black and yellow long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B780",
+   "album_id": "153348979",
+   "title": "B780# 2324半拉巴黎浅灰（袖子荧光绿）-Paris | 23",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat text-only: both flat-lay versions carry SIZE/red text; carpet version (white SIZE text) taken as best available",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "浅灰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b780-paris-light-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B780, 2023-24 Paris light grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b780-paris-light-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B780, 2023-24 Paris light grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b780-paris-light-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B780, 2023-24 Paris light grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B779",
+   "album_id": "153262685",
+   "title": "B779# 2324半拉巴黎黑色（肩部白色）-Paris | 22",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat text-only: both flat-lay versions carry SIZE/red text; carpet version (white SIZE text) taken as best available",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b779-paris-black-long-sleeve-training-suit-front.webp",
+     "alt": "B779, 2023-24 Paris black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b779-paris-black-long-sleeve-training-suit-back.webp",
+     "alt": "B779, 2023-24 Paris black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b779-paris-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B779, 2023-24 Paris black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B775",
+   "album_id": "153004304",
+   "title": "B775# 2324半拉巴黎白色（肩部黑色拼色）-Paris | 35",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat text-only: both flat-lay versions carry SIZE/red text; carpet version (white SIZE text) taken as best available",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b775-paris-white-long-sleeve-training-suit-front.webp",
+     "alt": "B775, 2023-24 Paris white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b775-paris-white-long-sleeve-training-suit-back.webp",
+     "alt": "B775, 2023-24 Paris white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b775-paris-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B775, 2023-24 Paris white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B774",
+   "album_id": "153004231",
+   "title": "B774# 2324半拉巴黎浅紫-Paris | 21",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat text-only: both flat-lay versions carry SIZE/red text; carpet version (white SIZE text) taken as best available",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "浅紫",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b774-paris-light-purple-long-sleeve-training-suit-front.webp",
+     "alt": "B774, 2023-24 Paris light purple long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b774-paris-light-purple-long-sleeve-training-suit-back.webp",
+     "alt": "B774, 2023-24 Paris light purple long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b774-paris-light-purple-long-sleeve-training-suit-flat.webp",
+     "alt": "B774, 2023-24 Paris light purple long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B769",
+   "album_id": "152144742",
+   "title": "B769# 2324半拉巴黎黑灰（喷墨） | 25",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat text-only: no clean flat-lay exists; only flats are DOM 25 (marble + red text) and DOM 01 (grey carpet + SIZE text); took DOM 25 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "黑灰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b769-paris-black-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B769, 2023-24 Paris black and grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b769-paris-black-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B769, 2023-24 Paris black and grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b769-paris-black-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B769, 2023-24 Paris black and grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B732",
+   "album_id": "144896730",
+   "title": "B732# 2324半拉巴黎红色喷墨 | 20",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat text-only: no clean flat-lay exists in this album; only flat-lays are DOM 01 (grey carpet, SIZE: S.M.L.XL.XXL text) and DOM 20 (marble floor, red text). Took DOM 20 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "红色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b732-paris-red-long-sleeve-training-suit-front.webp",
+     "alt": "B732, 2023-24 Paris red long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b732-paris-red-long-sleeve-training-suit-back.webp",
+     "alt": "B732, 2023-24 Paris red long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b732-paris-red-long-sleeve-training-suit-flat.webp",
+     "alt": "B732, 2023-24 Paris red long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B721",
+   "album_id": "143592843",
+   "title": "B721# 2324乔丹巴黎黑色 | 21",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b721-paris-black-long-sleeve-training-suit-front.webp",
+     "alt": "B721, 2023-24 Paris black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b721-paris-black-long-sleeve-training-suit-back.webp",
+     "alt": "B721, 2023-24 Paris black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b721-paris-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B721, 2023-24 Paris black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B712",
+   "album_id": "143387667",
+   "title": "B712# 2324半拉巴黎暗紫色 | 37",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "暗紫色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b712-paris-dark-purple-long-sleeve-training-suit-front.webp",
+     "alt": "B712, 2023-24 Paris dark purple long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b712-paris-dark-purple-long-sleeve-training-suit-back.webp",
+     "alt": "B712, 2023-24 Paris dark purple long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b712-paris-dark-purple-long-sleeve-training-suit-flat.webp",
+     "alt": "B712, 2023-24 Paris dark purple long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B687",
+   "album_id": "142218236",
+   "title": "B687# 2324半拉巴黎宝蓝 | 37",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b687-paris-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B687, 2023-24 Paris royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b687-paris-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B687, 2023-24 Paris royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b687-paris-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B687, 2023-24 Paris royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B650",
+   "album_id": "130928415",
+   "title": "B650# 2324半拉巴黎宝蓝 | 42",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b650-paris-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B650, 2023-24 Paris royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b650-paris-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B650, 2023-24 Paris royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b650-paris-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B650, 2023-24 Paris royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B648",
+   "album_id": "130928279",
+   "title": "B648# 2324半拉巴黎杏色 | 43",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "杏色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b648-paris-apricot-long-sleeve-training-suit-front.webp",
+     "alt": "B648, 2023-24 Paris apricot long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b648-paris-apricot-long-sleeve-training-suit-back.webp",
+     "alt": "B648, 2023-24 Paris apricot long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b648-paris-apricot-long-sleeve-training-suit-flat.webp",
+     "alt": "B648, 2023-24 Paris apricot long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B647",
+   "album_id": "130579181",
+   "title": "B647# 2324半拉乔丹巴黎白色 | 44",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（网眼透气）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b647-paris-white-long-sleeve-training-suit-front.webp",
+     "alt": "B647, 2023-24 Paris white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b647-paris-white-long-sleeve-training-suit-back.webp",
+     "alt": "B647, 2023-24 Paris white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b647-paris-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B647, 2023-24 Paris white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B646",
+   "album_id": "130408577",
+   "title": "B646# 2324半拉乔丹巴黎黑色 | 25",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b646-paris-black-long-sleeve-training-suit-front.webp",
+     "alt": "B646, 2023-24 Paris black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b646-paris-black-long-sleeve-training-suit-back.webp",
+     "alt": "B646, 2023-24 Paris black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b646-paris-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B646, 2023-24 Paris black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B614",
+   "album_id": "124111945",
+   "title": "B614# 2223半拉巴黎粉色 | 24",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "法国-法甲",
+   "color": "粉色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b614-paris-pink-long-sleeve-training-suit-front.webp",
+     "alt": "B614, 2022-23 Paris pink long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b614-paris-pink-long-sleeve-training-suit-back.webp",
+     "alt": "B614, 2022-23 Paris pink long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b614-paris-pink-long-sleeve-training-suit-flat.webp",
+     "alt": "B614, 2022-23 Paris pink long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B611",
+   "album_id": "123530969",
+   "title": "B611# 2223圆领乔丹巴黎深灰 | 22",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "法国-法甲",
+   "color": "深灰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b611-paris-dark-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B611, 2022-23 Paris dark grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b611-paris-dark-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B611, 2022-23 Paris dark grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b611-paris-dark-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B611, 2022-23 Paris dark grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B606",
+   "album_id": "123317908",
+   "title": "B606# 2223半拉巴黎黑粉（喷墨款） | 23",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "法国-法甲",
+   "color": "黑粉",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b606-paris-black-pink-long-sleeve-training-suit-front.webp",
+     "alt": "B606, 2022-23 Paris black and pink long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b606-paris-black-pink-long-sleeve-training-suit-back.webp",
+     "alt": "B606, 2022-23 Paris black and pink long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b606-paris-black-pink-long-sleeve-training-suit-flat.webp",
+     "alt": "B606, 2022-23 Paris black and pink long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B597",
+   "album_id": "121453946",
+   "title": "B597# 2223半拉巴黎宝蓝（红色领子） | 24",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "法国-法甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b597-paris-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B597, 2022-23 Paris royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b597-paris-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B597, 2022-23 Paris royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b597-paris-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B597, 2022-23 Paris royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B596",
+   "album_id": "121453895",
+   "title": "B596# 2223半拉巴黎白色（宝蓝色领子） | 24",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b596-paris-white-long-sleeve-training-suit-front.webp",
+     "alt": "B596, 2022-23 Paris white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b596-paris-white-long-sleeve-training-suit-back.webp",
+     "alt": "B596, 2022-23 Paris white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b596-paris-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B596, 2022-23 Paris white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B583",
+   "album_id": "118583240",
+   "title": "B583# 2223半拉巴黎深灰 | 45",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "法国-法甲",
+   "color": "深灰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b583-paris-dark-grey-long-sleeve-training-suit-front.webp",
+     "alt": "B583, 2022-23 Paris dark grey long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b583-paris-dark-grey-long-sleeve-training-suit-back.webp",
+     "alt": "B583, 2022-23 Paris dark grey long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b583-paris-dark-grey-long-sleeve-training-suit-flat.webp",
+     "alt": "B583, 2022-23 Paris dark grey long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B572",
+   "album_id": "117680185",
+   "title": "B572# 2223半拉巴黎彩兰（喷墨款） | 24",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat: text-only (DOM 17 grey-carpet flat-lay carries white SIZE text 'SIZE : S.M.L.XL.XXL'; no clean flat-lay in album — DOM 24 tile flat-lay carries red product-name text '巴黎彩兰色半拉全身喷墨2223' + red SIZE text, more texted, so DOM 17 chosen as less-texted)",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "法国-法甲",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b572-paris-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B572, 2022-23 Paris colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b572-paris-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B572, 2022-23 Paris colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b572-paris-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B572, 2022-23 Paris colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B557",
+   "album_id": "116763682",
+   "title": "B557# 2223半拉巴黎宝蓝（喷墨款） | 23",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat: text-only (no clean flat-lay exists; tile DOM 23 carries both red product-name text and SIZE text, so carpet DOM 14 with white SIZE text only taken as less-texted best available)",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "法国-法甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b557-paris-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B557, 2022-23 Paris royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b557-paris-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B557, 2022-23 Paris royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b557-paris-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B557, 2022-23 Paris royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B554",
+   "album_id": "116763570",
+   "title": "B554# 2223半拉乔丹巴黎黑色 | 37",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "法国-法甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b554-paris-black-long-sleeve-training-suit-front.webp",
+     "alt": "B554, 2022-23 Paris black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b554-paris-black-long-sleeve-training-suit-back.webp",
+     "alt": "B554, 2022-23 Paris black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b554-paris-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B554, 2022-23 Paris black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B551",
+   "album_id": "116444948",
+   "title": "B551# 2223半拉巴黎白色（喷墨款） | 22",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b551-paris-white-long-sleeve-training-suit-front.webp",
+     "alt": "B551, 2022-23 Paris white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b551-paris-white-long-sleeve-training-suit-back.webp",
+     "alt": "B551, 2022-23 Paris white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b551-paris-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B551, 2022-23 Paris white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B543",
+   "album_id": "115662306",
+   "title": "B543# 2223半拉巴黎白色 | 22",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b543-paris-white-long-sleeve-training-suit-front.webp",
+     "alt": "B543, 2022-23 Paris white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b543-paris-white-long-sleeve-training-suit-back.webp",
+     "alt": "B543, 2022-23 Paris white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b543-paris-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B543, 2022-23 Paris white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B542",
+   "album_id": "115662238",
+   "title": "B542# 2223半拉巴黎彩兰 | 23",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "法国-法甲",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b542-paris-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B542, 2022-23 Paris colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b542-paris-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B542, 2022-23 Paris colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b542-paris-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B542, 2022-23 Paris colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B541",
+   "album_id": "115662204",
+   "title": "B541# 2223半拉巴黎宝蓝 | 22",
+   "team": "巴黎",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "法国-法甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b541-paris-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B541, 2022-23 Paris royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b541-paris-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B541, 2022-23 Paris royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b541-paris-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B541, 2022-23 Paris royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26135",
+   "album_id": "263050812",
+   "title": "B26135# 2627半拉马赛白色-Marseilles | 25",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "front 21, back 17 white; flat 25 marble clean (DOM 24 has red text).",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26135-marseille-white-long-sleeve-training-suit-front.webp",
+     "alt": "B26135, 2026-27 Marseille white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26135-marseille-white-long-sleeve-training-suit-back.webp",
+     "alt": "B26135, 2026-27 Marseille white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26135-marseille-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B26135, 2026-27 Marseille white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26130",
+   "album_id": "260470025",
+   "title": "B26130# 2627半拉马赛彩兰-Marseilles | 39",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "法国-法甲",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26130-marseille-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B26130, 2026-27 Marseille colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26130-marseille-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B26130, 2026-27 Marseille colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26130-marseille-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B26130, 2026-27 Marseille colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26109",
+   "album_id": "255496180",
+   "title": "B26109# 2627半拉马赛兰色-Marseilles | 25",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "法国-法甲",
+   "color": "兰色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26109-marseille-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B26109, 2026-27 Marseille blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26109-marseille-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B26109, 2026-27 Marseille blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26109-marseille-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B26109, 2026-27 Marseille blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B26107",
+   "album_id": "255180204",
+   "title": "B26107# 2627半拉马赛黑色-Marseilles | 41",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2026-2027",
+   "team_league": "法国-法甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b26107-marseille-black-long-sleeve-training-suit-front.webp",
+     "alt": "B26107, 2026-27 Marseille black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b26107-marseille-black-long-sleeve-training-suit-back.webp",
+     "alt": "B26107, 2026-27 Marseille black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b26107-marseille-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B26107, 2026-27 Marseille black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25153",
+   "album_id": "223756289",
+   "title": "B25153# 2526半拉马赛上青（织带款）-Marseilles | 25",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "上青",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25153-marseille-teal-long-sleeve-training-suit-front.webp",
+     "alt": "B25153, 2025-26 Marseille teal long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25153-marseille-teal-long-sleeve-training-suit-back.webp",
+     "alt": "B25153, 2025-26 Marseille teal long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25153-marseille-teal-long-sleeve-training-suit-flat.webp",
+     "alt": "B25153, 2025-26 Marseille teal long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25146",
+   "album_id": "221249807",
+   "title": "B25146# 2526半拉马赛白色-Marseilles | 42",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25146-marseille-white-long-sleeve-training-suit-front.webp",
+     "alt": "B25146, 2025-26 Marseille white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25146-marseille-white-long-sleeve-training-suit-back.webp",
+     "alt": "B25146, 2025-26 Marseille white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25146-marseille-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B25146, 2025-26 Marseille white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25127",
+   "album_id": "216795698",
+   "title": "B25127# 2526半拉马赛上青喷墨-Marseilles | 41",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "上青",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25127-marseille-teal-long-sleeve-training-suit-front.webp",
+     "alt": "B25127, 2025-26 Marseille teal long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25127-marseille-teal-long-sleeve-training-suit-back.webp",
+     "alt": "B25127, 2025-26 Marseille teal long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25127-marseille-teal-long-sleeve-training-suit-flat.webp",
+     "alt": "B25127, 2025-26 Marseille teal long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B25126",
+   "album_id": "216193297",
+   "title": "B25126# 2526半拉马赛浅绿喷墨-Marseilles | 40",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2025-2026",
+   "team_league": "法国-法甲",
+   "color": "浅绿",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b25126-marseille-light-green-long-sleeve-training-suit-front.webp",
+     "alt": "B25126, 2025-26 Marseille light green long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b25126-marseille-light-green-long-sleeve-training-suit-back.webp",
+     "alt": "B25126, 2025-26 Marseille light green long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b25126-marseille-light-green-long-sleeve-training-suit-flat.webp",
+     "alt": "B25126, 2025-26 Marseille light green long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B998",
+   "album_id": "186567276",
+   "title": "B998# 2425半拉马赛浅兰喷墨(球员版)-Marseilles | 41",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "浅兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b998-marseille-light-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B998, 2024-25 Marseille light blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b998-marseille-light-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B998, 2024-25 Marseille light blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b998-marseille-light-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B998, 2024-25 Marseille light blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B963",
+   "album_id": "179996292",
+   "title": "B963# 2425半拉马赛宝兰（球员版）-Marseilles | 29",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "宝兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b963-marseille-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B963, 2024-25 Marseille royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b963-marseille-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B963, 2024-25 Marseille royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b963-marseille-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B963, 2024-25 Marseille royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B962",
+   "album_id": "179996249",
+   "title": "B962# 2425半拉马赛白色（球员版）-Marseilles | 27",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b962-marseille-white-long-sleeve-training-suit-front.webp",
+     "alt": "B962, 2024-25 Marseille white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b962-marseille-white-long-sleeve-training-suit-back.webp",
+     "alt": "B962, 2024-25 Marseille white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b962-marseille-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B962, 2024-25 Marseille white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B961",
+   "album_id": "179996209",
+   "title": "B961# 2425半拉马赛宝蓝湖兰(球员版)-Marseilles | 42",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2024-2025",
+   "team_league": "法国-法甲",
+   "color": "宝蓝湖兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b961-marseille-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B961, 2024-25 Marseille royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b961-marseille-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B961, 2024-25 Marseille royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b961-marseille-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B961, 2024-25 Marseille royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B745",
+   "album_id": "146052033",
+   "title": "B745# 2324半拉马赛天蓝（肩部白兰） | 23",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat text-only: no clean flat-lay exists; only flats are DOM 23 (tile/marble + red text '2324马赛浅兰色半拉 S.M.L.XL.XXL') and DOM 01 (grey carpet + SIZE text); took DOM 23 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "天蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b745-marseille-sky-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B745, 2023-24 Marseille sky blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b745-marseille-sky-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B745, 2023-24 Marseille sky blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b745-marseille-sky-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B745, 2023-24 Marseille sky blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B744",
+   "album_id": "146051950",
+   "title": "B744# 2324半拉马赛宝蓝（肩部白兰） | 23",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat text-only: no clean flat-lay exists; only flats are DOM 23 (tile/marble + red text '2324马赛宝兰色半拉 S.M.L.XL.XXL') and DOM 01 (grey carpet + SIZE text); took DOM 23 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b744-marseille-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B744, 2023-24 Marseille royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b744-marseille-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B744, 2023-24 Marseille royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b744-marseille-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B744, 2023-24 Marseille royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B740",
+   "album_id": "145470918",
+   "title": "B740# 2324半拉马赛黑色（白色队徽） | 36",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat text-only: no clean flat-lay exists in this album; only flat-lays are DOM 01 (grey carpet, SIZE: S.M.L.XL.XXL text) and DOM 36 (marble floor, red text). Took DOM 36 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b740-marseille-black-long-sleeve-training-suit-front.webp",
+     "alt": "B740, 2023-24 Marseille black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b740-marseille-black-long-sleeve-training-suit-back.webp",
+     "alt": "B740, 2023-24 Marseille black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b740-marseille-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B740, 2023-24 Marseille black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B735",
+   "album_id": "145282007",
+   "title": "B735# 2324半拉马赛黑色 | 21",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "flat text-only: no clean flat-lay exists in this album; only flat-lays are DOM 01 (grey carpet, SIZE: S.M.L.XL.XXL text) and DOM 21 (marble floor, red text). Took DOM 21 as best available.",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "黑色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b735-marseille-black-long-sleeve-training-suit-front.webp",
+     "alt": "B735, 2023-24 Marseille black long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b735-marseille-black-long-sleeve-training-suit-back.webp",
+     "alt": "B735, 2023-24 Marseille black long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b735-marseille-black-long-sleeve-training-suit-flat.webp",
+     "alt": "B735, 2023-24 Marseille black long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B728",
+   "album_id": "144332047",
+   "title": "B728# 2324半拉马赛湖蓝（前幅喷墨） | 20",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "湖蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b728-marseille-lake-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B728, 2023-24 Marseille lake blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b728-marseille-lake-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B728, 2023-24 Marseille lake blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b728-marseille-lake-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B728, 2023-24 Marseille lake blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B720",
+   "album_id": "143592796",
+   "title": "B720# 2324半拉马赛湖蓝 | 22",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "湖蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b720-marseille-lake-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B720, 2023-24 Marseille lake blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b720-marseille-lake-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B720, 2023-24 Marseille lake blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b720-marseille-lake-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B720, 2023-24 Marseille lake blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B719",
+   "album_id": "143592749",
+   "title": "B719# 2324半拉上青马赛（前幅喷墨） | 20",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "上青",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b719-marseille-teal-long-sleeve-training-suit-front.webp",
+     "alt": "B719, 2023-24 Marseille teal long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b719-marseille-teal-long-sleeve-training-suit-back.webp",
+     "alt": "B719, 2023-24 Marseille teal long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b719-marseille-teal-long-sleeve-training-suit-flat.webp",
+     "alt": "B719, 2023-24 Marseille teal long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B707",
+   "album_id": "143031832",
+   "title": "B707# 2324半拉马赛宝蓝 | 35",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2023-2024",
+   "team_league": "法国-法甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b707-marseille-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B707, 2023-24 Marseille royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b707-marseille-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B707, 2023-24 Marseille royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b707-marseille-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B707, 2023-24 Marseille royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B660",
+   "album_id": "134482977",
+   "title": "B660# 2223半拉马赛彩兰 | 1",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "album has only 1 photo: front text-only (DOM 01 grey-gradient front set carries red SIZE text 'SIZE : S.M.L.XL.XXL' top-left; no clean front version)",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "法国-法甲",
+   "color": "彩兰",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b660-marseille-colorful-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B660, 2022-23 Marseille colorful blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b660-marseille-colorful-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B660, 2022-23 Marseille colorful blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b660-marseille-colorful-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B660, 2022-23 Marseille colorful blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B628",
+   "album_id": "126110994",
+   "title": "B628# 2223半拉马赛白色 | 26",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "法国-法甲",
+   "color": "白色",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b628-marseille-white-long-sleeve-training-suit-front.webp",
+     "alt": "B628, 2022-23 Marseille white long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b628-marseille-white-long-sleeve-training-suit-back.webp",
+     "alt": "B628, 2022-23 Marseille white long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b628-marseille-white-long-sleeve-training-suit-flat.webp",
+     "alt": "B628, 2022-23 Marseille white long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  },
+  {
+   "b_code": "B625",
+   "album_id": "126014869",
+   "title": "B625# 2223半拉马赛宝蓝 | 24",
+   "team": "马赛",
+   "league": "法甲",
+   "category": 5,
+   "category_name": "法甲",
+   "category_slug": "fa-jia",
+   "notes": "",
+   "specs_available": true,
+   "year": "2022-2023",
+   "team_league": "法国-法甲",
+   "color": "宝蓝",
+   "material": "100% 聚酯纤维（速干透气针织）",
+   "brand": "刺绣",
+   "crest": "刺绣",
+   "views": [
+    {
+     "view": "front",
+     "view_name": "正面",
+     "file": "b625-marseille-royal-blue-long-sleeve-training-suit-front.webp",
+     "alt": "B625, 2022-23 Marseille royal blue long-sleeve training suit, front view"
+    },
+    {
+     "view": "back",
+     "view_name": "背面",
+     "file": "b625-marseille-royal-blue-long-sleeve-training-suit-back.webp",
+     "alt": "B625, 2022-23 Marseille royal blue long-sleeve training suit, back view"
+    },
+    {
+     "view": "flat",
+     "view_name": "平铺",
+     "file": "b625-marseille-royal-blue-long-sleeve-training-suit-flat.webp",
+     "alt": "B625, 2022-23 Marseille royal blue long-sleeve training suit, flat-lay photo"
+    }
+   ]
+  }
+ ]
+}
